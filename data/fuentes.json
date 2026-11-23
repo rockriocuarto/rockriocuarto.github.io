@@ -1,0 +1,30 @@
+[
+ {
+  "id": "libro1",
+  "titulo": "Así éramos, así somos… así seremos. Testimonios y memorias del rock en Río Cuarto (1964-1989)",
+  "autores": "Fernando Aguirre y Darío Bartoccioni",
+  "editorial": "Ediciones del Puente, Río Cuarto, 2025",
+  "detalle": "ISBN 978-631-6534-36-1. Incluye el anexo «Archivo de bandas del rock riocuartense (1965-1989)», págs. 199-216."
+ },
+ {
+  "id": "libro2",
+  "titulo": "El rock que supimos conseguir (segunda parte)",
+  "autores": "Fernando Aguirre y Darío Bartoccioni",
+  "editorial": "Versión de trabajo, 2026",
+  "detalle": "Entrevistas a músicos de los noventa y dos mil, y el «Archivo de bandas del rock riocuartense (1991-2005)», págs. 255-285."
+ },
+ {
+  "id": "archivo3",
+  "titulo": "Archivo provisorio de bandas del rock riocuartense (2006-2026)",
+  "autores": "Fernando Aguirre y Darío Bartoccioni",
+  "editorial": "Documento de trabajo, 2026",
+  "detalle": "Información preliminar, todavía en revisión."
+ },
+ {
+  "id": "libro0",
+  "titulo": "Rock en Río Cuarto. Breves apuntes cronológicos para la construcción de una historia del rock riocuartense (1966-2012)",
+  "autores": "Fernando Aguirre y Darío Bartoccioni",
+  "editorial": "2017",
+  "detalle": "Antecedente de ambos libros; varias entrevistas se hicieron para este proyecto."
+ }
+]

@@ -1,0 +1,44 @@
+{
+ "autores": [
+  {
+   "id": "fernando-aguirre",
+   "nombre": "Fernando Aguirre",
+   "foto": "img/autores/fernando-aguirre.jpg",
+   "email": "aguirre0109@gmail.com",
+   "redes": []
+  },
+  {
+   "id": "dario-bartoccioni",
+   "nombre": "Darío Bartoccioni",
+   "foto": "img/autores/dario-bartoccioni.jpg",
+   "email": "bartoccionidario@gmail.com",
+   "redes": [
+    {
+     "tipo": "Instagram",
+     "texto": "@dario_barto",
+     "url": "https://www.instagram.com/dario_barto"
+    }
+   ]
+  }
+ ],
+ "proyecto": {
+  "nombre": "Proyecto Rock Río Cuarto",
+  "redes": [
+   {
+    "tipo": "Instagram",
+    "texto": "@proyectorockriocuarto",
+    "url": "https://www.instagram.com/proyectorockriocuarto"
+   },
+   {
+    "tipo": "Blog",
+    "texto": "proyectorockriocuarto.blogspot.com",
+    "url": "https://proyectorockriocuarto.blogspot.com/"
+   },
+   {
+    "tipo": "Facebook",
+    "texto": "Grupo de Facebook",
+    "url": "https://www.facebook.com/share/g/1GPcYE7rAE/"
+   }
+  ]
+ }
+}

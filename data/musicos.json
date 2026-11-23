@@ -1,0 +1,9919 @@
+[
+ {
+  "id": "aaron-atias-basso",
+  "nombre": "Aaron Atias Basso",
+  "ambito": null,
+  "instrumentos": [
+   "vientos"
+  ],
+  "desde": 2001,
+  "hasta": 2005,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "adan-zabala",
+  "nombre": "Adan Zabala",
+  "ambito": null,
+  "instrumentos": [
+   "bajo"
+  ],
+  "desde": 2005,
+  "hasta": 2005,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "adrian-bachi-gutierrez",
+  "nombre": "Adrián “Bachi” Gutiérrez",
+  "ambito": null,
+  "instrumentos": [
+   "bajo"
+  ],
+  "desde": 2001,
+  "hasta": 2005,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": [
+   "Adrian Gutierrez",
+   "Bachi Gutiérrez"
+  ]
+ },
+ {
+  "id": "adrian-pichon-oviedo",
+  "nombre": "Adrián “Pichón” Oviedo",
+  "ambito": null,
+  "instrumentos": [
+   "batería"
+  ],
+  "desde": 1994,
+  "hasta": 2005,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "adrian-santilli",
+  "nombre": "Adrian Santilli",
+  "ambito": null,
+  "instrumentos": [],
+  "desde": 1981,
+  "hasta": 1981,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "agustin-carranza",
+  "nombre": "Agustín Carranza",
+  "ambito": null,
+  "instrumentos": [
+   "bajo"
+  ],
+  "desde": 2003,
+  "hasta": 2004,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "agustin-ottoneli",
+  "nombre": "Agustín Ottoneli",
+  "ambito": null,
+  "instrumentos": [
+   "batería",
+   "guitarra"
+  ],
+  "desde": 2001,
+  "hasta": 2007,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "agustin-romanelli",
+  "nombre": "Agustín Romanelli",
+  "ambito": null,
+  "instrumentos": [
+   "batería",
+   "voz"
+  ],
+  "desde": 2006,
+  "hasta": 2012,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": true,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "alcides-canada",
+  "nombre": "Alcides Cañada",
+  "ambito": null,
+  "instrumentos": [
+   "batería"
+  ],
+  "desde": 1979,
+  "hasta": 1982,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "aldo-corneli",
+  "nombre": "Aldo Corneli",
+  "ambito": null,
+  "instrumentos": [
+   "vientos"
+  ],
+  "desde": 1987,
+  "hasta": 1987,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "aldo-ferrari",
+  "nombre": "Aldo Ferrari",
+  "ambito": null,
+  "instrumentos": [],
+  "desde": 1987,
+  "hasta": 1987,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "ale-coria",
+  "nombre": "Ale Coria",
+  "ambito": null,
+  "instrumentos": [
+   "voz"
+  ],
+  "desde": 2001,
+  "hasta": 2001,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "ale-serra",
+  "nombre": "Ale Serra",
+  "ambito": null,
+  "instrumentos": [
+   "guitarra",
+   "bajo"
+  ],
+  "desde": 2005,
+  "hasta": 2012,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "alejandra-gallo",
+  "nombre": "Alejandra Gallo",
+  "ambito": null,
+  "instrumentos": [],
+  "desde": 1987,
+  "hasta": 1987,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "alejandro-arias",
+  "nombre": "Alejandro Arias",
+  "ambito": null,
+  "instrumentos": [
+   "teclados"
+  ],
+  "desde": 1981,
+  "hasta": 1981,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "alejandro-dahl",
+  "nombre": "Alejandro Dahl",
+  "ambito": null,
+  "instrumentos": [
+   "guitarra"
+  ],
+  "desde": 1997,
+  "hasta": 1997,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "alejandro-inginioli",
+  "nombre": "Alejandro Inginioli",
+  "ambito": null,
+  "instrumentos": [
+   "batería"
+  ],
+  "desde": 2000,
+  "hasta": 2000,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "alejandro-muller",
+  "nombre": "Alejandro Muller",
+  "ambito": null,
+  "instrumentos": [
+   "teclados"
+  ],
+  "desde": 1988,
+  "hasta": 1988,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "alejandro-savorgnano",
+  "nombre": "Alejandro Savorgnano",
+  "ambito": null,
+  "instrumentos": [
+   "voz"
+  ],
+  "desde": 2001,
+  "hasta": 2004,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "alejandro-tamiozzo",
+  "nombre": "Alejandro Tamiozzo",
+  "ambito": null,
+  "instrumentos": [
+   "guitarra"
+  ],
+  "desde": 1991,
+  "hasta": 2001,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": [
+   "Ale Tamiozzo"
+  ]
+ },
+ {
+  "id": "alfredo-contreras",
+  "nombre": "Alfredo Contreras",
+  "ambito": null,
+  "instrumentos": [
+   "bajo"
+  ],
+  "desde": 1969,
+  "hasta": 1969,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "ali-tiembla-delirio-orquesta",
+  "nombre": "Ali",
+  "ambito": "Tiembla Delirio Orquesta",
+  "instrumentos": [
+   "voz"
+  ],
+  "desde": 2006,
+  "hasta": 2007,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": true,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "ali-molina",
+  "nombre": "Ali Molina",
+  "ambito": null,
+  "instrumentos": [
+   "voz"
+  ],
+  "desde": 2004,
+  "hasta": 2005,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "amanda-orona",
+  "nombre": "Amanda Oroná",
+  "ambito": null,
+  "instrumentos": [
+   "teclados"
+  ],
+  "desde": 1998,
+  "hasta": 1998,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "ambrosio-canale",
+  "nombre": "Ambrosio Canale",
+  "ambito": null,
+  "instrumentos": [
+   "bajo",
+   "voz",
+   "guitarra"
+  ],
+  "desde": 1997,
+  "hasta": 2005,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": "En D.G.I. (1997) figura como «“Gringo” Ambrosio»; coincide con Marcos Fernández en Sion, por eso se unificaron.",
+  "preliminar": false,
+  "foto": null,
+  "variantes": [
+   "Ambrosio Canalé",
+   "“Gringo” Ambrosio"
+  ]
+ },
+ {
+  "id": "andres-bergello",
+  "nombre": "Andrés Bergello",
+  "ambito": null,
+  "instrumentos": [
+   "voz"
+  ],
+  "desde": 1999,
+  "hasta": 1999,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "andres-bernaus",
+  "nombre": "Andrés Bernaus",
+  "ambito": null,
+  "instrumentos": [
+   "guitarra"
+  ],
+  "desde": 1997,
+  "hasta": 1999,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "andres-cabarero",
+  "nombre": "Andrés Cabarero",
+  "ambito": null,
+  "instrumentos": [
+   "voz",
+   "guitarra"
+  ],
+  "desde": 2011,
+  "hasta": 2011,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": true,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "andres-diente-gallo",
+  "nombre": "Andrés “Diente” Gallo",
+  "ambito": null,
+  "instrumentos": [
+   "vientos"
+  ],
+  "desde": 1998,
+  "hasta": 1999,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": [
+   "Andrés Gallo"
+  ]
+ },
+ {
+  "id": "andres-gonzalez",
+  "nombre": "Andrés González",
+  "ambito": null,
+  "instrumentos": [
+   "bajo"
+  ],
+  "desde": 1997,
+  "hasta": 1999,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "andres-latuaga",
+  "nombre": "Andrés Latuaga",
+  "ambito": null,
+  "instrumentos": [
+   "teclados"
+  ],
+  "desde": 1969,
+  "hasta": 1970,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "andres-perez",
+  "nombre": "Andrés Pérez",
+  "ambito": null,
+  "instrumentos": [
+   "guitarra"
+  ],
+  "desde": 1995,
+  "hasta": 2012,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "angel-espeluzin",
+  "nombre": "Angel Espeluzin",
+  "ambito": null,
+  "instrumentos": [
+   "bajo"
+  ],
+  "desde": 1998,
+  "hasta": 1998,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "angel-lozano",
+  "nombre": "Angel Lozano",
+  "ambito": null,
+  "instrumentos": [
+   "guitarra",
+   "bajo"
+  ],
+  "desde": 1992,
+  "hasta": 1994,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "anibal-bufrini",
+  "nombre": "Anibal Bufrini",
+  "ambito": null,
+  "instrumentos": [
+   "bajo"
+  ],
+  "desde": 1967,
+  "hasta": 1968,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "anibal-carnicer",
+  "nombre": "Aníbal Carnicer",
+  "ambito": null,
+  "instrumentos": [
+   "batería"
+  ],
+  "desde": 1988,
+  "hasta": 1988,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": [
+   "Anibal Carnicer"
+  ]
+ },
+ {
+  "id": "antonio-pichi-perez",
+  "nombre": "Antonio “Pichi” Pérez",
+  "ambito": null,
+  "instrumentos": [
+   "bajo",
+   "guitarra"
+  ],
+  "desde": 1966,
+  "hasta": 1984,
+  "descripcion": "Nacido en 1952, estudió guitarra en el Conservatorio desde los nueve años. Fue bajista en The Demons y Expansión y guitarrista de Trama; luego se dedicó a la docencia y a la música instrumental.",
+  "entrevista": {
+   "libro": "libro1",
+   "pagina": 43,
+   "fecha": "8 de diciembre de 2012"
+  },
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": [
+   "Antonio \"Pichi\" Pérez",
+   "Antonio Pichi Pérez"
+  ]
+ },
+ {
+  "id": "arandela-los-ex",
+  "nombre": "Arandela",
+  "ambito": "Los Ex",
+  "instrumentos": [
+   "otros"
+  ],
+  "desde": 2006,
+  "hasta": 2007,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": true,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "ariadna-pomini",
+  "nombre": "Ariadna Pomini",
+  "ambito": null,
+  "instrumentos": [
+   "voz"
+  ],
+  "desde": 2003,
+  "hasta": 2005,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "ariel-allende",
+  "nombre": "Ariel Allende",
+  "ambito": null,
+  "instrumentos": [
+   "otros"
+  ],
+  "desde": 2003,
+  "hasta": 2005,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "ariel-dominguez",
+  "nombre": "Ariel Domínguez",
+  "ambito": null,
+  "instrumentos": [
+   "guitarra"
+  ],
+  "desde": 1996,
+  "hasta": 1996,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "ariel-fernandez",
+  "nombre": "Ariel Fernández",
+  "ambito": null,
+  "instrumentos": [
+   "batería"
+  ],
+  "desde": 1989,
+  "hasta": 1989,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "ariel-llonga",
+  "nombre": "Ariel Llonga",
+  "ambito": null,
+  "instrumentos": [
+   "voz"
+  ],
+  "desde": 1994,
+  "hasta": 1994,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "ariel-riccetti",
+  "nombre": "Ariel Riccetti",
+  "ambito": null,
+  "instrumentos": [
+   "voz",
+   "bajo"
+  ],
+  "desde": 2007,
+  "hasta": 2007,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": true,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "ariel-sissali",
+  "nombre": "Ariel Sissali",
+  "ambito": null,
+  "instrumentos": [
+   "teclados"
+  ],
+  "desde": 1996,
+  "hasta": 1996,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "ariel-tortoza",
+  "nombre": "Ariel Tortoza",
+  "ambito": null,
+  "instrumentos": [
+   "guitarra"
+  ],
+  "desde": 1998,
+  "hasta": 1998,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "arnaldo-buffarini",
+  "nombre": "Arnaldo Buffarini",
+  "ambito": null,
+  "instrumentos": [
+   "bajo"
+  ],
+  "desde": 1981,
+  "hasta": 1983,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "axel-moriena",
+  "nombre": "Axel Moriena",
+  "ambito": null,
+  "instrumentos": [
+   "batería"
+  ],
+  "desde": 2006,
+  "hasta": 2006,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": true,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "axis-sergio-abilio",
+  "nombre": "Axis Sergio Abilio",
+  "ambito": null,
+  "instrumentos": [
+   "guitarra"
+  ],
+  "desde": 1998,
+  "hasta": 2005,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "baltazar-gomez",
+  "nombre": "Baltazar Gómez",
+  "ambito": null,
+  "instrumentos": [
+   "guitarra"
+  ],
+  "desde": 2023,
+  "hasta": 2025,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": true,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "bana-pereyra",
+  "nombre": "Bana Pereyra",
+  "ambito": null,
+  "instrumentos": [
+   "guitarra",
+   "voz",
+   "bajo"
+  ],
+  "desde": 1982,
+  "hasta": 1988,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": [
+   "Vana Pereyra"
+  ]
+ },
+ {
+  "id": "benigno-canada",
+  "nombre": "Benigno Cañada",
+  "ambito": null,
+  "instrumentos": [
+   "batería"
+  ],
+  "desde": 1998,
+  "hasta": 1999,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "benjamin-chilano",
+  "nombre": "Benjamín Chilano",
+  "ambito": null,
+  "instrumentos": [
+   "bajo"
+  ],
+  "desde": 2005,
+  "hasta": 2006,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "beto-lovera",
+  "nombre": "Beto Lovera",
+  "ambito": null,
+  "instrumentos": [
+   "voz",
+   "guitarra"
+  ],
+  "desde": 1981,
+  "hasta": 1985,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "bianfa-cuajo",
+  "nombre": "Bianfa",
+  "ambito": "Cuajo",
+  "instrumentos": [
+   "bajo"
+  ],
+  "desde": 1994,
+  "hasta": 1994,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "britty-dominguez",
+  "nombre": "“Britty” Domínguez",
+  "ambito": null,
+  "instrumentos": [
+   "guitarra"
+  ],
+  "desde": 2006,
+  "hasta": 2006,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": true,
+  "foto": null,
+  "variantes": [
+   "“Britty” Dominguez"
+  ]
+ },
+ {
+  "id": "bruja-birrosis",
+  "nombre": "Bruja",
+  "ambito": "Birrosis",
+  "instrumentos": [
+   "voz"
+  ],
+  "desde": 1997,
+  "hasta": 1999,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "bruno-aguirre-volonte",
+  "nombre": "Bruno Aguirre Volonte",
+  "ambito": null,
+  "instrumentos": [
+   "voz",
+   "guitarra"
+  ],
+  "desde": 2006,
+  "hasta": 2006,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": true,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "bruno-tarufeti-ponso",
+  "nombre": "Bruno “Tarufeti” Ponso",
+  "ambito": null,
+  "instrumentos": [
+   "vientos",
+   "teclados"
+  ],
+  "desde": 1998,
+  "hasta": 2005,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": [
+   "Bruno Ponso",
+   "Bruno Ponzo"
+  ]
+ },
+ {
+  "id": "bruno-valetti",
+  "nombre": "Bruno Valetti",
+  "ambito": null,
+  "instrumentos": [
+   "guitarra",
+   "vientos"
+  ],
+  "desde": 1999,
+  "hasta": 2012,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": [
+   "Bruno Valleti"
+  ]
+ },
+ {
+  "id": "bruno-volonte",
+  "nombre": "Bruno Volonte",
+  "ambito": null,
+  "instrumentos": [
+   "voz",
+   "guitarra"
+  ],
+  "desde": 2012,
+  "hasta": 2018,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": true,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "bullich-clips",
+  "nombre": "Bullich",
+  "ambito": "Clips",
+  "instrumentos": [
+   "batería"
+  ],
+  "desde": 1988,
+  "hasta": 1988,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "bumbula-lo-pario-la-mahara",
+  "nombre": "Bumbula",
+  "ambito": "Lo Parió / La Mahara",
+  "instrumentos": [
+   "guitarra"
+  ],
+  "desde": 1994,
+  "hasta": 1994,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "cabrera-los-marmoles",
+  "nombre": "Cabrera",
+  "ambito": "Los Mármoles",
+  "instrumentos": [
+   "batería"
+  ],
+  "desde": 1970,
+  "hasta": 1970,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "cacho-arballo",
+  "nombre": "Cacho Arballo",
+  "ambito": null,
+  "instrumentos": [
+   "guitarra"
+  ],
+  "desde": 1967,
+  "hasta": 1968,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "calolo-tosto-jr",
+  "nombre": "Calolo Tosto Jr",
+  "ambito": null,
+  "instrumentos": [
+   "batería"
+  ],
+  "desde": 1987,
+  "hasta": 1988,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "camerun-naturae",
+  "nombre": "Camerún",
+  "ambito": "Naturae",
+  "instrumentos": [
+   "voz"
+  ],
+  "desde": 2004,
+  "hasta": 2004,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "carla-giorgis",
+  "nombre": "Carla Giorgis",
+  "ambito": null,
+  "instrumentos": [
+   "batería"
+  ],
+  "desde": 2000,
+  "hasta": 2006,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": [
+   "Carla “Karlota” Giorgis"
+  ]
+ },
+ {
+  "id": "carlos-azocar",
+  "nombre": "Carlos Azócar",
+  "ambito": null,
+  "instrumentos": [
+   "batería"
+  ],
+  "desde": 1994,
+  "hasta": 1994,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "carlos-boccolini",
+  "nombre": "Carlos Boccolini",
+  "ambito": null,
+  "instrumentos": [
+   "voz",
+   "guitarra"
+  ],
+  "desde": 1988,
+  "hasta": 1988,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "carlos-bonetto",
+  "nombre": "Carlos Bonetto",
+  "ambito": null,
+  "instrumentos": [
+   "teclados"
+  ],
+  "desde": 1971,
+  "hasta": 1971,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "carlos-chiotta",
+  "nombre": "Carlos Chiotta",
+  "ambito": null,
+  "instrumentos": [
+   "teclados"
+  ],
+  "desde": 2005,
+  "hasta": 2005,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "carlos-flaco-fernandez",
+  "nombre": "Carlos “Flaco” Fernández",
+  "ambito": null,
+  "instrumentos": [
+   "guitarra"
+  ],
+  "desde": 1969,
+  "hasta": 1970,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": [
+   "Carlos Flaco Fernández"
+  ]
+ },
+ {
+  "id": "carlos-furche-anselmi",
+  "nombre": "Carlos “Furche” Anselmi",
+  "ambito": null,
+  "instrumentos": [
+   "batería"
+  ],
+  "desde": 1979,
+  "hasta": 1981,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": [
+   "Furchi Anselmi"
+  ]
+ },
+ {
+  "id": "carlos-gonzalez",
+  "nombre": "Carlos González",
+  "ambito": null,
+  "instrumentos": [
+   "bajo",
+   "guitarra"
+  ],
+  "desde": 1987,
+  "hasta": 1997,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": "El nombre aparece en Privé, Privado, Problema de Ojo y Sion; podría tratarse de más de una persona.",
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "carlos-izurieta",
+  "nombre": "Carlos Izurieta",
+  "ambito": null,
+  "instrumentos": [
+   "guitarra"
+  ],
+  "desde": 1991,
+  "hasta": 1997,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "carlos-mas",
+  "nombre": "Carlos Más",
+  "ambito": null,
+  "instrumentos": [],
+  "desde": 1991,
+  "hasta": 1993,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "carlos-matella",
+  "nombre": "Carlos Matella",
+  "ambito": null,
+  "instrumentos": [
+   "guitarra"
+  ],
+  "desde": 1969,
+  "hasta": 1970,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "carlos-pattelani",
+  "nombre": "Carlos Pattelani",
+  "ambito": null,
+  "instrumentos": [
+   "voz",
+   "guitarra"
+  ],
+  "desde": 2007,
+  "hasta": 2007,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": true,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "carlos-peti-radaelli",
+  "nombre": "Carlos “Peti” Radaelli",
+  "ambito": null,
+  "instrumentos": [
+   "batería"
+  ],
+  "desde": 1984,
+  "hasta": 1987,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": [
+   "Peti Radaelli"
+  ]
+ },
+ {
+  "id": "carlos-portela",
+  "nombre": "Carlos Portela",
+  "ambito": null,
+  "instrumentos": [
+   "batería",
+   "guitarra"
+  ],
+  "desde": 1966,
+  "hasta": 1970,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "carlos-reynoso",
+  "nombre": "Carlos Reynoso",
+  "ambito": null,
+  "instrumentos": [],
+  "desde": 1997,
+  "hasta": 1997,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "carlos-schifereli",
+  "nombre": "Carlos Schifereli",
+  "ambito": null,
+  "instrumentos": [
+   "bajo"
+  ],
+  "desde": 1995,
+  "hasta": 1995,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "cecilia-graglia",
+  "nombre": "Cecilia Graglia",
+  "ambito": null,
+  "instrumentos": [
+   "voz"
+  ],
+  "desde": 2000,
+  "hasta": 2000,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "cesar-aguirre",
+  "nombre": "Cesar Aguirre",
+  "ambito": null,
+  "instrumentos": [
+   "bajo"
+  ],
+  "desde": 1979,
+  "hasta": 1980,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "cesar-cismondi",
+  "nombre": "César Cismondi",
+  "ambito": null,
+  "instrumentos": [
+   "voz"
+  ],
+  "desde": 1994,
+  "hasta": 1994,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "cesar-giron",
+  "nombre": "César Girón",
+  "ambito": null,
+  "instrumentos": [
+   "voz",
+   "vientos"
+  ],
+  "desde": 1997,
+  "hasta": 2005,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": "En Soul Familyar figura como «Cesar Guiron»; comparte formación con Pinto y Nievas en Sol Latino.",
+  "preliminar": false,
+  "foto": null,
+  "variantes": [
+   "Cesar Guiron"
+  ]
+ },
+ {
+  "id": "cesar-nesutta",
+  "nombre": "Cesar Nesutta",
+  "ambito": null,
+  "instrumentos": [
+   "voz"
+  ],
+  "desde": 2002,
+  "hasta": 2006,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "cesar-pancho-garay",
+  "nombre": "César “Pancho” Garay",
+  "ambito": null,
+  "instrumentos": [
+   "batería"
+  ],
+  "desde": 1991,
+  "hasta": 2002,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": [
+   "Pancho Garay"
+  ]
+ },
+ {
+  "id": "chelo-sosa-kingston-jam",
+  "nombre": "“Chelo” Sosa",
+  "ambito": "Kingston Jam",
+  "instrumentos": [
+   "otros"
+  ],
+  "desde": 2006,
+  "hasta": 2006,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": true,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "chevallier-los-mucamos-cama-adentro",
+  "nombre": "Chevallier",
+  "ambito": "Los Mucamos Cama Adentro",
+  "instrumentos": [],
+  "desde": 1987,
+  "hasta": 1987,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "chiche-chavero",
+  "nombre": "Chiche Chavero",
+  "ambito": null,
+  "instrumentos": [
+   "bajo"
+  ],
+  "desde": 1982,
+  "hasta": 1988,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "chico-mendez-kingston-jam",
+  "nombre": "“Chico” Méndez",
+  "ambito": "Kingston Jam",
+  "instrumentos": [
+   "otros"
+  ],
+  "desde": 2006,
+  "hasta": 2006,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": true,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "chino-veliz",
+  "nombre": "Chino Veliz",
+  "ambito": null,
+  "instrumentos": [
+   "batería"
+  ],
+  "desde": 1979,
+  "hasta": 1979,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "claudia-prett",
+  "nombre": "Claudia Prett",
+  "ambito": null,
+  "instrumentos": [
+   "voz"
+  ],
+  "desde": 1982,
+  "hasta": 1987,
+  "descripcion": "Nacida en Graz, Austria, se crió en Colombia. Allí conoció a Medina, Aguirre y Dávila, con quienes formó Huanaco Rock. Después cantó en Privé.",
+  "entrevista": {
+   "libro": "libro1",
+   "pagina": 123,
+   "fecha": "26 de abril de 2025"
+  },
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": [
+   "Gringa Claudia Prett Saldarriaga"
+  ]
+ },
+ {
+  "id": "claudio-cessano",
+  "nombre": "Claudio Cessano",
+  "ambito": null,
+  "instrumentos": [
+   "voz"
+  ],
+  "desde": 1997,
+  "hasta": 1997,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "claudio-gregorio",
+  "nombre": "Claudio Gregorio",
+  "ambito": null,
+  "instrumentos": [
+   "bajo"
+  ],
+  "desde": 1996,
+  "hasta": 1996,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "claudio-koki-rosa",
+  "nombre": "Claudio “Koki” Rosa",
+  "ambito": null,
+  "instrumentos": [
+   "bajo"
+  ],
+  "desde": 2007,
+  "hasta": 2007,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": true,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "claudio-lagarto-barbero",
+  "nombre": "Claudio “Lagarto” Barbero",
+  "ambito": null,
+  "instrumentos": [
+   "batería"
+  ],
+  "desde": 1993,
+  "hasta": 2000,
+  "descripcion": "Eligió la batería después de ver a U2 por televisión, alrededor de 1983. Tocó en El Error y dio clases a bateristas más jóvenes, como Pablo Demergasso.",
+  "entrevista": {
+   "libro": "libro2",
+   "pagina": 139,
+   "fecha": "10 de junio de 2026"
+  },
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": [
+   "Claudio Barbero",
+   "Claudio Lagarto Barbero"
+  ]
+ },
+ {
+  "id": "claudio-masiero",
+  "nombre": "Claudio Masiero",
+  "ambito": null,
+  "instrumentos": [
+   "batería"
+  ],
+  "desde": 2003,
+  "hasta": 2003,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "clever-gringo-rosa",
+  "nombre": "Clever “Gringo” Rosa",
+  "ambito": null,
+  "instrumentos": [
+   "guitarra"
+  ],
+  "desde": 1968,
+  "hasta": 1972,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": [
+   "Clever Gringo Rosa"
+  ]
+ },
+ {
+  "id": "coco-puebla",
+  "nombre": "Coco Puebla",
+  "ambito": null,
+  "instrumentos": [
+   "teclados"
+  ],
+  "desde": 2005,
+  "hasta": 2006,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "corcho-escudero",
+  "nombre": "Corcho Escudero",
+  "ambito": null,
+  "instrumentos": [
+   "batería"
+  ],
+  "desde": 1969,
+  "hasta": 1975,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "cristian-kids-feelings-london",
+  "nombre": "Cristian",
+  "ambito": "Kids Feelings / London",
+  "instrumentos": [
+   "guitarra"
+  ],
+  "desde": 1997,
+  "hasta": 2003,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "cristian-diaz",
+  "nombre": "Cristian Díaz",
+  "ambito": null,
+  "instrumentos": [
+   "guitarra"
+  ],
+  "desde": 1996,
+  "hasta": 1996,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "cristian-llonga",
+  "nombre": "Cristian Llonga",
+  "ambito": null,
+  "instrumentos": [
+   "batería"
+  ],
+  "desde": 1991,
+  "hasta": 1994,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "cristian-lucero",
+  "nombre": "Cristian Lucero",
+  "ambito": null,
+  "instrumentos": [
+   "voz"
+  ],
+  "desde": 2002,
+  "hasta": 2005,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "cristian-ramos",
+  "nombre": "Cristian Ramos",
+  "ambito": null,
+  "instrumentos": [
+   "batería"
+  ],
+  "desde": 1999,
+  "hasta": 2006,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "cristian-sanchez",
+  "nombre": "Cristian Sanchez",
+  "ambito": null,
+  "instrumentos": [
+   "voz"
+  ],
+  "desde": 2001,
+  "hasta": 2005,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "cuchi-pandemonium",
+  "nombre": "Cuchi",
+  "ambito": "Pandemonium",
+  "instrumentos": [
+   "batería"
+  ],
+  "desde": 2002,
+  "hasta": 2002,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "damian-acevedo",
+  "nombre": "Damián Acevedo",
+  "ambito": null,
+  "instrumentos": [
+   "guitarra"
+  ],
+  "desde": 1991,
+  "hasta": 2010,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "daniel-alderete",
+  "nombre": "Daniel Alderete",
+  "ambito": null,
+  "instrumentos": [
+   "guitarra"
+  ],
+  "desde": 1969,
+  "hasta": 1975,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "daniel-baez",
+  "nombre": "Daniel Baez",
+  "ambito": null,
+  "instrumentos": [
+   "vientos"
+  ],
+  "desde": 1978,
+  "hasta": 1978,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "daniel-bruhn",
+  "nombre": "Daniel Bruhn",
+  "ambito": null,
+  "instrumentos": [
+   "voz",
+   "guitarra"
+  ],
+  "desde": 1969,
+  "hasta": 1986,
+  "descripcion": "Voz de Expansión a fines de los sesenta y luego, junto a Ives Corneli, de Trama y del dúo Ives y Daniel.",
+  "entrevista": {
+   "libro": "libro1",
+   "pagina": 101,
+   "fecha": "21 de marzo de 2025",
+   "conjunta": "ives-corneli"
+  },
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": [
+   "Daniel Bruhl"
+  ]
+ },
+ {
+  "id": "daniel-capelari",
+  "nombre": "Daniel Capelari",
+  "ambito": null,
+  "instrumentos": [
+   "batería"
+  ],
+  "desde": 1995,
+  "hasta": 1995,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "daniel-chabon-diaz",
+  "nombre": "Daniel “Chabón” Díaz",
+  "ambito": null,
+  "instrumentos": [
+   "bajo",
+   "guitarra",
+   "voz"
+  ],
+  "desde": 1984,
+  "hasta": 2005,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": [
+   "Chabón Carpito Diaz",
+   "Chabón Díaz",
+   "Daniel Chabón Díaz"
+  ]
+ },
+ {
+  "id": "daniel-chagall",
+  "nombre": "Daniel Chagall",
+  "ambito": null,
+  "instrumentos": [
+   "voz"
+  ],
+  "desde": 1966,
+  "hasta": 1967,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "daniel-diaz",
+  "nombre": "Daniel Díaz",
+  "ambito": null,
+  "instrumentos": [
+   "bajo"
+  ],
+  "desde": 1981,
+  "hasta": 1981,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "daniel-ducant",
+  "nombre": "Daniel Ducant",
+  "ambito": null,
+  "instrumentos": [
+   "batería"
+  ],
+  "desde": 1971,
+  "hasta": 1971,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "daniel-lopez",
+  "nombre": "Daniel López",
+  "ambito": null,
+  "instrumentos": [
+   "batería"
+  ],
+  "desde": 1983,
+  "hasta": 1997,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "daniel-maglu-rosa",
+  "nombre": "Daniel “Maglu” Rosa",
+  "ambito": null,
+  "instrumentos": [
+   "voz",
+   "guitarra"
+  ],
+  "desde": 2007,
+  "hasta": 2007,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": true,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "daniel-negro-ledesma",
+  "nombre": "Daniel “Negro” Ledesma",
+  "ambito": null,
+  "instrumentos": [
+   "bajo"
+  ],
+  "desde": 1994,
+  "hasta": 2005,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "daniel-negro-mazzoni",
+  "nombre": "Daniel “Negro” Mazzoni",
+  "ambito": null,
+  "instrumentos": [
+   "otros"
+  ],
+  "desde": 2004,
+  "hasta": 2004,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "daniel-omisolo",
+  "nombre": "Daniel Omisolo",
+  "ambito": null,
+  "instrumentos": [
+   "teclados"
+  ],
+  "desde": 1989,
+  "hasta": 1989,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "daniel-perisi",
+  "nombre": "Daniel Perisi",
+  "ambito": null,
+  "instrumentos": [
+   "bajo"
+  ],
+  "desde": 1984,
+  "hasta": 1985,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "daniel-romero",
+  "nombre": "Daniel Romero",
+  "ambito": null,
+  "instrumentos": [
+   "vientos"
+  ],
+  "desde": 2011,
+  "hasta": 2012,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": true,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "daniel-tanalo-aguirre",
+  "nombre": "Daniel “Tanalo” Aguirre",
+  "ambito": null,
+  "instrumentos": [
+   "bajo"
+  ],
+  "desde": 1969,
+  "hasta": 1984,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": [
+   "Daniel \"Tanalo\" Aguirre",
+   "Daniel Tanalo Aguirre"
+  ]
+ },
+ {
+  "id": "daniel-vergara",
+  "nombre": "Daniel Vergara",
+  "ambito": null,
+  "instrumentos": [
+   "vientos"
+  ],
+  "desde": 2011,
+  "hasta": 2012,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": true,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "daniel-verrocchi",
+  "nombre": "Daniel Verrocchi",
+  "ambito": null,
+  "instrumentos": [
+   "bajo"
+  ],
+  "desde": 1981,
+  "hasta": 1981,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "dario-aiassa",
+  "nombre": "Darío Aiassa",
+  "ambito": null,
+  "instrumentos": [
+   "batería"
+  ],
+  "desde": 1991,
+  "hasta": 1998,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": [
+   "Dario Aiassa"
+  ]
+ },
+ {
+  "id": "dario-alaniz",
+  "nombre": "Dario Alaniz",
+  "ambito": null,
+  "instrumentos": [
+   "voz"
+  ],
+  "desde": 1984,
+  "hasta": 1984,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "dario-busso",
+  "nombre": "Darío Busso",
+  "ambito": null,
+  "instrumentos": [
+   "batería"
+  ],
+  "desde": 1979,
+  "hasta": 1980,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "dario-cuello",
+  "nombre": "Darío Cuello",
+  "ambito": null,
+  "instrumentos": [
+   "bajo"
+  ],
+  "desde": 1995,
+  "hasta": 2006,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": [
+   "Dario Cuello"
+  ]
+ },
+ {
+  "id": "dario-diaz",
+  "nombre": "Darío Díaz",
+  "ambito": null,
+  "instrumentos": [
+   "batería"
+  ],
+  "desde": 1996,
+  "hasta": 1997,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "dario-silva",
+  "nombre": "Darío Silva",
+  "ambito": null,
+  "instrumentos": [
+   "bajo"
+  ],
+  "desde": 1997,
+  "hasta": 1997,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "dario-vizcacha-perez",
+  "nombre": "Darío “Vizcacha” Pérez",
+  "ambito": null,
+  "instrumentos": [
+   "teclados"
+  ],
+  "desde": 1998,
+  "hasta": 2000,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": [
+   "Darío Pérez"
+  ]
+ },
+ {
+  "id": "darky-sissali",
+  "nombre": "Darky Sissali",
+  "ambito": null,
+  "instrumentos": [
+   "voz"
+  ],
+  "desde": 1994,
+  "hasta": 2004,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": [
+   "Darky Sisalli"
+  ]
+ },
+ {
+  "id": "daro-los-hijos-de-la-offelia",
+  "nombre": "Daro",
+  "ambito": "Los Hijos de la Offelia",
+  "instrumentos": [
+   "bajo"
+  ],
+  "desde": 2005,
+  "hasta": 2005,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "david-coria",
+  "nombre": "David Coria",
+  "ambito": null,
+  "instrumentos": [
+   "guitarra"
+  ],
+  "desde": 1977,
+  "hasta": 1979,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "david-cuccetti",
+  "nombre": "David Cuccetti",
+  "ambito": null,
+  "instrumentos": [
+   "batería"
+  ],
+  "desde": 1998,
+  "hasta": 2000,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "david-enano-di-palma",
+  "nombre": "David “Enano” Di Palma",
+  "ambito": null,
+  "instrumentos": [
+   "guitarra",
+   "voz"
+  ],
+  "desde": 1991,
+  "hasta": 2026,
+  "descripcion": "Nacido en 1967, empezó tocando folklore y a los doce años descubrió a Deep Purple y Ozzy. Pasó por 7° Regimiento, D.G.I., Acropos y Cristo, el recorrido más pesado del archivo.",
+  "entrevista": {
+   "libro": "libro2",
+   "pagina": 117,
+   "fecha": "9 de agosto de 2013 y 3 de marzo de 2026"
+  },
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": [
+   "David Di Palma",
+   "Enano Di Palma"
+  ]
+ },
+ {
+  "id": "david-puma-davila",
+  "nombre": "David “Puma” Dávila",
+  "ambito": null,
+  "instrumentos": [
+   "batería"
+  ],
+  "desde": 1977,
+  "hasta": 1988,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": [
+   "Daniel David \"Puma\" Dávila",
+   "David Dávila"
+  ]
+ },
+ {
+  "id": "demian-rittner",
+  "nombre": "Demian Rittner",
+  "ambito": null,
+  "instrumentos": [
+   "teclados",
+   "voz",
+   "guitarra",
+   "vientos"
+  ],
+  "desde": 1995,
+  "hasta": 2012,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "deny-cabeza-dura",
+  "nombre": "Deny",
+  "ambito": "Cabeza Dura",
+  "instrumentos": [
+   "bajo",
+   "voz"
+  ],
+  "desde": 2006,
+  "hasta": 2007,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": true,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "diego-causa-de-accion",
+  "nombre": "Diego",
+  "ambito": "Causa de Acción",
+  "instrumentos": [
+   "voz"
+  ],
+  "desde": 1997,
+  "hasta": 2005,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "diego-garganta-de-lata",
+  "nombre": "Diego",
+  "ambito": "Garganta de Lata",
+  "instrumentos": [
+   "batería"
+  ],
+  "desde": 2000,
+  "hasta": 2005,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "diego-r-a-s-h",
+  "nombre": "Diego",
+  "ambito": "R.A.S.H",
+  "instrumentos": [],
+  "desde": 2001,
+  "hasta": 2005,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "diego-flesia",
+  "nombre": "Diego Flesia",
+  "ambito": null,
+  "instrumentos": [],
+  "desde": 1997,
+  "hasta": 1997,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "diego-garcia",
+  "nombre": "Diego García",
+  "ambito": null,
+  "instrumentos": [
+   "batería"
+  ],
+  "desde": 1995,
+  "hasta": 1995,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "diego-glami-francia",
+  "nombre": "Diego “Glami” Francia",
+  "ambito": null,
+  "instrumentos": [
+   "voz"
+  ],
+  "desde": 1995,
+  "hasta": 1996,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": "En Doom Retro Down figura como «Diego Frencia».",
+  "preliminar": false,
+  "foto": null,
+  "variantes": [
+   "Diego Frencia"
+  ]
+ },
+ {
+  "id": "diego-gringo-garcia",
+  "nombre": "Diego “Gringo” García",
+  "ambito": null,
+  "instrumentos": [
+   "batería"
+  ],
+  "desde": 2009,
+  "hasta": 2012,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": true,
+  "foto": null,
+  "variantes": [
+   "Gringo Diego Garcia"
+  ]
+ },
+ {
+  "id": "diego-martina",
+  "nombre": "Diego Martina",
+  "ambito": null,
+  "instrumentos": [],
+  "desde": 2001,
+  "hasta": 2001,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "diego-oyola",
+  "nombre": "Diego Oyola",
+  "ambito": null,
+  "instrumentos": [
+   "guitarra",
+   "voz"
+  ],
+  "desde": 2017,
+  "hasta": 2026,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": true,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "din-fernandez",
+  "nombre": "Din Fernández",
+  "ambito": null,
+  "instrumentos": [
+   "guitarra"
+  ],
+  "desde": 2002,
+  "hasta": 2002,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "dito-van-der-veen",
+  "nombre": "Dito Van Der Veen",
+  "ambito": null,
+  "instrumentos": [],
+  "desde": 1968,
+  "hasta": 1968,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "donda-goma-de-mascar",
+  "nombre": "Donda",
+  "ambito": "Goma de Mascar",
+  "instrumentos": [
+   "batería"
+  ],
+  "desde": 1970,
+  "hasta": 1970,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "dorcas-flaco-stoll",
+  "nombre": "Dorcas “Flaco” Stoll",
+  "ambito": null,
+  "instrumentos": [
+   "voz",
+   "guitarra"
+  ],
+  "desde": 1998,
+  "hasta": 2007,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": [
+   "Dorcas Stoll"
+  ]
+ },
+ {
+  "id": "dos-cruciani-clips",
+  "nombre": "Dos Cruciani",
+  "ambito": "Clips",
+  "instrumentos": [
+   "voz",
+   "guitarra"
+  ],
+  "desde": 1988,
+  "hasta": 1988,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "e-cerioni",
+  "nombre": "E. Cerioni",
+  "ambito": null,
+  "instrumentos": [
+   "guitarra"
+  ],
+  "desde": 1984,
+  "hasta": 1984,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "edgardo-coria",
+  "nombre": "Edgardo Coria",
+  "ambito": null,
+  "instrumentos": [
+   "voz"
+  ],
+  "desde": 1977,
+  "hasta": 1979,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "edgardo-vergara",
+  "nombre": "Edgardo Vergara",
+  "ambito": null,
+  "instrumentos": [
+   "voz",
+   "guitarra"
+  ],
+  "desde": 1977,
+  "hasta": 1978,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "eduardo-gattari",
+  "nombre": "Eduardo Gattari",
+  "ambito": null,
+  "instrumentos": [],
+  "desde": 1968,
+  "hasta": 1968,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "eduardo-miflin-ferreyra",
+  "nombre": "Eduardo “Miflín” Ferreyra",
+  "ambito": null,
+  "instrumentos": [
+   "batería",
+   "guitarra",
+   "voz"
+  ],
+  "desde": 1998,
+  "hasta": 2005,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": [
+   "Eduardo “Miflin” Ferreyra",
+   "Miflin Ferreyra"
+  ]
+ },
+ {
+  "id": "eduardo-pacheco",
+  "nombre": "Eduardo Pacheco",
+  "ambito": null,
+  "instrumentos": [
+   "guitarra"
+  ],
+  "desde": 1970,
+  "hasta": 1974,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "eduardo-papi-capmany",
+  "nombre": "Eduardo “Papi” Capmany",
+  "ambito": null,
+  "instrumentos": [
+   "voz",
+   "bajo"
+  ],
+  "desde": 1968,
+  "hasta": 1972,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": [
+   "Eduardo Papi Capmany"
+  ]
+ },
+ {
+  "id": "eduardo-pinto",
+  "nombre": "Eduardo Pinto",
+  "ambito": null,
+  "instrumentos": [
+   "bajo",
+   "teclados",
+   "voz",
+   "guitarra"
+  ],
+  "desde": 1987,
+  "hasta": 2012,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "el-abuelo-exiliados-de-la-sociedad",
+  "nombre": "“El Abuelo”",
+  "ambito": "Exiliados de la Sociedad",
+  "instrumentos": [],
+  "desde": 2004,
+  "hasta": 2004,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "el-tanque-exiliados-de-la-sociedad",
+  "nombre": "“El Tanque”",
+  "ambito": "Exiliados de la Sociedad",
+  "instrumentos": [],
+  "desde": 2004,
+  "hasta": 2004,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "elisabeth-arguello",
+  "nombre": "Elisabeth Arguello",
+  "ambito": null,
+  "instrumentos": [
+   "bajo"
+  ],
+  "desde": 2003,
+  "hasta": 2005,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "emanuel-fanzini",
+  "nombre": "Emanuel Fanzini",
+  "ambito": null,
+  "instrumentos": [
+   "bajo"
+  ],
+  "desde": 2007,
+  "hasta": 2012,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": true,
+  "foto": null,
+  "variantes": [
+   "Emmanuel Fanzini"
+  ]
+ },
+ {
+  "id": "emanuel-guzman",
+  "nombre": "Emanuel Guzmán",
+  "ambito": null,
+  "instrumentos": [
+   "teclados"
+  ],
+  "desde": 1996,
+  "hasta": 1997,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "emanuel-retamozo",
+  "nombre": "Emanuel Retamozo",
+  "ambito": null,
+  "instrumentos": [
+   "batería"
+  ],
+  "desde": 2002,
+  "hasta": 2005,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": [
+   "Emanuel Retamozzo",
+   "Emmanuel Retamozo"
+  ]
+ },
+ {
+  "id": "emilia-delgado",
+  "nombre": "Emilia Delgado",
+  "ambito": null,
+  "instrumentos": [
+   "teclados"
+  ],
+  "desde": 2007,
+  "hasta": 2007,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": true,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "emiliano-pramparo",
+  "nombre": "Emiliano Pramparo",
+  "ambito": null,
+  "instrumentos": [
+   "voz",
+   "bajo"
+  ],
+  "desde": 2006,
+  "hasta": 2006,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": true,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "emmanuel-francisca",
+  "nombre": "Emmanuel Francisca",
+  "ambito": null,
+  "instrumentos": [
+   "bajo"
+  ],
+  "desde": 2001,
+  "hasta": 2006,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "ernesto-santiago-bojanich-zahnd",
+  "nombre": "Ernesto Santiago Bojanich Zahnd",
+  "ambito": null,
+  "instrumentos": [
+   "teclados"
+  ],
+  "desde": 2020,
+  "hasta": 2026,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": true,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "esteban-favaro",
+  "nombre": "Esteban Favaro",
+  "ambito": null,
+  "instrumentos": [
+   "bajo"
+  ],
+  "desde": 2006,
+  "hasta": 2007,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": true,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "esteban-lopez",
+  "nombre": "Esteban López",
+  "ambito": null,
+  "instrumentos": [
+   "voz"
+  ],
+  "desde": 1991,
+  "hasta": 1997,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "eugenio-zandarin",
+  "nombre": "Eugenio Zandarin",
+  "ambito": null,
+  "instrumentos": [
+   "batería"
+  ],
+  "desde": 1984,
+  "hasta": 1985,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "ezequiel-coco",
+  "nombre": "Ezequiel Coco",
+  "ambito": null,
+  "instrumentos": [
+   "voz"
+  ],
+  "desde": 2009,
+  "hasta": 2012,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": true,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "ezequiel-molina",
+  "nombre": "Ezequiel Molina",
+  "ambito": null,
+  "instrumentos": [
+   "batería"
+  ],
+  "desde": 1996,
+  "hasta": 1997,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "fabian-estrada",
+  "nombre": "Fabián Estrada",
+  "ambito": null,
+  "instrumentos": [
+   "bajo"
+  ],
+  "desde": 1989,
+  "hasta": 1989,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "fabian-quiroz",
+  "nombre": "Fabián Quiroz",
+  "ambito": null,
+  "instrumentos": [
+   "guitarra",
+   "voz"
+  ],
+  "desde": 1988,
+  "hasta": 1988,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": "En Genético (1988) aparece como «Fabian Quiroga» y como «Fabián Quiróz»; se unificaron.",
+  "preliminar": false,
+  "foto": null,
+  "variantes": [
+   "Fabian Quiroga",
+   "Fabián Quiróz"
+  ]
+ },
+ {
+  "id": "fabian-staffolani",
+  "nombre": "Fabián Staffolani",
+  "ambito": null,
+  "instrumentos": [
+   "guitarra"
+  ],
+  "desde": 1984,
+  "hasta": 1985,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "fabian-zanini",
+  "nombre": "Fabian Zanini",
+  "ambito": null,
+  "instrumentos": [
+   "batería"
+  ],
+  "desde": 1984,
+  "hasta": 1985,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "fabio-comelli",
+  "nombre": "Fabio Comelli",
+  "ambito": null,
+  "instrumentos": [
+   "voz",
+   "guitarra"
+  ],
+  "desde": 1982,
+  "hasta": 1984,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "fabricio-causa-de-accion",
+  "nombre": "Fabricio",
+  "ambito": "Causa de Acción",
+  "instrumentos": [
+   "guitarra"
+  ],
+  "desde": 1997,
+  "hasta": 2005,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "facu-chichon-peluquero",
+  "nombre": "Facu “Chichón” Peluquero",
+  "ambito": null,
+  "instrumentos": [
+   "bajo"
+  ],
+  "desde": 2011,
+  "hasta": 2011,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": true,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "facu-gabosi",
+  "nombre": "Facu Gabosi",
+  "ambito": null,
+  "instrumentos": [
+   "bajo"
+  ],
+  "desde": 2011,
+  "hasta": 2012,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": true,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "facundo-eugenio-chichon",
+  "nombre": "Facundo Eugenio “Chichón”",
+  "ambito": null,
+  "instrumentos": [
+   "bajo",
+   "guitarra"
+  ],
+  "desde": 2000,
+  "hasta": 2005,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": "En Kingston Jam figura sólo como «Chichón»; comparte banda con Wagner y Giorgis, de Dominó.",
+  "preliminar": false,
+  "foto": null,
+  "variantes": [
+   "Chichón"
+  ]
+ },
+ {
+  "id": "facundo-masi",
+  "nombre": "Facundo Masi",
+  "ambito": null,
+  "instrumentos": [
+   "guitarra"
+  ],
+  "desde": 1996,
+  "hasta": 1997,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": [
+   "Facundo Massi"
+  ]
+ },
+ {
+  "id": "facundo-saravia",
+  "nombre": "Facundo Saravia",
+  "ambito": null,
+  "instrumentos": [
+   "guitarra"
+  ],
+  "desde": 1997,
+  "hasta": 2002,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "fede-carnero",
+  "nombre": "Fede Carnero",
+  "ambito": null,
+  "instrumentos": [
+   "guitarra",
+   "teclados"
+  ],
+  "desde": 1995,
+  "hasta": 2012,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "federico-basso",
+  "nombre": "Federico Basso",
+  "ambito": null,
+  "instrumentos": [
+   "bajo",
+   "voz",
+   "guitarra"
+  ],
+  "desde": 1997,
+  "hasta": 2005,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": [
+   "Fede Basso"
+  ]
+ },
+ {
+  "id": "federico-canelli",
+  "nombre": "Federico Canelli",
+  "ambito": null,
+  "instrumentos": [
+   "bajo"
+  ],
+  "desde": 1988,
+  "hasta": 1988,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "federico-carreon",
+  "nombre": "Federico Carreón",
+  "ambito": null,
+  "instrumentos": [
+   "voz",
+   "guitarra"
+  ],
+  "desde": 1983,
+  "hasta": 1983,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "federico-diaz-bedoya",
+  "nombre": "Federico Díaz Bedoya",
+  "ambito": null,
+  "instrumentos": [
+   "batería"
+  ],
+  "desde": 1997,
+  "hasta": 1997,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "federico-gamba",
+  "nombre": "Federico Gamba",
+  "ambito": null,
+  "instrumentos": [
+   "batería"
+  ],
+  "desde": 2004,
+  "hasta": 2006,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": [
+   "Fede Gamba"
+  ]
+ },
+ {
+  "id": "federico-gaumet",
+  "nombre": "Federico Gaumet",
+  "ambito": null,
+  "instrumentos": [
+   "guitarra"
+  ],
+  "desde": 1995,
+  "hasta": 1997,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": [
+   "Federico Gaunet"
+  ]
+ },
+ {
+  "id": "federico-lujan",
+  "nombre": "Federico Luján",
+  "ambito": null,
+  "instrumentos": [
+   "batería"
+  ],
+  "desde": 2001,
+  "hasta": 2002,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "federico-muzzolon",
+  "nombre": "Federico Muzzolon",
+  "ambito": null,
+  "instrumentos": [
+   "voz",
+   "guitarra"
+  ],
+  "desde": 2003,
+  "hasta": 2004,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "federico-palacio",
+  "nombre": "Federico Palacio",
+  "ambito": null,
+  "instrumentos": [
+   "voz",
+   "bajo"
+  ],
+  "desde": 2020,
+  "hasta": 2026,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": true,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "federico-quiroga",
+  "nombre": "Federico Quiroga",
+  "ambito": null,
+  "instrumentos": [
+   "voz"
+  ],
+  "desde": 2011,
+  "hasta": 2011,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": true,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "federico-remedi",
+  "nombre": "Federico Remedi",
+  "ambito": null,
+  "instrumentos": [
+   "bajo"
+  ],
+  "desde": 1987,
+  "hasta": 1988,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "federico-zordan",
+  "nombre": "Federico Zordán",
+  "ambito": null,
+  "instrumentos": [
+   "voz"
+  ],
+  "desde": 1994,
+  "hasta": 1994,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "felix-olaizola-pouler",
+  "nombre": "Félix Olaizola Pouler",
+  "ambito": null,
+  "instrumentos": [
+   "bajo"
+  ],
+  "desde": 1998,
+  "hasta": 2004,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "fernando-aguirre",
+  "nombre": "Fernando Aguirre",
+  "ambito": null,
+  "instrumentos": [
+   "bajo",
+   "voz"
+  ],
+  "desde": 2000,
+  "hasta": 2018,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": [
+   "Fer Aguirre"
+  ]
+ },
+ {
+  "id": "fernando-carranza",
+  "nombre": "Fernando Carranza",
+  "ambito": null,
+  "instrumentos": [
+   "vientos"
+  ],
+  "desde": 1997,
+  "hasta": 1997,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "fernando-cassini",
+  "nombre": "Fernando Cassini",
+  "ambito": null,
+  "instrumentos": [
+   "guitarra",
+   "voz"
+  ],
+  "desde": 1983,
+  "hasta": 1997,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": [
+   "Fernando Casini"
+  ]
+ },
+ {
+  "id": "fernando-devalle",
+  "nombre": "Fernando Devalle",
+  "ambito": null,
+  "instrumentos": [],
+  "desde": 1997,
+  "hasta": 1997,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "fernando-fernandez",
+  "nombre": "Fernando Fernández",
+  "ambito": null,
+  "instrumentos": [
+   "batería"
+  ],
+  "desde": 1998,
+  "hasta": 1999,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "fernando-ferreyra",
+  "nombre": "Fernando Ferreyra",
+  "ambito": null,
+  "instrumentos": [
+   "batería"
+  ],
+  "desde": 1997,
+  "hasta": 2001,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "fernando-pereyra",
+  "nombre": "Fernando Pereyra",
+  "ambito": null,
+  "instrumentos": [
+   "voz",
+   "batería"
+  ],
+  "desde": 1992,
+  "hasta": 1994,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "fernando-ponte",
+  "nombre": "Fernando Ponte",
+  "ambito": null,
+  "instrumentos": [],
+  "desde": 1987,
+  "hasta": 1987,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "fernando-porasso",
+  "nombre": "Fernando Porasso",
+  "ambito": null,
+  "instrumentos": [
+   "voz",
+   "guitarra"
+  ],
+  "desde": 1999,
+  "hasta": 1999,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "fernando-quiroga",
+  "nombre": "Fernando Quiroga",
+  "ambito": null,
+  "instrumentos": [
+   "bajo"
+  ],
+  "desde": 1991,
+  "hasta": 1991,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "fernando-tobares",
+  "nombre": "Fernando Tobares",
+  "ambito": null,
+  "instrumentos": [
+   "batería"
+  ],
+  "desde": 1997,
+  "hasta": 1997,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "fernando-vallejos",
+  "nombre": "Fernando Vallejos",
+  "ambito": null,
+  "instrumentos": [
+   "teclados"
+  ],
+  "desde": 1994,
+  "hasta": 1994,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "ferreyra-la-phoenix",
+  "nombre": "Ferreyra",
+  "ambito": "La Phoenix",
+  "instrumentos": [
+   "bajo"
+  ],
+  "desde": 2003,
+  "hasta": 2003,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "flaco-rufino",
+  "nombre": "Flaco Rufino",
+  "ambito": null,
+  "instrumentos": [
+   "voz"
+  ],
+  "desde": 2002,
+  "hasta": 2002,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "flavio-moriena",
+  "nombre": "Flavio Moriena",
+  "ambito": null,
+  "instrumentos": [
+   "batería"
+  ],
+  "desde": 2001,
+  "hasta": 2004,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "francisco-liboa",
+  "nombre": "Francisco Liboa",
+  "ambito": null,
+  "instrumentos": [
+   "batería"
+  ],
+  "desde": 2011,
+  "hasta": 2011,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": true,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "francisco-mansilla",
+  "nombre": "Francisco Mansilla",
+  "ambito": null,
+  "instrumentos": [
+   "guitarra"
+  ],
+  "desde": 2011,
+  "hasta": 2011,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": true,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "franco-aguilera",
+  "nombre": "Franco Aguilera",
+  "ambito": null,
+  "instrumentos": [
+   "guitarra"
+  ],
+  "desde": 2002,
+  "hasta": 2003,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "franco-aiello",
+  "nombre": "Franco Aiello",
+  "ambito": null,
+  "instrumentos": [
+   "guitarra"
+  ],
+  "desde": 1966,
+  "hasta": 1970,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "franco-bonino",
+  "nombre": "Franco Bonino",
+  "ambito": null,
+  "instrumentos": [
+   "vientos"
+  ],
+  "desde": 1999,
+  "hasta": 2000,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "franco-castaldi",
+  "nombre": "Franco Castaldi",
+  "ambito": null,
+  "instrumentos": [
+   "voz",
+   "teclados",
+   "vientos"
+  ],
+  "desde": 1998,
+  "hasta": 1998,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "franco-gagliardetti",
+  "nombre": "Franco Gagliardetti",
+  "ambito": null,
+  "instrumentos": [
+   "vientos"
+  ],
+  "desde": 1971,
+  "hasta": 1971,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "franco-lorio",
+  "nombre": "Franco Lorio",
+  "ambito": null,
+  "instrumentos": [
+   "voz",
+   "vientos"
+  ],
+  "desde": 1996,
+  "hasta": 1996,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "franco-medici",
+  "nombre": "Franco Médici",
+  "ambito": null,
+  "instrumentos": [
+   "batería"
+  ],
+  "desde": 2007,
+  "hasta": 2007,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": true,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "franco-morales",
+  "nombre": "Franco Morales",
+  "ambito": null,
+  "instrumentos": [
+   "teclados"
+  ],
+  "desde": 1999,
+  "hasta": 2004,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "franco-porasso",
+  "nombre": "Franco Porasso",
+  "ambito": null,
+  "instrumentos": [
+   "voz",
+   "bajo"
+  ],
+  "desde": 1999,
+  "hasta": 1999,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "franco-ricciardi",
+  "nombre": "Franco Ricciardi",
+  "ambito": null,
+  "instrumentos": [],
+  "desde": 2011,
+  "hasta": 2011,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": true,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "freddy-gigena",
+  "nombre": "Freddy Gigena",
+  "ambito": null,
+  "instrumentos": [
+   "voz",
+   "vientos"
+  ],
+  "desde": 2003,
+  "hasta": 2003,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "gabriel-ashworth",
+  "nombre": "Gabriel Ashworth",
+  "ambito": null,
+  "instrumentos": [
+   "batería"
+  ],
+  "desde": 2005,
+  "hasta": 2005,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "gabriel-cabrera",
+  "nombre": "Gabriel Cabrera",
+  "ambito": null,
+  "instrumentos": [
+   "guitarra"
+  ],
+  "desde": 1988,
+  "hasta": 1988,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "gabriel-fontanilla",
+  "nombre": "Gabriel Fontanilla",
+  "ambito": null,
+  "instrumentos": [
+   "bajo"
+  ],
+  "desde": 1988,
+  "hasta": 1988,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "gabriel-gomez",
+  "nombre": "Gabriel Gomez",
+  "ambito": null,
+  "instrumentos": [
+   "bajo"
+  ],
+  "desde": 1998,
+  "hasta": 2005,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "gabriel-lombriz-paoloni",
+  "nombre": "Gabriel “Lombriz” Paoloni",
+  "ambito": null,
+  "instrumentos": [
+   "guitarra",
+   "voz"
+  ],
+  "desde": 1994,
+  "hasta": 2000,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": [
+   "“Lombris” Paoloni",
+   "“Lombriz” Paoloni"
+  ]
+ },
+ {
+  "id": "gabriel-radaelli",
+  "nombre": "Gabriel Radaelli",
+  "ambito": null,
+  "instrumentos": [
+   "guitarra",
+   "voz",
+   "bajo"
+  ],
+  "desde": 1979,
+  "hasta": 1993,
+  "descripcion": "Llegó a Río Cuarto a los ocho años. Armó Postdata con un compañero del secundario y es uno de los músicos más conectados del archivo. Desde 1990 trabajó también en bandas de cuarteto en Córdoba.",
+  "entrevista": {
+   "libro": "libro1",
+   "pagina": 135,
+   "fecha": "19 de enero de 2015"
+  },
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "gabriel-sola",
+  "nombre": "Gabriel Sola",
+  "ambito": null,
+  "instrumentos": [
+   "teclados"
+  ],
+  "desde": 1985,
+  "hasta": 1985,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "gabriel-tissera",
+  "nombre": "Gabriel Tissera",
+  "ambito": null,
+  "instrumentos": [
+   "batería"
+  ],
+  "desde": 2023,
+  "hasta": 2025,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": true,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "gaspar-carezzana",
+  "nombre": "Gaspar Carezzana",
+  "ambito": null,
+  "instrumentos": [
+   "bajo"
+  ],
+  "desde": 2006,
+  "hasta": 2006,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": true,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "gaston-tiembla-delirio-orquesta",
+  "nombre": "Gastón",
+  "ambito": "Tiembla Delirio Orquesta",
+  "instrumentos": [
+   "otros"
+  ],
+  "desde": 2006,
+  "hasta": 2007,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": true,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "gaston-castro",
+  "nombre": "Gastón Castro",
+  "ambito": null,
+  "instrumentos": [
+   "bajo"
+  ],
+  "desde": 1995,
+  "hasta": 1997,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "gaston-ferrero",
+  "nombre": "Gastón Ferrero",
+  "ambito": null,
+  "instrumentos": [
+   "guitarra"
+  ],
+  "desde": 2002,
+  "hasta": 2006,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "gaston-ortiz",
+  "nombre": "Gastón Ortiz",
+  "ambito": null,
+  "instrumentos": [
+   "guitarra"
+  ],
+  "desde": 1996,
+  "hasta": 1997,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "gaston-ramos",
+  "nombre": "Gastón Ramos",
+  "ambito": null,
+  "instrumentos": [
+   "batería",
+   "voz"
+  ],
+  "desde": 1997,
+  "hasta": 2002,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "gaston-rosso",
+  "nombre": "Gastón Rosso",
+  "ambito": null,
+  "instrumentos": [
+   "voz",
+   "guitarra"
+  ],
+  "desde": 2002,
+  "hasta": 2006,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "gera-grau",
+  "nombre": "Gera Grau",
+  "ambito": null,
+  "instrumentos": [
+   "bajo"
+  ],
+  "desde": 2000,
+  "hasta": 2005,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "gerardo-rodriguez",
+  "nombre": "Gerardo Rodríguez",
+  "ambito": null,
+  "instrumentos": [
+   "guitarra"
+  ],
+  "desde": 1984,
+  "hasta": 1984,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "gerardo-zabala",
+  "nombre": "Gerardo Zabala",
+  "ambito": null,
+  "instrumentos": [
+   "teclados"
+  ],
+  "desde": 2005,
+  "hasta": 2005,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "german-apa-aparicio",
+  "nombre": "Germán “Apa” Aparicio",
+  "ambito": null,
+  "instrumentos": [
+   "batería"
+  ],
+  "desde": 1994,
+  "hasta": 1994,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "german-el-flaco-concetti",
+  "nombre": "Germán “El Flaco” Concetti",
+  "ambito": null,
+  "instrumentos": [
+   "voz"
+  ],
+  "desde": 1994,
+  "hasta": 1994,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "german-forsberg",
+  "nombre": "Germán Forsberg",
+  "ambito": null,
+  "instrumentos": [
+   "batería"
+  ],
+  "desde": 1997,
+  "hasta": 2007,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": [
+   "German Forsberg"
+  ]
+ },
+ {
+  "id": "german-gringo-lescano",
+  "nombre": "Germán “Gringo” Lescano",
+  "ambito": null,
+  "instrumentos": [
+   "batería"
+  ],
+  "desde": 2007,
+  "hasta": 2007,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": true,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "german-ponce",
+  "nombre": "Germán Ponce",
+  "ambito": null,
+  "instrumentos": [
+   "guitarra",
+   "voz",
+   "bajo"
+  ],
+  "desde": 1984,
+  "hasta": 1987,
+  "descripcion": "Aprendió guitarra como autodidacta con la revista Cantarock. Debutó en el bajo con Crisis y después tocó la guitarra en Estrato Volcán. En 1988 se radicó en Rosario.",
+  "entrevista": {
+   "libro": "libro1",
+   "pagina": 171,
+   "fecha": "3 de noviembre de 2012"
+  },
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": [
+   "German Ponce"
+  ]
+ },
+ {
+  "id": "geronimo-arena",
+  "nombre": "Geronimo Arena",
+  "ambito": null,
+  "instrumentos": [
+   "batería"
+  ],
+  "desde": 2005,
+  "hasta": 2005,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "giuliano-capellini",
+  "nombre": "Giuliano Capellini",
+  "ambito": null,
+  "instrumentos": [
+   "voz",
+   "vientos"
+  ],
+  "desde": 2011,
+  "hasta": 2011,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": true,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "gonzalo-echevarria",
+  "nombre": "Gonzalo Echevarría",
+  "ambito": null,
+  "instrumentos": [
+   "voz"
+  ],
+  "desde": 2005,
+  "hasta": 2005,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "gonzalo-sallent",
+  "nombre": "Gonzalo Sallent",
+  "ambito": null,
+  "instrumentos": [
+   "voz",
+   "bajo"
+  ],
+  "desde": 1988,
+  "hasta": 1988,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "gonzalo-sinarle",
+  "nombre": "Gonzalo Sinarle",
+  "ambito": null,
+  "instrumentos": [
+   "guitarra"
+  ],
+  "desde": 1981,
+  "hasta": 1985,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "gordo-pellegrini",
+  "nombre": "Gordo Pellegrini",
+  "ambito": null,
+  "instrumentos": [
+   "guitarra"
+  ],
+  "desde": 1966,
+  "hasta": 1970,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "gringo-kingston-jam",
+  "nombre": "Gringo",
+  "ambito": "Kingston Jam",
+  "instrumentos": [
+   "batería"
+  ],
+  "desde": 2005,
+  "hasta": 2006,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "griselda-pecora",
+  "nombre": "Griselda Pécora",
+  "ambito": null,
+  "instrumentos": [],
+  "desde": 1975,
+  "hasta": 1979,
+  "descripcion": "Nacida en 1960, aprendió a tocar imitando a su hermano Jorge, bajista de Mandioca. Formó el dúo Aguazul con Sergio Korn, para el que musicalizaron poemas suyos. Escribió el prólogo de «Así éramos…».",
+  "entrevista": {
+   "libro": "libro1",
+   "pagina": 69,
+   "fecha": "5 de marzo de 2025"
+  },
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "gui-jay-todo",
+  "nombre": "Gui-Jay",
+  "ambito": "Todo",
+  "instrumentos": [
+   "bandejas"
+  ],
+  "desde": 2000,
+  "hasta": 2000,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "guillermo-trio-nessus",
+  "nombre": "Guillermo",
+  "ambito": "Trío Nessus",
+  "instrumentos": [
+   "voz",
+   "bajo"
+  ],
+  "desde": 1975,
+  "hasta": 1977,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "guillermo-martinelli",
+  "nombre": "Guillermo Martinelli",
+  "ambito": null,
+  "instrumentos": [
+   "voz",
+   "guitarra",
+   "bajo"
+  ],
+  "desde": 1981,
+  "hasta": 1988,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "guillermo-ocejo",
+  "nombre": "Guillermo Ocejo",
+  "ambito": null,
+  "instrumentos": [
+   "guitarra"
+  ],
+  "desde": 1971,
+  "hasta": 1974,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "guillermo-pedruzzi",
+  "nombre": "Guillermo Pedruzzi",
+  "ambito": null,
+  "instrumentos": [
+   "bajo"
+  ],
+  "desde": 1970,
+  "hasta": 1970,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "guillermo-yenaropulos",
+  "nombre": "Guillermo Yenaropulos",
+  "ambito": null,
+  "instrumentos": [
+   "bajo",
+   "voz"
+  ],
+  "desde": 1997,
+  "hasta": 2007,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": [
+   "Guille Yenaropulos",
+   "Guillermo Yenarópulos"
+  ]
+ },
+ {
+  "id": "gusano-ultimo-intento-ska",
+  "nombre": "Gusano",
+  "ambito": "Último Intento Ska",
+  "instrumentos": [
+   "bajo"
+  ],
+  "desde": 1998,
+  "hasta": 1998,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "gustavo-arruti",
+  "nombre": "Gustavo Arruti",
+  "ambito": null,
+  "instrumentos": [
+   "voz"
+  ],
+  "desde": 1995,
+  "hasta": 1997,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "gustavo-carucho-lepori",
+  "nombre": "Gustavo “Carucho” Lepori",
+  "ambito": null,
+  "instrumentos": [
+   "bajo",
+   "voz"
+  ],
+  "desde": 1995,
+  "hasta": 1995,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": [
+   "Gustavo Lepori"
+  ]
+ },
+ {
+  "id": "gustavo-chochi-sosa",
+  "nombre": "Gustavo “Chochi” Sosa",
+  "ambito": null,
+  "instrumentos": [
+   "guitarra"
+  ],
+  "desde": 1994,
+  "hasta": 1994,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "gustavo-funes",
+  "nombre": "Gustavo Funes",
+  "ambito": null,
+  "instrumentos": [
+   "batería"
+  ],
+  "desde": 1988,
+  "hasta": 1988,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "gustavo-genero",
+  "nombre": "Gustavo Género",
+  "ambito": null,
+  "instrumentos": [
+   "bajo",
+   "guitarra",
+   "batería"
+  ],
+  "desde": 1979,
+  "hasta": 1988,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "gustavo-gordo-maritano",
+  "nombre": "Gustavo “Gordo” Maritano",
+  "ambito": null,
+  "instrumentos": [
+   "bajo"
+  ],
+  "desde": 1998,
+  "hasta": 2000,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "gustavo-medina",
+  "nombre": "Gustavo Medina",
+  "ambito": null,
+  "instrumentos": [
+   "guitarra"
+  ],
+  "desde": 1970,
+  "hasta": 1974,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "gustavo-omixolo",
+  "nombre": "Gustavo Omixolo",
+  "ambito": null,
+  "instrumentos": [
+   "bajo",
+   "voz",
+   "batería"
+  ],
+  "desde": 2000,
+  "hasta": 2004,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "gustavo-taglialegna",
+  "nombre": "Gustavo Taglialegna",
+  "ambito": null,
+  "instrumentos": [
+   "guitarra"
+  ],
+  "desde": 1991,
+  "hasta": 1991,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "gustavo-torres",
+  "nombre": "Gustavo Torres",
+  "ambito": null,
+  "instrumentos": [
+   "bajo",
+   "teclados",
+   "guitarra"
+  ],
+  "desde": 1995,
+  "hasta": 2000,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "gustavo-tosco",
+  "nombre": "Gustavo Tosco",
+  "ambito": null,
+  "instrumentos": [
+   "batería"
+  ],
+  "desde": 2001,
+  "hasta": 2005,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "gustavo-velez",
+  "nombre": "Gustavo Vélez",
+  "ambito": null,
+  "instrumentos": [
+   "bajo"
+  ],
+  "desde": 1988,
+  "hasta": 1989,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "hector-sosa",
+  "nombre": "Héctor Sosa",
+  "ambito": null,
+  "instrumentos": [
+   "guitarra"
+  ],
+  "desde": 1997,
+  "hasta": 1997,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "hernan-fredes",
+  "nombre": "Hernán Fredes",
+  "ambito": null,
+  "instrumentos": [
+   "batería"
+  ],
+  "desde": 1996,
+  "hasta": 1996,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "hernan-tenreyro",
+  "nombre": "Hernán Tenreyro",
+  "ambito": null,
+  "instrumentos": [
+   "batería"
+  ],
+  "desde": 1988,
+  "hasta": 2001,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "hugo-arias",
+  "nombre": "Hugo Arias",
+  "ambito": null,
+  "instrumentos": [
+   "guitarra"
+  ],
+  "desde": 1975,
+  "hasta": 1979,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "hugo-avalos",
+  "nombre": "Hugo Avalos",
+  "ambito": null,
+  "instrumentos": [
+   "bajo"
+  ],
+  "desde": 1997,
+  "hasta": 1997,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "hugo-ayuso",
+  "nombre": "Hugo Ayuso",
+  "ambito": null,
+  "instrumentos": [
+   "voz",
+   "guitarra"
+  ],
+  "desde": 1996,
+  "hasta": 1999,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "hugo-gula-nievas",
+  "nombre": "Hugo “Gula” Nievas",
+  "ambito": null,
+  "instrumentos": [
+   "batería"
+  ],
+  "desde": 1995,
+  "hasta": 2005,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": [
+   "Hugo Nievas"
+  ]
+ },
+ {
+  "id": "hugo-medina",
+  "nombre": "Hugo Medina",
+  "ambito": null,
+  "instrumentos": [
+   "guitarra",
+   "voz"
+  ],
+  "desde": 1977,
+  "hasta": 1986,
+  "descripcion": "Nacido en 1959. A los once años veía ensayar a Goma de Mascar en el garaje de su casa y con tres acordes empezó a componer. Pasó por Sol de Papel, Huanaco Rock y Acuarela.",
+  "entrevista": {
+   "libro": "libro1",
+   "pagina": 113,
+   "fecha": "9 de mayo de 2025"
+  },
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "hugo-pastor",
+  "nombre": "Hugo Pastor",
+  "ambito": null,
+  "instrumentos": [
+   "teclados"
+  ],
+  "desde": 1999,
+  "hasta": 2000,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "hugo-perez",
+  "nombre": "Hugo Pérez",
+  "ambito": null,
+  "instrumentos": [
+   "bajo",
+   "guitarra"
+  ],
+  "desde": 1971,
+  "hasta": 1972,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "hugo-tejera",
+  "nombre": "Hugo Tejera",
+  "ambito": null,
+  "instrumentos": [
+   "guitarra"
+  ],
+  "desde": 2003,
+  "hasta": 2005,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "icaro-della-mea",
+  "nombre": "Icaro Della Mea",
+  "ambito": null,
+  "instrumentos": [
+   "batería"
+  ],
+  "desde": 2011,
+  "hasta": 2011,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": true,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "inaki-arsaute",
+  "nombre": "Iñaki Arsaute",
+  "ambito": null,
+  "instrumentos": [
+   "voz",
+   "guitarra"
+  ],
+  "desde": 2020,
+  "hasta": 2026,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": true,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "iris-tiembla-delirio-orquesta",
+  "nombre": "Iris",
+  "ambito": "Tiembla Delirio Orquesta",
+  "instrumentos": [
+   "voz"
+  ],
+  "desde": 2006,
+  "hasta": 2007,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": true,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "ivan-cacho-palacios",
+  "nombre": "Iván “Cacho” Palacios",
+  "ambito": null,
+  "instrumentos": [
+   "bajo"
+  ],
+  "desde": 1981,
+  "hasta": 1984,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": "En Mandrágora (1981) figura como «Iván Palacio»; se asume que es la misma persona.",
+  "preliminar": false,
+  "foto": null,
+  "variantes": [
+   "Iván Cacho Palacios",
+   "Iván Palacio"
+  ]
+ },
+ {
+  "id": "ives-corneli",
+  "nombre": "Ives Corneli",
+  "ambito": null,
+  "instrumentos": [
+   "voz"
+  ],
+  "desde": 1984,
+  "hasta": 1986,
+  "descripcion": "Estudió piano en el Conservatorio desde los siete años. Ganó un festival intercolegial con el Dúo Simpatía y en 1972 conoció a Daniel Bruhn, con quien cantó en Trama y luego a dúo.",
+  "entrevista": {
+   "libro": "libro1",
+   "pagina": 101,
+   "fecha": "21 de marzo de 2025",
+   "conjunta": "daniel-bruhn"
+  },
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": [
+   "Ives Cornelli"
+  ]
+ },
+ {
+  "id": "javier-kids-feelings-london",
+  "nombre": "Javier",
+  "ambito": "Kids Feelings / London",
+  "instrumentos": [
+   "bajo"
+  ],
+  "desde": 1997,
+  "hasta": 1999,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "javier-capello",
+  "nombre": "Javier Capello",
+  "ambito": null,
+  "instrumentos": [
+   "teclados"
+  ],
+  "desde": 1986,
+  "hasta": 1988,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "javier-coffio",
+  "nombre": "Javier Coffio",
+  "ambito": null,
+  "instrumentos": [
+   "voz"
+  ],
+  "desde": 1991,
+  "hasta": 1991,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "javier-ferniot",
+  "nombre": "Javier Ferniot",
+  "ambito": null,
+  "instrumentos": [],
+  "desde": 1987,
+  "hasta": 1993,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "javier-mussano",
+  "nombre": "Javier Mussano",
+  "ambito": null,
+  "instrumentos": [
+   "voz"
+  ],
+  "desde": 1987,
+  "hasta": 1988,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "jere-maza",
+  "nombre": "Jere Maza",
+  "ambito": null,
+  "instrumentos": [
+   "bajo"
+  ],
+  "desde": 2008,
+  "hasta": 2008,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": true,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "jeremias-gutierrez",
+  "nombre": "Jeremías Gutierrez",
+  "ambito": null,
+  "instrumentos": [
+   "batería"
+  ],
+  "desde": 2005,
+  "hasta": 2006,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "joaquin-chilano",
+  "nombre": "Joaquín Chilano",
+  "ambito": null,
+  "instrumentos": [
+   "bajo"
+  ],
+  "desde": 2002,
+  "hasta": 2005,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "jonathan-oyola",
+  "nombre": "Jonathan Oyola",
+  "ambito": null,
+  "instrumentos": [
+   "voz"
+  ],
+  "desde": 2008,
+  "hasta": 2012,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": true,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "jorge-dichiara",
+  "nombre": "Jorge Dichiara",
+  "ambito": null,
+  "instrumentos": [
+   "voz",
+   "teclados"
+  ],
+  "desde": 1986,
+  "hasta": 1986,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "jorge-dofo",
+  "nombre": "Jorge Dofo",
+  "ambito": null,
+  "instrumentos": [
+   "teclados"
+  ],
+  "desde": 1969,
+  "hasta": 1969,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "jorge-esmael",
+  "nombre": "Jorge Esmael",
+  "ambito": null,
+  "instrumentos": [
+   "bajo"
+  ],
+  "desde": 1996,
+  "hasta": 1996,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "jorge-gallegos",
+  "nombre": "Jorge Gallegos",
+  "ambito": null,
+  "instrumentos": [
+   "bajo"
+  ],
+  "desde": 1969,
+  "hasta": 1975,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "jorge-guinazu",
+  "nombre": "Jorge Guiñazú",
+  "ambito": null,
+  "instrumentos": [
+   "voz"
+  ],
+  "desde": 1991,
+  "hasta": 1992,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "jorge-martinelli",
+  "nombre": "Jorge Martinelli",
+  "ambito": null,
+  "instrumentos": [
+   "bajo",
+   "guitarra"
+  ],
+  "desde": 1979,
+  "hasta": 1984,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "jorge-munoz",
+  "nombre": "Jorge Muñoz",
+  "ambito": null,
+  "instrumentos": [
+   "batería"
+  ],
+  "desde": 2005,
+  "hasta": 2005,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "jorge-newbury",
+  "nombre": "Jorge Newbury",
+  "ambito": null,
+  "instrumentos": [
+   "guitarra"
+  ],
+  "desde": 1987,
+  "hasta": 1988,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "jorge-pecora",
+  "nombre": "Jorge Pécora",
+  "ambito": null,
+  "instrumentos": [
+   "bajo"
+  ],
+  "desde": 1971,
+  "hasta": 1974,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "jorge-sosa",
+  "nombre": "Jorge Sosa",
+  "ambito": null,
+  "instrumentos": [
+   "batería"
+  ],
+  "desde": 1997,
+  "hasta": 1997,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "jose-bertorello",
+  "nombre": "José Bertorello",
+  "ambito": null,
+  "instrumentos": [
+   "teclados"
+  ],
+  "desde": 2006,
+  "hasta": 2006,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": true,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "jose-canepa",
+  "nombre": "José Cánepa",
+  "ambito": null,
+  "instrumentos": [
+   "guitarra",
+   "bajo"
+  ],
+  "desde": 1979,
+  "hasta": 1986,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "jose-hernandez",
+  "nombre": "José Hernandez",
+  "ambito": null,
+  "instrumentos": [
+   "voz",
+   "guitarra"
+  ],
+  "desde": 2006,
+  "hasta": 2007,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": true,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "jose-ivy-ivulich",
+  "nombre": "José “Ivy” Ivulich",
+  "ambito": null,
+  "instrumentos": [
+   "vientos"
+  ],
+  "desde": 2003,
+  "hasta": 2011,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": [
+   "José \"Ivi\" Ivulich",
+   "José \"Ivy\" Ivulich",
+   "José Ivulich"
+  ]
+ },
+ {
+  "id": "jose-pasqualoni",
+  "nombre": "José Pasqualoni",
+  "ambito": null,
+  "instrumentos": [
+   "voz"
+  ],
+  "desde": 1999,
+  "hasta": 2007,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "jose-rearte",
+  "nombre": "José Rearte",
+  "ambito": null,
+  "instrumentos": [
+   "voz"
+  ],
+  "desde": 2001,
+  "hasta": 2006,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "juampi-angeli",
+  "nombre": "Juampi Angeli",
+  "ambito": null,
+  "instrumentos": [
+   "batería"
+  ],
+  "desde": 1997,
+  "hasta": 1999,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "juan-bracamonte",
+  "nombre": "Juan Bracamonte",
+  "ambito": null,
+  "instrumentos": [
+   "bajo"
+  ],
+  "desde": 1996,
+  "hasta": 1997,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "juan-chiaramello",
+  "nombre": "Juan Chiaramello",
+  "ambito": null,
+  "instrumentos": [
+   "guitarra"
+  ],
+  "desde": 1998,
+  "hasta": 1999,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "juan-conforte",
+  "nombre": "Juan Conforte",
+  "ambito": null,
+  "instrumentos": [
+   "guitarra"
+  ],
+  "desde": 1996,
+  "hasta": 1996,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "juan-cruz-chispiro-canepa",
+  "nombre": "Juan Cruz “Chispiro” Cánepa",
+  "ambito": null,
+  "instrumentos": [
+   "vientos"
+  ],
+  "desde": 2007,
+  "hasta": 2012,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": true,
+  "foto": null,
+  "variantes": [
+   "Chispiro",
+   "Juan Cruz Cánepa “Chispiro”"
+  ]
+ },
+ {
+  "id": "juan-cruz-palma-dutto",
+  "nombre": "Juan Cruz Palma Dutto",
+  "ambito": null,
+  "instrumentos": [
+   "batería"
+  ],
+  "desde": 2017,
+  "hasta": 2026,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": true,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "juan-cruz-puglisi",
+  "nombre": "Juan Cruz Puglisi",
+  "ambito": null,
+  "instrumentos": [
+   "guitarra"
+  ],
+  "desde": 2007,
+  "hasta": 2010,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": true,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "juan-guerrero",
+  "nombre": "Juan Guerrero",
+  "ambito": null,
+  "instrumentos": [
+   "voz",
+   "guitarra"
+  ],
+  "desde": 1995,
+  "hasta": 1995,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "juan-jaime",
+  "nombre": "Juan Jaime",
+  "ambito": null,
+  "instrumentos": [
+   "guitarra"
+  ],
+  "desde": 2007,
+  "hasta": 2007,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": true,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "juan-jaldo",
+  "nombre": "Juan Jaldo",
+  "ambito": null,
+  "instrumentos": [
+   "batería"
+  ],
+  "desde": 1998,
+  "hasta": 1998,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "juan-manuel-hermida",
+  "nombre": "Juan Manuel Hermida",
+  "ambito": null,
+  "instrumentos": [
+   "guitarra",
+   "voz"
+  ],
+  "desde": 1997,
+  "hasta": 2006,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "juan-manuel-jaime",
+  "nombre": "Juan Manuel Jaime",
+  "ambito": null,
+  "instrumentos": [
+   "bajo"
+  ],
+  "desde": 2000,
+  "hasta": 2003,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "juan-manuel-memo-capitan-scarlatta",
+  "nombre": "Juan Manuel “Memo”",
+  "ambito": "Capitán Scarlatta",
+  "instrumentos": [
+   "bajo"
+  ],
+  "desde": 1999,
+  "hasta": 2000,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "juan-martin-sosa",
+  "nombre": "Juan Martín Sosa",
+  "ambito": null,
+  "instrumentos": [
+   "batería"
+  ],
+  "desde": 2008,
+  "hasta": 2026,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": true,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "juan-nono-tealdi",
+  "nombre": "Juan “Nono” Tealdi",
+  "ambito": null,
+  "instrumentos": [
+   "batería"
+  ],
+  "desde": 1968,
+  "hasta": 1972,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": [
+   "Juan Nono Tealdi"
+  ]
+ },
+ {
+  "id": "juan-pablo-reviglio",
+  "nombre": "Juan Pablo Reviglio",
+  "ambito": null,
+  "instrumentos": [
+   "bajo"
+  ],
+  "desde": 2011,
+  "hasta": 2011,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": true,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "juan-pablo-zurita",
+  "nombre": "Juan Pablo Zurita",
+  "ambito": null,
+  "instrumentos": [
+   "batería"
+  ],
+  "desde": 1988,
+  "hasta": 1988,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "juan-rayson",
+  "nombre": "Juan Rayson",
+  "ambito": null,
+  "instrumentos": [],
+  "desde": 2011,
+  "hasta": 2011,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": true,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "juan-ribolsi",
+  "nombre": "Juan Ribolsi",
+  "ambito": null,
+  "instrumentos": [],
+  "desde": 2011,
+  "hasta": 2011,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": true,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "juan-rossi",
+  "nombre": "Juan Rossi",
+  "ambito": null,
+  "instrumentos": [],
+  "desde": 2004,
+  "hasta": 2004,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "juan-sassatelli",
+  "nombre": "Juan Sassatelli",
+  "ambito": null,
+  "instrumentos": [
+   "batería"
+  ],
+  "desde": 1999,
+  "hasta": 2000,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "juan-venancio-marchio",
+  "nombre": "Juan Venancio Marchio",
+  "ambito": null,
+  "instrumentos": [
+   "voz",
+   "guitarra"
+  ],
+  "desde": 2020,
+  "hasta": 2026,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": true,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "juanchi-sol-latino",
+  "nombre": "Juanchi",
+  "ambito": "Sol Latino",
+  "instrumentos": [
+   "batería"
+  ],
+  "desde": 1997,
+  "hasta": 1999,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "juanchi-giacobone",
+  "nombre": "Juanchi Giacobone",
+  "ambito": null,
+  "instrumentos": [
+   "guitarra"
+  ],
+  "desde": 2008,
+  "hasta": 2010,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": true,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "juanjo-alvarez",
+  "nombre": "Juanjo Álvarez",
+  "ambito": null,
+  "instrumentos": [
+   "guitarra",
+   "voz"
+  ],
+  "desde": 1999,
+  "hasta": 2003,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "juanma-kids-feelings-london",
+  "nombre": "Juanma",
+  "ambito": "Kids Feelings / London",
+  "instrumentos": [
+   "guitarra"
+  ],
+  "desde": 1997,
+  "hasta": 2003,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "juanma-landa",
+  "nombre": "Juanma Landa",
+  "ambito": null,
+  "instrumentos": [
+   "voz",
+   "guitarra"
+  ],
+  "desde": 2004,
+  "hasta": 2010,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "juanse-cejas",
+  "nombre": "Juanse Cejas",
+  "ambito": null,
+  "instrumentos": [
+   "voz",
+   "bajo"
+  ],
+  "desde": 2023,
+  "hasta": 2025,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": true,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "julian-muzzolon",
+  "nombre": "Julián Muzzolon",
+  "ambito": null,
+  "instrumentos": [
+   "batería"
+  ],
+  "desde": 2003,
+  "hasta": 2005,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": [
+   "Julian Muzzolon"
+  ]
+ },
+ {
+  "id": "julian-wagner",
+  "nombre": "Julián Wagner",
+  "ambito": null,
+  "instrumentos": [
+   "guitarra",
+   "voz"
+  ],
+  "desde": 2000,
+  "hasta": 2026,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": [
+   "Julian Wagner",
+   "Julian “Hul” Wagner"
+  ]
+ },
+ {
+  "id": "julio-aranguez",
+  "nombre": "Julio Aranguez",
+  "ambito": null,
+  "instrumentos": [
+   "bajo"
+  ],
+  "desde": 1984,
+  "hasta": 1985,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "julio-gonzalez",
+  "nombre": "Julio González",
+  "ambito": null,
+  "instrumentos": [
+   "voz",
+   "teclados"
+  ],
+  "desde": 1987,
+  "hasta": 1988,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "julio-prados",
+  "nombre": "Julio Prados",
+  "ambito": null,
+  "instrumentos": [
+   "batería"
+  ],
+  "desde": 2004,
+  "hasta": 2004,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "julio-trejo",
+  "nombre": "Julio Trejo",
+  "ambito": null,
+  "instrumentos": [
+   "batería"
+  ],
+  "desde": 1988,
+  "hasta": 1988,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "kilo-olguin",
+  "nombre": "Kilo Olguin",
+  "ambito": null,
+  "instrumentos": [
+   "batería"
+  ],
+  "desde": 1967,
+  "hasta": 1968,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "lautaro-ultimo-intento-ska",
+  "nombre": "Lautaro",
+  "ambito": "Último Intento Ska",
+  "instrumentos": [
+   "guitarra"
+  ],
+  "desde": 1998,
+  "hasta": 1998,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "leandro-aostri",
+  "nombre": "Leandro Aostri",
+  "ambito": null,
+  "instrumentos": [],
+  "desde": 1987,
+  "hasta": 1987,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "leandro-palma",
+  "nombre": "Leandro Palma",
+  "ambito": null,
+  "instrumentos": [
+   "batería"
+  ],
+  "desde": 1994,
+  "hasta": 1996,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "leandro-pereyra",
+  "nombre": "Leandro Pereyra",
+  "ambito": null,
+  "instrumentos": [
+   "voz",
+   "guitarra"
+  ],
+  "desde": 2005,
+  "hasta": 2005,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "leandro-ponce-de-leon",
+  "nombre": "Leandro Ponce de León",
+  "ambito": null,
+  "instrumentos": [
+   "guitarra"
+  ],
+  "desde": 1999,
+  "hasta": 2000,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "leandro-ramallo",
+  "nombre": "Leandro Ramallo",
+  "ambito": null,
+  "instrumentos": [
+   "guitarra",
+   "bajo"
+  ],
+  "desde": 1997,
+  "hasta": 2001,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "leo-canada",
+  "nombre": "Leo Cañada",
+  "ambito": null,
+  "instrumentos": [
+   "bajo"
+  ],
+  "desde": 1998,
+  "hasta": 1999,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "leonardo-leo-fagiano",
+  "nombre": "Leonardo “Leo” Fagiano",
+  "ambito": null,
+  "instrumentos": [
+   "teclados"
+  ],
+  "desde": 1987,
+  "hasta": 2000,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": [
+   "Leo Fagiano",
+   "Leonardo Fagiano"
+  ]
+ },
+ {
+  "id": "leonardo-leo-riera",
+  "nombre": "Leonardo “Leo” Riera",
+  "ambito": null,
+  "instrumentos": [
+   "voz",
+   "guitarra"
+  ],
+  "desde": 2000,
+  "hasta": 2007,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": [
+   "Leo Riera",
+   "Leonardo Riera"
+  ]
+ },
+ {
+  "id": "leonardo-sanchez",
+  "nombre": "Leonardo Sanchez",
+  "ambito": null,
+  "instrumentos": [
+   "bajo"
+  ],
+  "desde": 2008,
+  "hasta": 2010,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": true,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "leto-ultimo-intento-ska",
+  "nombre": "Leto",
+  "ambito": "Último Intento Ska",
+  "instrumentos": [
+   "batería"
+  ],
+  "desde": 1998,
+  "hasta": 1998,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "lino-gonzalez",
+  "nombre": "Lino González",
+  "ambito": null,
+  "instrumentos": [
+   "voz",
+   "guitarra",
+   "teclados"
+  ],
+  "desde": 1999,
+  "hasta": 2000,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "lucas-cerioni",
+  "nombre": "Lucas Cerioni",
+  "ambito": null,
+  "instrumentos": [
+   "guitarra"
+  ],
+  "desde": 1994,
+  "hasta": 1997,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "lucas-gasse",
+  "nombre": "Lucas Gasse",
+  "ambito": null,
+  "instrumentos": [
+   "voz"
+  ],
+  "desde": 1999,
+  "hasta": 2000,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "lucas-irenne",
+  "nombre": "Lucas Irenne",
+  "ambito": null,
+  "instrumentos": [
+   "guitarra"
+  ],
+  "desde": 2011,
+  "hasta": 2012,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": true,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "lucas-marcheggiano",
+  "nombre": "Lucas Marcheggiano",
+  "ambito": null,
+  "instrumentos": [
+   "bajo"
+  ],
+  "desde": 1986,
+  "hasta": 1986,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "luciano-altamirano",
+  "nombre": "Luciano Altamirano",
+  "ambito": null,
+  "instrumentos": [
+   "bajo",
+   "voz"
+  ],
+  "desde": 1995,
+  "hasta": 2012,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "luciano-chaparro",
+  "nombre": "Luciano Chaparro",
+  "ambito": null,
+  "instrumentos": [
+   "bajo"
+  ],
+  "desde": 1997,
+  "hasta": 2000,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "luciano-gentile",
+  "nombre": "Luciano Gentile",
+  "ambito": null,
+  "instrumentos": [],
+  "desde": 2011,
+  "hasta": 2011,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": true,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "luciano-giacomuzzi",
+  "nombre": "Luciano Giacomuzzi",
+  "ambito": null,
+  "instrumentos": [
+   "voz"
+  ],
+  "desde": 1996,
+  "hasta": 1997,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "luciano-gregotti",
+  "nombre": "Luciano Gregotti",
+  "ambito": null,
+  "instrumentos": [
+   "voz"
+  ],
+  "desde": 1999,
+  "hasta": 1999,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "luciano-olaizola-pouler",
+  "nombre": "Luciano Olaizola Pouler",
+  "ambito": null,
+  "instrumentos": [
+   "voz",
+   "guitarra"
+  ],
+  "desde": 1997,
+  "hasta": 2012,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "lucio-di-santo",
+  "nombre": "Lucio Di Santo",
+  "ambito": null,
+  "instrumentos": [
+   "guitarra"
+  ],
+  "desde": 2001,
+  "hasta": 2002,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "lucio-valetti",
+  "nombre": "Lucio Valetti",
+  "ambito": null,
+  "instrumentos": [
+   "guitarra"
+  ],
+  "desde": 1999,
+  "hasta": 2005,
+  "descripcion": "Nacido en Tres Arroyos, llegó a Río Cuarto a los seis años. Se volcó al blues y al rock and roll y desde 1999 tocó en Jerry y La Corrosiva, Big Babousa, Naturae, La Phoenix y Clemente Bizarro.",
+  "entrevista": {
+   "libro": "libro2",
+   "pagina": 219,
+   "fecha": "29 de julio de 2012"
+  },
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "luis-altamirano",
+  "nombre": "Luis Altamirano",
+  "ambito": null,
+  "instrumentos": [
+   "voz",
+   "guitarra"
+  ],
+  "desde": 1969,
+  "hasta": 1969,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "luis-bagatolli",
+  "nombre": "Luis Bagatolli",
+  "ambito": null,
+  "instrumentos": [
+   "bajo"
+  ],
+  "desde": 1982,
+  "hasta": 1986,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "luis-gattari",
+  "nombre": "Luis Gattari",
+  "ambito": null,
+  "instrumentos": [],
+  "desde": 1968,
+  "hasta": 1968,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "luis-gonzalez",
+  "nombre": "Luis González",
+  "ambito": null,
+  "instrumentos": [
+   "voz",
+   "bajo"
+  ],
+  "desde": 1998,
+  "hasta": 1999,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "luis-m",
+  "nombre": "Luis M",
+  "ambito": null,
+  "instrumentos": [
+   "vientos"
+  ],
+  "desde": 1997,
+  "hasta": 1999,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "luis-maria",
+  "nombre": "Luis María",
+  "ambito": null,
+  "instrumentos": [
+   "bajo"
+  ],
+  "desde": 2000,
+  "hasta": 2003,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "luis-monteiro",
+  "nombre": "Luis Monteiro",
+  "ambito": null,
+  "instrumentos": [
+   "guitarra"
+  ],
+  "desde": 1971,
+  "hasta": 1971,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "luis-panella",
+  "nombre": "Luis Panella",
+  "ambito": null,
+  "instrumentos": [
+   "teclados"
+  ],
+  "desde": 1972,
+  "hasta": 1972,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "luis-righetti",
+  "nombre": "Luis Righetti",
+  "ambito": null,
+  "instrumentos": [
+   "voz",
+   "guitarra"
+  ],
+  "desde": 1979,
+  "hasta": 1982,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "luis-sisali",
+  "nombre": "Luis Sisali",
+  "ambito": null,
+  "instrumentos": [
+   "bajo"
+  ],
+  "desde": 1978,
+  "hasta": 1978,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "lulo-gaston",
+  "nombre": "Lulo Gastón",
+  "ambito": null,
+  "instrumentos": [
+   "vientos"
+  ],
+  "desde": 1987,
+  "hasta": 1988,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "manuel-rodriguez",
+  "nombre": "Manuel Rodríguez",
+  "ambito": null,
+  "instrumentos": [
+   "voz",
+   "teclados"
+  ],
+  "desde": 2006,
+  "hasta": 2006,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": true,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "marcelo-los-hijos-de-la-offelia",
+  "nombre": "Marcelo",
+  "ambito": "Los Hijos de la Offelia",
+  "instrumentos": [
+   "voz",
+   "guitarra"
+  ],
+  "desde": 2005,
+  "hasta": 2005,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "marcelo-benavidez",
+  "nombre": "Marcelo Benavidez",
+  "ambito": null,
+  "instrumentos": [
+   "vientos"
+  ],
+  "desde": 1999,
+  "hasta": 1999,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "marcelo-bonyuan",
+  "nombre": "Marcelo Bonyuan",
+  "ambito": null,
+  "instrumentos": [
+   "voz"
+  ],
+  "desde": 2008,
+  "hasta": 2010,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": true,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "marcelo-bringas",
+  "nombre": "Marcelo Bringas",
+  "ambito": null,
+  "instrumentos": [
+   "voz",
+   "guitarra"
+  ],
+  "desde": 1996,
+  "hasta": 1997,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "marcelo-cepeda",
+  "nombre": "Marcelo Cepeda",
+  "ambito": null,
+  "instrumentos": [
+   "batería"
+  ],
+  "desde": 1984,
+  "hasta": 1987,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "marcelo-farina",
+  "nombre": "Marcelo Farina",
+  "ambito": null,
+  "instrumentos": [
+   "batería"
+  ],
+  "desde": 1988,
+  "hasta": 1988,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "marcelo-frankel",
+  "nombre": "Marcelo Frankel",
+  "ambito": null,
+  "instrumentos": [
+   "batería",
+   "voz"
+  ],
+  "desde": 1982,
+  "hasta": 2007,
+  "descripcion": "Se crió en Mackenna, donde a los seis años ya tenía una batería. Fue el baterista de Déficit, Deimos, Analgésico y Estrellas y Gusanos, entre otras.",
+  "entrevista": {
+   "libro": "libro1",
+   "pagina": 153,
+   "fecha": "22 de enero de 2025"
+  },
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "marcelo-genero",
+  "nombre": "Marcelo Género",
+  "ambito": null,
+  "instrumentos": [
+   "guitarra",
+   "voz"
+  ],
+  "desde": 1979,
+  "hasta": 2000,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "marcelo-gutierrez",
+  "nombre": "Marcelo Gutiérrez",
+  "ambito": null,
+  "instrumentos": [
+   "batería"
+  ],
+  "desde": 1979,
+  "hasta": 1984,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": [
+   "Marcelo Gutierrez"
+  ]
+ },
+ {
+  "id": "marcelo-lucero",
+  "nombre": "Marcelo Lucero",
+  "ambito": null,
+  "instrumentos": [
+   "guitarra"
+  ],
+  "desde": 2002,
+  "hasta": 2006,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "marcelo-macias",
+  "nombre": "Marcelo Macias",
+  "ambito": null,
+  "instrumentos": [
+   "voz",
+   "guitarra"
+  ],
+  "desde": 1989,
+  "hasta": 1989,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "marcelo-medina",
+  "nombre": "Marcelo Medina",
+  "ambito": null,
+  "instrumentos": [
+   "voz",
+   "guitarra"
+  ],
+  "desde": 1971,
+  "hasta": 1974,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "marcelo-pagliasso",
+  "nombre": "Marcelo Pagliasso",
+  "ambito": null,
+  "instrumentos": [
+   "voz",
+   "bajo"
+  ],
+  "desde": 1988,
+  "hasta": 1988,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "marcelo-rivero",
+  "nombre": "Marcelo Rivero",
+  "ambito": null,
+  "instrumentos": [
+   "guitarra",
+   "voz"
+  ],
+  "desde": 1996,
+  "hasta": 1997,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": [
+   "Marcelo Ribero"
+  ]
+ },
+ {
+  "id": "marcelo-salinas",
+  "nombre": "Marcelo Salinas",
+  "ambito": null,
+  "instrumentos": [
+   "batería"
+  ],
+  "desde": 1988,
+  "hasta": 1988,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "marcelo-sosa",
+  "nombre": "Marcelo Sosa",
+  "ambito": null,
+  "instrumentos": [
+   "guitarra"
+  ],
+  "desde": 1999,
+  "hasta": 2003,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "marcelo-terzo",
+  "nombre": "Marcelo Terzo",
+  "ambito": null,
+  "instrumentos": [
+   "batería"
+  ],
+  "desde": 1981,
+  "hasta": 1982,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "marcos-fernandez",
+  "nombre": "Marcos Fernández",
+  "ambito": null,
+  "instrumentos": [
+   "voz",
+   "guitarra",
+   "teclados",
+   "bajo"
+  ],
+  "desde": 1994,
+  "hasta": 2001,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": [
+   "Marcos Fernandez"
+  ]
+ },
+ {
+  "id": "marcos-gaumet",
+  "nombre": "Marcos Gaumet",
+  "ambito": null,
+  "instrumentos": [
+   "bajo",
+   "voz"
+  ],
+  "desde": 1995,
+  "hasta": 2007,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": [
+   "Marcos Gaunet"
+  ]
+ },
+ {
+  "id": "marcos-passeti",
+  "nombre": "Marcos Passeti",
+  "ambito": null,
+  "instrumentos": [
+   "voz"
+  ],
+  "desde": 1996,
+  "hasta": 1996,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "marcos-salazar",
+  "nombre": "Marcos Salazar",
+  "ambito": null,
+  "instrumentos": [
+   "voz",
+   "batería"
+  ],
+  "desde": 2007,
+  "hasta": 2010,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": true,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "maria-angelica-angie-canepa",
+  "nombre": "María Angélica “Angie” Cánepa",
+  "ambito": null,
+  "instrumentos": [
+   "teclados",
+   "voz"
+  ],
+  "desde": 1988,
+  "hasta": 1993,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": [
+   "Angie Cánepa",
+   "Angélica Canepa",
+   "María Angélica Cánepa"
+  ]
+ },
+ {
+  "id": "maria-eugenia-savini",
+  "nombre": "María Eugenia Savini",
+  "ambito": null,
+  "instrumentos": [
+   "otros"
+  ],
+  "desde": 2006,
+  "hasta": 2006,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": true,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "mariana-barron",
+  "nombre": "Mariana Barron",
+  "ambito": null,
+  "instrumentos": [
+   "voz"
+  ],
+  "desde": 1999,
+  "hasta": 2005,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "mariana-di-salvo",
+  "nombre": "Mariana Di Salvo",
+  "ambito": null,
+  "instrumentos": [
+   "vientos"
+  ],
+  "desde": 1987,
+  "hasta": 1987,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "mariana-palacios",
+  "nombre": "Mariana Palacios",
+  "ambito": null,
+  "instrumentos": [
+   "voz"
+  ],
+  "desde": 1994,
+  "hasta": 1994,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "mariano-correa",
+  "nombre": "Mariano Correa",
+  "ambito": null,
+  "instrumentos": [
+   "vientos"
+  ],
+  "desde": 1998,
+  "hasta": 2000,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": [
+   "Mariano “Bronce mágico” Correa"
+  ]
+ },
+ {
+  "id": "mariano-degli",
+  "nombre": "Mariano Degli",
+  "ambito": null,
+  "instrumentos": [
+   "voz",
+   "vientos"
+  ],
+  "desde": 1999,
+  "hasta": 2000,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "mariano-donadio",
+  "nombre": "Mariano Donadio",
+  "ambito": null,
+  "instrumentos": [],
+  "desde": 2004,
+  "hasta": 2004,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "mariano-maciero",
+  "nombre": "Mariano Maciero",
+  "ambito": null,
+  "instrumentos": [
+   "batería"
+  ],
+  "desde": 1995,
+  "hasta": 1997,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "mariano-morero",
+  "nombre": "Mariano Morero",
+  "ambito": null,
+  "instrumentos": [
+   "guitarra",
+   "voz"
+  ],
+  "desde": 2007,
+  "hasta": 2026,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": true,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "mariano-oyola",
+  "nombre": "Mariano Oyola",
+  "ambito": null,
+  "instrumentos": [
+   "voz",
+   "bajo"
+  ],
+  "desde": 2017,
+  "hasta": 2026,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": true,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "mariano-villegas",
+  "nombre": "Mariano Villegas",
+  "ambito": null,
+  "instrumentos": [
+   "guitarra",
+   "voz",
+   "bajo"
+  ],
+  "desde": 1984,
+  "hasta": 2005,
+  "descripcion": "El músico con más bandas del archivo: de Distorsión en 1984 a Laudanos en 2005. Los testimonios lo recuerdan de chico, presente en todos los recitales.",
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "mario-cerioni",
+  "nombre": "Mario Cerioni",
+  "ambito": null,
+  "instrumentos": [],
+  "desde": 1987,
+  "hasta": 1987,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "mario-contreras",
+  "nombre": "Mario Contreras",
+  "ambito": null,
+  "instrumentos": [
+   "batería"
+  ],
+  "desde": 1969,
+  "hasta": 1969,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "mario-ledesma",
+  "nombre": "Mario Ledesma",
+  "ambito": null,
+  "instrumentos": [
+   "voz",
+   "guitarra",
+   "bajo"
+  ],
+  "desde": 1968,
+  "hasta": 1972,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "mario-malano",
+  "nombre": "Mario Malano",
+  "ambito": null,
+  "instrumentos": [
+   "batería"
+  ],
+  "desde": 1981,
+  "hasta": 1981,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "mario-perez",
+  "nombre": "Mario Pérez",
+  "ambito": null,
+  "instrumentos": [
+   "batería",
+   "voz"
+  ],
+  "desde": 2002,
+  "hasta": 2006,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "mario-pizzolito",
+  "nombre": "Mario Pizzolito",
+  "ambito": null,
+  "instrumentos": [
+   "batería"
+  ],
+  "desde": 1972,
+  "hasta": 1972,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "mario-robledo",
+  "nombre": "Mario Robledo",
+  "ambito": null,
+  "instrumentos": [
+   "voz"
+  ],
+  "desde": 1995,
+  "hasta": 1995,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "mario-tenreyro",
+  "nombre": "Mario Tenreyro",
+  "ambito": null,
+  "instrumentos": [
+   "batería"
+  ],
+  "desde": 1987,
+  "hasta": 1987,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "mario-varrenti",
+  "nombre": "Mario Varrenti",
+  "ambito": null,
+  "instrumentos": [
+   "bajo"
+  ],
+  "desde": 1983,
+  "hasta": 1997,
+  "descripcion": "Bajista de Dossier, banda de la que se declara el fan número uno. Eligió el bajo por Steve Harris, de Iron Maiden.",
+  "entrevista": {
+   "libro": "libro1",
+   "pagina": 183,
+   "fecha": "19 de febrero de 2025"
+  },
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "marisa-coyos",
+  "nombre": "Marisa Coyos",
+  "ambito": null,
+  "instrumentos": [
+   "batería"
+  ],
+  "desde": 2003,
+  "hasta": 2005,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "martin-benitez",
+  "nombre": "Martín Benítez",
+  "ambito": null,
+  "instrumentos": [
+   "guitarra",
+   "voz"
+  ],
+  "desde": 1999,
+  "hasta": 2007,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": [
+   "Martín Benitez"
+  ]
+ },
+ {
+  "id": "martin-caverna-angelino",
+  "nombre": "Martín “Caverna” Angelino",
+  "ambito": null,
+  "instrumentos": [
+   "bajo",
+   "vientos",
+   "voz"
+  ],
+  "desde": 1991,
+  "hasta": 2004,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": [
+   "Martin Caverna Angelino",
+   "Martín Angelino"
+  ]
+ },
+ {
+  "id": "martin-diaz",
+  "nombre": "Martín Díaz",
+  "ambito": null,
+  "instrumentos": [
+   "voz"
+  ],
+  "desde": 1996,
+  "hasta": 1996,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "martin-fernandez",
+  "nombre": "Martín Fernández",
+  "ambito": null,
+  "instrumentos": [
+   "bajo"
+  ],
+  "desde": 2000,
+  "hasta": 2001,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "martin-ficco",
+  "nombre": "Martín Ficco",
+  "ambito": null,
+  "instrumentos": [
+   "guitarra"
+  ],
+  "desde": 1982,
+  "hasta": 1984,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "martin-guezuraga",
+  "nombre": "Martín Guezuraga",
+  "ambito": null,
+  "instrumentos": [
+   "voz",
+   "teclados"
+  ],
+  "desde": 1988,
+  "hasta": 1988,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "martin-machin-quiroga",
+  "nombre": "Martín “Machín” Quiroga",
+  "ambito": null,
+  "instrumentos": [
+   "guitarra",
+   "bajo"
+  ],
+  "desde": 1994,
+  "hasta": 2005,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": "En Juanita La Meona figura como «Martín Quiroga» en bajo; se asume que es la misma persona.",
+  "preliminar": false,
+  "foto": null,
+  "variantes": [
+   "Martín Quiroga",
+   "Martín “Machin” Quiroga"
+  ]
+ },
+ {
+  "id": "martin-morales",
+  "nombre": "Martín Morales",
+  "ambito": null,
+  "instrumentos": [],
+  "desde": 1997,
+  "hasta": 1997,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "martin-perez",
+  "nombre": "Martín Pérez",
+  "ambito": null,
+  "instrumentos": [
+   "batería"
+  ],
+  "desde": 1982,
+  "hasta": 1984,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "martin-robledo",
+  "nombre": "Martín Robledo",
+  "ambito": null,
+  "instrumentos": [
+   "guitarra"
+  ],
+  "desde": 1995,
+  "hasta": 1997,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "martin-roccia",
+  "nombre": "Martin Roccia",
+  "ambito": null,
+  "instrumentos": [
+   "batería"
+  ],
+  "desde": 1996,
+  "hasta": 1996,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "martin-rossia",
+  "nombre": "Martín Rossia",
+  "ambito": null,
+  "instrumentos": [
+   "batería"
+  ],
+  "desde": 1994,
+  "hasta": 1994,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "martin-tamiozzo",
+  "nombre": "Martín Tamiozzo",
+  "ambito": null,
+  "instrumentos": [
+   "voz",
+   "bajo"
+  ],
+  "desde": 1991,
+  "hasta": 2000,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "matias-ameri",
+  "nombre": "Matías Ameri",
+  "ambito": null,
+  "instrumentos": [
+   "guitarra"
+  ],
+  "desde": 2003,
+  "hasta": 2004,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "matias-giuliani",
+  "nombre": "Matias Giuliani",
+  "ambito": null,
+  "instrumentos": [
+   "bajo"
+  ],
+  "desde": 2005,
+  "hasta": 2005,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "matias-gomez",
+  "nombre": "Matias Gómez",
+  "ambito": null,
+  "instrumentos": [
+   "vientos"
+  ],
+  "desde": 2006,
+  "hasta": 2007,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": true,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "matias-mercau",
+  "nombre": "Matías Mercau",
+  "ambito": null,
+  "instrumentos": [
+   "guitarra"
+  ],
+  "desde": 1997,
+  "hasta": 1997,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "matias-ponce-de-leon",
+  "nombre": "Matias Ponce de León",
+  "ambito": null,
+  "instrumentos": [
+   "batería"
+  ],
+  "desde": 2011,
+  "hasta": 2018,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": true,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "matias-serra",
+  "nombre": "Matias Serra",
+  "ambito": null,
+  "instrumentos": [
+   "batería"
+  ],
+  "desde": 2005,
+  "hasta": 2012,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "mauricio-scorcetti",
+  "nombre": "Mauricio Scorcetti",
+  "ambito": null,
+  "instrumentos": [
+   "voz",
+   "guitarra"
+  ],
+  "desde": 1995,
+  "hasta": 1995,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "mauricio-silva",
+  "nombre": "Mauricio Silva",
+  "ambito": null,
+  "instrumentos": [
+   "voz",
+   "batería"
+  ],
+  "desde": 2002,
+  "hasta": 2006,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "mauro-aguero",
+  "nombre": "Mauro Agüero",
+  "ambito": null,
+  "instrumentos": [
+   "guitarra"
+  ],
+  "desde": 1992,
+  "hasta": 1994,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "mauro-belotti",
+  "nombre": "Mauro Belotti",
+  "ambito": null,
+  "instrumentos": [
+   "guitarra"
+  ],
+  "desde": 2006,
+  "hasta": 2006,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": true,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "mauro-zucatzky",
+  "nombre": "Mauro Zucatzky",
+  "ambito": null,
+  "instrumentos": [
+   "guitarra"
+  ],
+  "desde": 2004,
+  "hasta": 2005,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "maxi-lucero",
+  "nombre": "Maxi Lucero",
+  "ambito": null,
+  "instrumentos": [
+   "guitarra",
+   "voz"
+  ],
+  "desde": 1994,
+  "hasta": 2007,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "maximiliano-maxi-monge",
+  "nombre": "Maximiliano “Maxi” Monge",
+  "ambito": null,
+  "instrumentos": [
+   "voz",
+   "guitarra"
+  ],
+  "desde": 1997,
+  "hasta": 2001,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": [
+   "Maxi Monge",
+   "Maximiliano Monge"
+  ]
+ },
+ {
+  "id": "miguel-garcia",
+  "nombre": "Miguel García",
+  "ambito": null,
+  "instrumentos": [
+   "teclados"
+  ],
+  "desde": 1984,
+  "hasta": 1988,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": [
+   "Miguel Garcia"
+  ]
+ },
+ {
+  "id": "miguel-lunardi",
+  "nombre": "Miguel Lunardi",
+  "ambito": null,
+  "instrumentos": [
+   "batería"
+  ],
+  "desde": 1979,
+  "hasta": 1980,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "mily-kids-feelings-london",
+  "nombre": "Mily",
+  "ambito": "Kids Feelings / London",
+  "instrumentos": [
+   "voz"
+  ],
+  "desde": 1997,
+  "hasta": 2003,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "nahuel-munoz",
+  "nombre": "Nahuel Muñoz",
+  "ambito": null,
+  "instrumentos": [
+   "guitarra",
+   "voz",
+   "bajo"
+  ],
+  "desde": 2003,
+  "hasta": 2026,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "natalia-lunardi",
+  "nombre": "Natalia Lunardi",
+  "ambito": null,
+  "instrumentos": [
+   "batería"
+  ],
+  "desde": 2003,
+  "hasta": 2004,
+  "descripcion": "Nacida en 1986, se inclinó por la percusión desde chica. Fue la baterista de Quepachamama.",
+  "entrevista": {
+   "libro": "libro2",
+   "pagina": 237,
+   "fecha": "25 de junio de 2026"
+  },
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "natalia-rossia",
+  "nombre": "Natalia Rossia",
+  "ambito": null,
+  "instrumentos": [
+   "voz"
+  ],
+  "desde": 1994,
+  "hasta": 1994,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "negro-navarro",
+  "nombre": "Negro Navarro",
+  "ambito": null,
+  "instrumentos": [
+   "voz"
+  ],
+  "desde": 1966,
+  "hasta": 1967,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "nene-magnani",
+  "nombre": "“Nene” Magnani",
+  "ambito": null,
+  "instrumentos": [
+   "voz"
+  ],
+  "desde": 2005,
+  "hasta": 2006,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": [
+   "Nene Magnani"
+  ]
+ },
+ {
+  "id": "nestor-doondi-gigena",
+  "nombre": "Nestor “Doondi” Gigena",
+  "ambito": null,
+  "instrumentos": [
+   "voz"
+  ],
+  "desde": 1998,
+  "hasta": 2002,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "nico-castro",
+  "nombre": "Nico Castro",
+  "ambito": null,
+  "instrumentos": [
+   "guitarra"
+  ],
+  "desde": 2007,
+  "hasta": 2007,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": true,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "nico-curetti",
+  "nombre": "Nico Curetti",
+  "ambito": null,
+  "instrumentos": [
+   "bajo"
+  ],
+  "desde": 1999,
+  "hasta": 2004,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "nico-echenique",
+  "nombre": "Nico Echenique",
+  "ambito": null,
+  "instrumentos": [
+   "batería"
+  ],
+  "desde": 2007,
+  "hasta": 2009,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": true,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "nicolas-balverde",
+  "nombre": "Nicolás Balverde",
+  "ambito": null,
+  "instrumentos": [
+   "batería"
+  ],
+  "desde": 1995,
+  "hasta": 1995,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "nicolas-gomez",
+  "nombre": "Nicolás Gomez",
+  "ambito": null,
+  "instrumentos": [
+   "voz"
+  ],
+  "desde": 2001,
+  "hasta": 2002,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "nicolas-pinchione",
+  "nombre": "Nicolás Pinchione",
+  "ambito": null,
+  "instrumentos": [
+   "bajo"
+  ],
+  "desde": 2002,
+  "hasta": 2006,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "nicolas-ricchi",
+  "nombre": "Nicolas Ricchi",
+  "ambito": null,
+  "instrumentos": [
+   "batería"
+  ],
+  "desde": 2008,
+  "hasta": 2010,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": true,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "nicolas-sabbatini",
+  "nombre": "Nicolás Sabbatini",
+  "ambito": null,
+  "instrumentos": [
+   "guitarra"
+  ],
+  "desde": 2007,
+  "hasta": 2007,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": true,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "oktavio-irusta",
+  "nombre": "Oktavio Irusta",
+  "ambito": null,
+  "instrumentos": [
+   "voz"
+  ],
+  "desde": 2000,
+  "hasta": 2005,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "omar-cabeza-dura",
+  "nombre": "Omar",
+  "ambito": "Cabeza Dura",
+  "instrumentos": [
+   "batería"
+  ],
+  "desde": 2007,
+  "hasta": 2007,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": true,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "omar-fossatti",
+  "nombre": "Omar Fossatti",
+  "ambito": null,
+  "instrumentos": [
+   "vientos"
+  ],
+  "desde": 2004,
+  "hasta": 2005,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "omar-merluza",
+  "nombre": "Omar “Merluza”",
+  "ambito": null,
+  "instrumentos": [
+   "batería"
+  ],
+  "desde": 2006,
+  "hasta": 2006,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": true,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "omar-palacio",
+  "nombre": "Omar Palacio",
+  "ambito": null,
+  "instrumentos": [
+   "batería",
+   "voz",
+   "guitarra"
+  ],
+  "desde": 1970,
+  "hasta": 1981,
+  "descripcion": "Nacido en 1954, creció entre el tango y el folklore hasta que llegaron los Beatles. Autodidacta, fue voz de Goma de Mascar y pasó por varias formaciones de los setenta y ochenta.",
+  "entrevista": {
+   "libro": "libro1",
+   "pagina": 59,
+   "fecha": "20 de abril de 2025"
+  },
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": [
+   "Omar Palacios"
+  ]
+ },
+ {
+  "id": "orgia-esmael",
+  "nombre": "“Orgía” Esmael",
+  "ambito": null,
+  "instrumentos": [
+   "bajo"
+  ],
+  "desde": 2005,
+  "hasta": 2026,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": [
+   "Orgia Esmael",
+   "“Orgia” Esmael"
+  ]
+ },
+ {
+  "id": "osvaldo-pato-natera",
+  "nombre": "Osvaldo “Pato” Natera",
+  "ambito": null,
+  "instrumentos": [
+   "bajo"
+  ],
+  "desde": 1977,
+  "hasta": 1988,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": [
+   "Osvaldo Pato Natera",
+   "Pato Natera"
+  ]
+ },
+ {
+  "id": "pablo-kids-feelings-london",
+  "nombre": "Pablo",
+  "ambito": "Kids Feelings / London",
+  "instrumentos": [
+   "batería"
+  ],
+  "desde": 1997,
+  "hasta": 2003,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "pablo-cabeza-dura",
+  "nombre": "Pablo",
+  "ambito": "Cabeza Dura",
+  "instrumentos": [
+   "bajo"
+  ],
+  "desde": 2007,
+  "hasta": 2007,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": true,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "pablo-alturria",
+  "nombre": "Pablo Alturria",
+  "ambito": null,
+  "instrumentos": [
+   "bajo"
+  ],
+  "desde": 1993,
+  "hasta": 2010,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "pablo-aluen",
+  "nombre": "Pablo Aluen",
+  "ambito": null,
+  "instrumentos": [
+   "bajo",
+   "voz"
+  ],
+  "desde": 2004,
+  "hasta": 2012,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "pablo-basso",
+  "nombre": "Pablo Basso",
+  "ambito": null,
+  "instrumentos": [
+   "vientos"
+  ],
+  "desde": 1999,
+  "hasta": 1999,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "pablo-castellarini",
+  "nombre": "Pablo Castellarini",
+  "ambito": null,
+  "instrumentos": [
+   "guitarra"
+  ],
+  "desde": 1996,
+  "hasta": 1996,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "pablo-demergasso",
+  "nombre": "Pablo Demergasso",
+  "ambito": null,
+  "instrumentos": [
+   "batería"
+  ],
+  "desde": 1995,
+  "hasta": 2007,
+  "descripcion": "Empezó en 1993 con una batería de chapa fabricada por los hermanos Gaumet. De Vacío pasó a SimioNimio, Play y Todo.",
+  "entrevista": {
+   "libro": "libro2",
+   "pagina": 155,
+   "fecha": "8 de octubre de 2012"
+  },
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "pablo-gabossi",
+  "nombre": "Pablo Gabossi",
+  "ambito": null,
+  "instrumentos": [
+   "batería"
+  ],
+  "desde": 1997,
+  "hasta": 1997,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "pablo-gil",
+  "nombre": "Pablo Gil",
+  "ambito": null,
+  "instrumentos": [
+   "bajo"
+  ],
+  "desde": 2003,
+  "hasta": 2003,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "pablo-las-heras",
+  "nombre": "Pablo Las Heras",
+  "ambito": null,
+  "instrumentos": [],
+  "desde": 2004,
+  "hasta": 2004,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "pablo-lujan",
+  "nombre": "Pablo Luján",
+  "ambito": null,
+  "instrumentos": [
+   "batería"
+  ],
+  "desde": 1997,
+  "hasta": 1997,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "pablo-olmedo",
+  "nombre": "Pablo Olmedo",
+  "ambito": null,
+  "instrumentos": [
+   "teclados"
+  ],
+  "desde": 2008,
+  "hasta": 2010,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": true,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "pablo-parejas",
+  "nombre": "Pablo Parejas",
+  "ambito": null,
+  "instrumentos": [
+   "bajo"
+  ],
+  "desde": 1992,
+  "hasta": 1992,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "pablo-pereda",
+  "nombre": "Pablo Pereda",
+  "ambito": null,
+  "instrumentos": [
+   "batería"
+  ],
+  "desde": 1995,
+  "hasta": 2002,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "pablo-pila-silva",
+  "nombre": "Pablo “Pila” Silva",
+  "ambito": null,
+  "instrumentos": [
+   "batería"
+  ],
+  "desde": 2003,
+  "hasta": 2005,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": [
+   "Pablo Silva"
+  ]
+ },
+ {
+  "id": "pablo-ramirez-cook",
+  "nombre": "Pablo Ramirez Cook",
+  "ambito": null,
+  "instrumentos": [
+   "batería"
+  ],
+  "desde": 1999,
+  "hasta": 2003,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "pablo-rossi",
+  "nombre": "Pablo Rossi",
+  "ambito": null,
+  "instrumentos": [
+   "guitarra"
+  ],
+  "desde": 1995,
+  "hasta": 1997,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "pablo-salinas",
+  "nombre": "Pablo Salinas",
+  "ambito": null,
+  "instrumentos": [
+   "guitarra"
+  ],
+  "desde": 1998,
+  "hasta": 1998,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "pablo-schiffani",
+  "nombre": "Pablo Schiffani",
+  "ambito": null,
+  "instrumentos": [
+   "guitarra"
+  ],
+  "desde": 2003,
+  "hasta": 2004,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "pablo-tasaky",
+  "nombre": "Pablo Tasaky",
+  "ambito": null,
+  "instrumentos": [],
+  "desde": 1987,
+  "hasta": 1987,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "pablo-tobarez",
+  "nombre": "Pablo Tobarez",
+  "ambito": null,
+  "instrumentos": [
+   "guitarra"
+  ],
+  "desde": 2003,
+  "hasta": 2003,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "pablo-vinci",
+  "nombre": "Pablo Vinci",
+  "ambito": null,
+  "instrumentos": [
+   "bajo"
+  ],
+  "desde": 1979,
+  "hasta": 1982,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "patricia-cordoba",
+  "nombre": "Patricia Córdoba",
+  "ambito": null,
+  "instrumentos": [
+   "teclados"
+  ],
+  "desde": 2001,
+  "hasta": 2004,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "patricio-robledo",
+  "nombre": "Patricio Robledo",
+  "ambito": null,
+  "instrumentos": [
+   "batería"
+  ],
+  "desde": 1999,
+  "hasta": 2000,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "paulo-duelli",
+  "nombre": "Paulo Duelli",
+  "ambito": null,
+  "instrumentos": [
+   "teclados"
+  ],
+  "desde": 2005,
+  "hasta": 2007,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "pecho-kingston-jam",
+  "nombre": "“Pecho”",
+  "ambito": "Kingston Jam",
+  "instrumentos": [
+   "otros"
+  ],
+  "desde": 2006,
+  "hasta": 2006,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": true,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "pedro-hildmann",
+  "nombre": "Pedro Hildmann",
+  "ambito": null,
+  "instrumentos": [
+   "batería"
+  ],
+  "desde": 1999,
+  "hasta": 2012,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "pelado-birrosis",
+  "nombre": "Pelado",
+  "ambito": "Birrosis",
+  "instrumentos": [
+   "guitarra"
+  ],
+  "desde": 1997,
+  "hasta": 1999,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "pelado-gustavo-garganta-de-lata",
+  "nombre": "Pelado Gustavo",
+  "ambito": "Garganta de Lata",
+  "instrumentos": [
+   "guitarra"
+  ],
+  "desde": 2000,
+  "hasta": 2005,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "pervieux-los-blackers",
+  "nombre": "Pervieux",
+  "ambito": "Los Blackers",
+  "instrumentos": [
+   "guitarra"
+  ],
+  "desde": 1965,
+  "hasta": 1965,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "peto-torres-velez",
+  "nombre": "Peto Torres Vélez",
+  "ambito": null,
+  "instrumentos": [
+   "bajo"
+  ],
+  "desde": 1966,
+  "hasta": 1970,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "pipa-kingston-jam",
+  "nombre": "Pipa",
+  "ambito": "Kingston Jam",
+  "instrumentos": [
+   "batería"
+  ],
+  "desde": 2011,
+  "hasta": 2012,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": true,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "pituco-cabrera-disturbios",
+  "nombre": "“Pituco” Cabrera",
+  "ambito": "Disturbios",
+  "instrumentos": [
+   "batería"
+  ],
+  "desde": 1995,
+  "hasta": 1995,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "pollo-nievas",
+  "nombre": "Pollo Nievas",
+  "ambito": null,
+  "instrumentos": [
+   "guitarra"
+  ],
+  "desde": 1970,
+  "hasta": 1972,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "pollo-zanini-night-rockets",
+  "nombre": "“Pollo” Zanini",
+  "ambito": "Night Rockets",
+  "instrumentos": [],
+  "desde": 2000,
+  "hasta": 2000,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "pop-korn-kingston-jam",
+  "nombre": "“Pop Korn”",
+  "ambito": "Kingston Jam",
+  "instrumentos": [
+   "otros"
+  ],
+  "desde": 2006,
+  "hasta": 2006,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": true,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "quique-pandemonium",
+  "nombre": "Quique",
+  "ambito": "Pandemonium",
+  "instrumentos": [
+   "bajo"
+  ],
+  "desde": 2002,
+  "hasta": 2002,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "quito-noguera",
+  "nombre": "Quito Noguera",
+  "ambito": null,
+  "instrumentos": [
+   "bajo"
+  ],
+  "desde": 1984,
+  "hasta": 1985,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "r-ponte",
+  "nombre": "R. Ponte",
+  "ambito": null,
+  "instrumentos": [
+   "bajo"
+  ],
+  "desde": 1984,
+  "hasta": 1984,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "rafael-lederhos",
+  "nombre": "Rafael Lederhos",
+  "ambito": null,
+  "instrumentos": [
+   "bajo"
+  ],
+  "desde": 2001,
+  "hasta": 2004,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "ramiro-montenegro",
+  "nombre": "Ramiro Montenegro",
+  "ambito": null,
+  "instrumentos": [
+   "vientos"
+  ],
+  "desde": 2020,
+  "hasta": 2026,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": true,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "rasta-kingston-jam",
+  "nombre": "“Rasta”",
+  "ambito": "Kingston Jam",
+  "instrumentos": [
+   "voz",
+   "teclados"
+  ],
+  "desde": 2006,
+  "hasta": 2006,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": true,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "rastaman-kingston-jam",
+  "nombre": "Rastaman",
+  "ambito": "Kingston Jam",
+  "instrumentos": [
+   "teclados"
+  ],
+  "desde": 2005,
+  "hasta": 2005,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "raul-cena",
+  "nombre": "Raúl Cena",
+  "ambito": null,
+  "instrumentos": [
+   "bajo"
+  ],
+  "desde": 1972,
+  "hasta": 1972,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "raul-ferreira",
+  "nombre": "Raúl Ferreira",
+  "ambito": null,
+  "instrumentos": [],
+  "desde": 1981,
+  "hasta": 1981,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "raul-pereyra",
+  "nombre": "Raúl Pereyra",
+  "ambito": null,
+  "instrumentos": [
+   "guitarra",
+   "voz"
+  ],
+  "desde": 1984,
+  "hasta": 1987,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "raul-sosa",
+  "nombre": "Raúl Sosa",
+  "ambito": null,
+  "instrumentos": [
+   "voz",
+   "batería"
+  ],
+  "desde": 1967,
+  "hasta": 1981,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": [
+   "Raul Sosa"
+  ]
+ },
+ {
+  "id": "ricardo-betun-bustamante",
+  "nombre": "Ricardo “Betún” Bustamante",
+  "ambito": null,
+  "instrumentos": [
+   "batería"
+  ],
+  "desde": 1975,
+  "hasta": 1984,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": "En Trío Nessus y Profecía figura como «R Bustamante»; se asume que es la misma persona.",
+  "preliminar": false,
+  "foto": null,
+  "variantes": [
+   "Betun Bustamante",
+   "R Bustamante",
+   "Ricardo Betún Bustamante"
+  ]
+ },
+ {
+  "id": "ricardo-el-chango-casas",
+  "nombre": "Ricardo “El Chango” Casas",
+  "ambito": null,
+  "instrumentos": [
+   "batería"
+  ],
+  "desde": 1970,
+  "hasta": 1970,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "ricardo-fernandez",
+  "nombre": "Ricardo Fernández",
+  "ambito": null,
+  "instrumentos": [
+   "guitarra"
+  ],
+  "desde": 1969,
+  "hasta": 1970,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "ricardo-palacio",
+  "nombre": "Ricardo Palacio",
+  "ambito": null,
+  "instrumentos": [
+   "teclados",
+   "vientos"
+  ],
+  "desde": 1997,
+  "hasta": 1997,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "ricardo-sanchez",
+  "nombre": "Ricardo Sánchez",
+  "ambito": null,
+  "instrumentos": [
+   "guitarra"
+  ],
+  "desde": 1969,
+  "hasta": 1969,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "ricardo-vieyra",
+  "nombre": "Ricardo Vieyra",
+  "ambito": null,
+  "instrumentos": [
+   "bajo"
+  ],
+  "desde": 1981,
+  "hasta": 1981,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "ricky-molayoli",
+  "nombre": "Ricky Molayoli",
+  "ambito": null,
+  "instrumentos": [
+   "guitarra"
+  ],
+  "desde": 2008,
+  "hasta": 2008,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": true,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "roberto-cistari",
+  "nombre": "Roberto Cistari",
+  "ambito": null,
+  "instrumentos": [
+   "guitarra"
+  ],
+  "desde": 1969,
+  "hasta": 1969,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "roberto-destribats",
+  "nombre": "Roberto Destribats",
+  "ambito": null,
+  "instrumentos": [
+   "vientos"
+  ],
+  "desde": 2001,
+  "hasta": 2002,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "roberto-lucero",
+  "nombre": "Roberto Lucero",
+  "ambito": null,
+  "instrumentos": [
+   "guitarra"
+  ],
+  "desde": 1988,
+  "hasta": 1988,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "rodrigo-aime",
+  "nombre": "Rodrigo Aime",
+  "ambito": null,
+  "instrumentos": [
+   "bajo"
+  ],
+  "desde": 1994,
+  "hasta": 1997,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "rodrigo-cerioni",
+  "nombre": "Rodrigo Cerioni",
+  "ambito": null,
+  "instrumentos": [
+   "guitarra"
+  ],
+  "desde": 2001,
+  "hasta": 2004,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "romer-romero",
+  "nombre": "Romer Romero",
+  "ambito": null,
+  "instrumentos": [
+   "vientos"
+  ],
+  "desde": 2007,
+  "hasta": 2007,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": true,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "ruben-ultimo-intento-ska",
+  "nombre": "Rubén",
+  "ambito": "Último Intento Ska",
+  "instrumentos": [
+   "batería"
+  ],
+  "desde": 1998,
+  "hasta": 1998,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "ruben-gringo-arcangeli",
+  "nombre": "Rubén “Gringo” Arcangeli",
+  "ambito": null,
+  "instrumentos": [
+   "teclados"
+  ],
+  "desde": 1967,
+  "hasta": 1968,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": [
+   "Ruben Gringo Arcangeli"
+  ]
+ },
+ {
+  "id": "ruben-huevo-fernandez",
+  "nombre": "Rubén “Huevo” Fernandez",
+  "ambito": null,
+  "instrumentos": [],
+  "desde": 1985,
+  "hasta": 1985,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "rulo-ultimo-intento-ska",
+  "nombre": "Rulo",
+  "ambito": "Último Intento Ska",
+  "instrumentos": [
+   "vientos"
+  ],
+  "desde": 1998,
+  "hasta": 1998,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "sancho-otero-pizarro",
+  "nombre": "Sancho Otero Pizarro",
+  "ambito": null,
+  "instrumentos": [
+   "vientos",
+   "guitarra"
+  ],
+  "desde": 1995,
+  "hasta": 2011,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": [
+   "Sancho Otero",
+   "“Sancho” Otero Pizarro"
+  ]
+ },
+ {
+  "id": "sandro-lopez",
+  "nombre": "Sandro López",
+  "ambito": null,
+  "instrumentos": [
+   "voz"
+  ],
+  "desde": 1991,
+  "hasta": 1997,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": [
+   "Sandro Lopez"
+  ]
+ },
+ {
+  "id": "santi-ivulich",
+  "nombre": "Santi Ivulich",
+  "ambito": null,
+  "instrumentos": [
+   "voz",
+   "guitarra"
+  ],
+  "desde": 2006,
+  "hasta": 2011,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": true,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "santiago-oga",
+  "nombre": "Santiago Oga",
+  "ambito": null,
+  "instrumentos": [
+   "voz",
+   "teclados"
+  ],
+  "desde": 2006,
+  "hasta": 2007,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": true,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "santiago-valetti",
+  "nombre": "Santiago Valetti",
+  "ambito": null,
+  "instrumentos": [
+   "voz",
+   "bajo",
+   "teclados",
+   "vientos"
+  ],
+  "desde": 1997,
+  "hasta": 2012,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": [
+   "Santi Valetti"
+  ]
+ },
+ {
+  "id": "santiago-vives",
+  "nombre": "Santiago Vives",
+  "ambito": null,
+  "instrumentos": [
+   "batería"
+  ],
+  "desde": 1982,
+  "hasta": 1982,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "seba-causa-de-accion",
+  "nombre": "Seba",
+  "ambito": "Causa de Acción",
+  "instrumentos": [
+   "bajo"
+  ],
+  "desde": 1997,
+  "hasta": 2005,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "seba-giako",
+  "nombre": "Seba Giako",
+  "ambito": null,
+  "instrumentos": [
+   "voz",
+   "guitarra"
+  ],
+  "desde": 2007,
+  "hasta": 2007,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": true,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "seba-yakov",
+  "nombre": "Seba “Yakov”",
+  "ambito": null,
+  "instrumentos": [
+   "voz",
+   "guitarra"
+  ],
+  "desde": 2006,
+  "hasta": 2006,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": true,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "sebastian-cassini",
+  "nombre": "Sebastián Cassini",
+  "ambito": null,
+  "instrumentos": [
+   "bajo"
+  ],
+  "desde": 1995,
+  "hasta": 1995,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "sebastian-chatran-mazzoni",
+  "nombre": "Sebastián “Chatrán” Mazzoni",
+  "ambito": null,
+  "instrumentos": [
+   "batería",
+   "voz"
+  ],
+  "desde": 2000,
+  "hasta": 2011,
+  "descripcion": "Empezó tocando dos tarros de pintura en el patio. Su primera banda en serio fue La Kavrona; después tocó en Barrio Latino, La Phoenix y Laudanos, entre otras.",
+  "entrevista": {
+   "libro": "libro2",
+   "pagina": 167,
+   "fecha": "25 de junio de 2012"
+  },
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": [
+   "Chatran Mazzoni",
+   "Chatrán Mazzoni"
+  ]
+ },
+ {
+  "id": "sebastian-miskouski",
+  "nombre": "Sebastián Miskouski",
+  "ambito": null,
+  "instrumentos": [
+   "guitarra"
+  ],
+  "desde": 1995,
+  "hasta": 1995,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "sebastian-sosa",
+  "nombre": "Sebastian Sosa",
+  "ambito": null,
+  "instrumentos": [
+   "bajo"
+  ],
+  "desde": 1993,
+  "hasta": 1993,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "sebastian-tatan-giacomuzzi",
+  "nombre": "Sebastián “Tatán” Giacomuzzi",
+  "ambito": null,
+  "instrumentos": [
+   "voz"
+  ],
+  "desde": 1994,
+  "hasta": 2005,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "sergio-bonansea",
+  "nombre": "Sergio Bonansea",
+  "ambito": null,
+  "instrumentos": [
+   "vientos"
+  ],
+  "desde": 1999,
+  "hasta": 2003,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "sergio-gennero",
+  "nombre": "Sergio Gennero",
+  "ambito": null,
+  "instrumentos": [
+   "bajo"
+  ],
+  "desde": 1984,
+  "hasta": 1985,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "sergio-korn",
+  "nombre": "Sergio Korn",
+  "ambito": null,
+  "instrumentos": [
+   "guitarra",
+   "voz"
+  ],
+  "desde": 1979,
+  "hasta": 1987,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "sergio-massaccecci",
+  "nombre": "Sergio Massaccecci",
+  "ambito": null,
+  "instrumentos": [
+   "voz",
+   "guitarra"
+  ],
+  "desde": 1997,
+  "hasta": 1997,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "sergio-reinaudo",
+  "nombre": "Sergio Reinaudo",
+  "ambito": null,
+  "instrumentos": [
+   "guitarra"
+  ],
+  "desde": 2000,
+  "hasta": 2000,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "sergio-trucosqui",
+  "nombre": "Sergio Trucosqui",
+  "ambito": null,
+  "instrumentos": [
+   "guitarra"
+  ],
+  "desde": 1998,
+  "hasta": 2005,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "shirley-cavallo",
+  "nombre": "Shirley Cavallo",
+  "ambito": null,
+  "instrumentos": [],
+  "desde": 1975,
+  "hasta": 1975,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "silvio-bodolich",
+  "nombre": "Silvio Bodolich",
+  "ambito": null,
+  "instrumentos": [
+   "voz"
+  ],
+  "desde": 1997,
+  "hasta": 1997,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "sofia-toro",
+  "nombre": "Sofía Toro",
+  "ambito": null,
+  "instrumentos": [
+   "bajo",
+   "guitarra"
+  ],
+  "desde": 1999,
+  "hasta": 2005,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "susana-montenegro",
+  "nombre": "Susana Montenegro",
+  "ambito": null,
+  "instrumentos": [
+   "voz"
+  ],
+  "desde": 1999,
+  "hasta": 1999,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "tana-rabino",
+  "nombre": "Tana Rabino",
+  "ambito": null,
+  "instrumentos": [
+   "otros"
+  ],
+  "desde": 1982,
+  "hasta": 1984,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "tati-bohorquez",
+  "nombre": "Tati Bohorquez",
+  "ambito": null,
+  "instrumentos": [
+   "batería"
+  ],
+  "desde": 1971,
+  "hasta": 1974,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "tato-prado",
+  "nombre": "Tato Prado",
+  "ambito": null,
+  "instrumentos": [
+   "batería"
+  ],
+  "desde": 1978,
+  "hasta": 1984,
+  "descripcion": "Baterista de oído jazzero. Tras una temporada en Europa volvió con el punk en la cabeza y lo volcó en Berp!. Es uno de los músicos con más bandas de los ochenta y participó en la organización del encuentro «Reencuentro & Memoria».",
+  "entrevista": {
+   "libro": "libro1",
+   "pagina": 83,
+   "fecha": "18 de marzo de 2025"
+  },
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "tiko-balladares",
+  "nombre": "Tiko Balladares",
+  "ambito": null,
+  "instrumentos": [
+   "voz",
+   "guitarra"
+  ],
+  "desde": 1981,
+  "hasta": 1981,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "tito-ameri",
+  "nombre": "Tito Ameri",
+  "ambito": null,
+  "instrumentos": [
+   "guitarra"
+  ],
+  "desde": 2001,
+  "hasta": 2001,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "tito-grecia",
+  "nombre": "Tito Grecia",
+  "ambito": null,
+  "instrumentos": [
+   "batería"
+  ],
+  "desde": 1965,
+  "hasta": 1969,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "tomas-tite-quiroz",
+  "nombre": "Tomás “Tite” Quiroz",
+  "ambito": null,
+  "instrumentos": [
+   "bajo"
+  ],
+  "desde": 1988,
+  "hasta": 2000,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": [
+   "Tite Quiroz",
+   "Tomás Quiroz"
+  ]
+ },
+ {
+  "id": "turco-panzitta",
+  "nombre": "Turco Panzitta",
+  "ambito": null,
+  "instrumentos": [
+   "guitarra"
+  ],
+  "desde": 1969,
+  "hasta": 1975,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "vanina-palardi",
+  "nombre": "Vanina Palardi",
+  "ambito": null,
+  "instrumentos": [
+   "otros"
+  ],
+  "desde": 2006,
+  "hasta": 2006,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": true,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "victor-pacheco",
+  "nombre": "Victor Pacheco",
+  "ambito": null,
+  "instrumentos": [],
+  "desde": 1968,
+  "hasta": 1968,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "victor-pocho-alturria",
+  "nombre": "Víctor “Pocho” Alturria",
+  "ambito": null,
+  "instrumentos": [
+   "voz",
+   "guitarra"
+  ],
+  "desde": 1966,
+  "hasta": 1970,
+  "descripcion": "Empezó con un profesor de folklore y buscó otro que le enseñara a leer partituras para poder tocar a los Beatles. Su primera experiencia fue como cantante de una jazz band, antes de entrar en Los Blackers.",
+  "entrevista": {
+   "libro": "libro1",
+   "pagina": 31,
+   "fecha": "26 de marzo de 2025"
+  },
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": [
+   "Victor Pocho Alturria"
+  ]
+ },
+ {
+  "id": "victor-rapetti",
+  "nombre": "Víctor Rapetti",
+  "ambito": null,
+  "instrumentos": [
+   "guitarra",
+   "voz"
+  ],
+  "desde": 1981,
+  "hasta": 1999,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": [
+   "Victor Rapetti"
+  ]
+ },
+ {
+  "id": "walter-duarte",
+  "nombre": "Walter Duarte",
+  "ambito": null,
+  "instrumentos": [
+   "voz",
+   "batería"
+  ],
+  "desde": 1987,
+  "hasta": 2005,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "walter-montoya",
+  "nombre": "Walter Montoya",
+  "ambito": null,
+  "instrumentos": [
+   "bajo",
+   "teclados"
+  ],
+  "desde": 1996,
+  "hasta": 1997,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "walter-negro-coria",
+  "nombre": "Walter “Negro” Coria",
+  "ambito": null,
+  "instrumentos": [
+   "batería",
+   "guitarra",
+   "voz"
+  ],
+  "desde": 1991,
+  "hasta": 2005,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": [
+   "Walter Coria",
+   "Walter Negro Coria"
+  ]
+ },
+ {
+  "id": "willy-causa-de-accion",
+  "nombre": "Willy",
+  "ambito": "Causa de Acción",
+  "instrumentos": [
+   "batería"
+  ],
+  "desde": 1997,
+  "hasta": 2005,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "willy-morales",
+  "nombre": "Willy Morales",
+  "ambito": null,
+  "instrumentos": [
+   "batería"
+  ],
+  "desde": 1999,
+  "hasta": 2006,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "willy-reina",
+  "nombre": "Willy Reina",
+  "ambito": null,
+  "instrumentos": [
+   "batería"
+  ],
+  "desde": 1969,
+  "hasta": 1970,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ },
+ {
+  "id": "yani-genero",
+  "nombre": "Yani Género",
+  "ambito": null,
+  "instrumentos": [
+   "guitarra"
+  ],
+  "desde": 1997,
+  "hasta": 1997,
+  "descripcion": null,
+  "entrevista": null,
+  "nota": null,
+  "preliminar": false,
+  "foto": null,
+  "variantes": []
+ }
+]

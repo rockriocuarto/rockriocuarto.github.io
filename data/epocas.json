@@ -1,0 +1,46 @@
+[
+ {
+  "id": "60",
+  "desde": 1964,
+  "hasta": 1969,
+  "titulo": "Beat y boliches",
+  "texto": "En una ciudad donde dominaban el tango, el folklore y las orquestas de jazz, un puñado de adolescentes arma los primeros grupos para imitar el sonido de los Beatles y los Stones, casi siempre cantando en inglés. Hacia el final de la década, la influencia de Los Gatos abre paso al rock en castellano."
+ },
+ {
+  "id": "70",
+  "desde": 1970,
+  "hasta": 1979,
+  "titulo": "Colegios, festivales y dictadura",
+  "texto": "Las escuelas secundarias son el centro de la escena: festivales intercolegiales, dúos folk y bandas que miran a Almendra, Manal o Vox Dei, cuyo líder Willy Quiroga es riocuartense. Con la dictadura de 1976 la actividad se repliega y vuelve a asomar en los festivales de música contemporánea."
+ },
+ {
+  "id": "80",
+  "desde": 1980,
+  "hasta": 1989,
+  "titulo": "Heavy, punk y new wave",
+  "texto": "Con la vuelta de la democracia conviven el hard rock y el progresivo heredados de los setenta con el pop y la new wave. Aparecen el punk de Berp!, el heavy de Déficit y Dossier, y las primeras llegadas a festivales de Córdoba."
+ },
+ {
+  "id": "90",
+  "desde": 1990,
+  "hasta": 1999,
+  "titulo": "Pogo, fanzines y radio",
+  "texto": "El thrash, el hardcore y el punk ganan las bibliotecas populares y los clubes. Programas de radio como «Calibre 22», los fanzines y los concursos Pre-Chateau y Pre-Cosquín funcionan como red. Hacia el final se suman el grunge, el ska y la fusión."
+ },
+ {
+  "id": "00",
+  "desde": 2000,
+  "hasta": 2005,
+  "titulo": "Fusión y autogestión",
+  "texto": "Reggae, ska, funk, hip hop y metal se cruzan en bandas que comparten integrantes de manera constante. Bares como La Rosada o Pizza Sport sostienen la escena hasta que, después de Cromañón, los lugares para tocar vuelven a escasear."
+ },
+ {
+  "id": "hoy",
+  "numero": "Hoy",
+  "desde": 2006,
+  "hasta": 2026,
+  "titulo": "La red sigue (información preliminar)",
+  "preliminar": true,
+  "texto": "El archivo de estos años todavía está en elaboración. Registra bandas que vienen de antes y siguen tocando, como Cristo, Kingston Jam o Quepachamama, junto a proyectos nuevos que van del ska de Tiembla Delirio Orquesta al stoner de Moreno, el metal de Lux Æterna o el post punk de Salas Velatorias. Muchos músicos pasan por varias de ellas a la vez, y la red se sigue tejiendo."
+ }
+]

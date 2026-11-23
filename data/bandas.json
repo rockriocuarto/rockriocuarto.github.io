@@ -1,0 +1,10035 @@
+[
+ {
+  "id": "los-blackers",
+  "nombre": "Los Blackers",
+  "nombreCompleto": null,
+  "desde": 1965,
+  "hasta": 1970,
+  "anios": [
+   1965,
+   1966,
+   1967,
+   1968,
+   1969,
+   1970
+  ],
+  "decada": 1960,
+  "estilos": [
+   "Rock"
+  ],
+  "formaciones": [
+   {
+    "desde": 1965,
+    "hasta": 1965,
+    "integrantes": [
+     "pervieux-los-blackers",
+     "tito-grecia"
+    ]
+   },
+   {
+    "desde": 1966,
+    "hasta": 1969,
+    "integrantes": [
+     "victor-pocho-alturria",
+     "gordo-pellegrini",
+     "peto-torres-velez",
+     "tito-grecia"
+    ]
+   },
+   {
+    "desde": 1970,
+    "hasta": 1970,
+    "integrantes": [
+     "victor-pocho-alturria",
+     "gordo-pellegrini",
+     "peto-torres-velez",
+     "carlos-portela"
+    ]
+   }
+  ],
+  "descripcion": "Una de las primeras bandas beat de la ciudad. Tocaban covers de los Beatles, los Shakers y los Rolling Stones en boliches, y llegaron a hacer temporadas fuera de Río Cuarto. Pocho Alturria y Peto Torres Vélez entraron reemplazando al bajista y a un guitarrista.",
+  "fotos": [
+   {
+    "archivo": "img/bandas/los-blackers-1965.jpg",
+    "anio": 1965,
+    "pie": "Primera formación, 1965.",
+    "ancho": 960,
+    "alto": 724
+   }
+  ],
+  "variantes": [],
+  "fuentes": [
+   {
+    "libro": "libro1",
+    "pagina": 199
+   },
+   {
+    "libro": "libro1",
+    "pagina": 200
+   },
+   {
+    "libro": "libro1",
+    "pagina": 201
+   }
+  ],
+  "preliminarDesde": null,
+  "nota": null
+ },
+ {
+  "id": "the-demons",
+  "nombre": "The Demons",
+  "nombreCompleto": null,
+  "desde": 1966,
+  "hasta": 1967,
+  "anios": [
+   1966,
+   1967
+  ],
+  "decada": 1960,
+  "estilos": [
+   "Rock"
+  ],
+  "formaciones": [
+   {
+    "desde": 1966,
+    "hasta": 1967,
+    "integrantes": [
+     "carlos-portela",
+     "antonio-pichi-perez",
+     "franco-aiello",
+     "negro-navarro",
+     "daniel-chagall"
+    ]
+   }
+  ],
+  "descripcion": "Contemporáneos de Los Blackers, compartían repertorio beat y circuito de boliches. Su núcleo (Portela, Pérez y Aiello) continuó en Expansión.",
+  "fotos": [],
+  "variantes": [],
+  "fuentes": [
+   {
+    "libro": "libro1",
+    "pagina": 199
+   }
+  ],
+  "preliminarDesde": null,
+  "nota": null
+ },
+ {
+  "id": "grupo-stranger",
+  "nombre": "Grupo Stranger",
+  "nombreCompleto": null,
+  "desde": 1967,
+  "hasta": 1968,
+  "anios": [
+   1967,
+   1968
+  ],
+  "decada": 1960,
+  "estilos": [
+   "Rock"
+  ],
+  "formaciones": [
+   {
+    "desde": 1967,
+    "hasta": 1968,
+    "integrantes": [
+     "cacho-arballo",
+     "anibal-bufrini",
+     "ruben-gringo-arcangeli",
+     "kilo-olguin",
+     "raul-sosa"
+    ]
+   }
+  ],
+  "descripcion": null,
+  "fotos": [],
+  "variantes": [],
+  "fuentes": [
+   {
+    "libro": "libro1",
+    "pagina": 199
+   },
+   {
+    "libro": "libro1",
+    "pagina": 200
+   }
+  ],
+  "preliminarDesde": null,
+  "nota": null
+ },
+ {
+  "id": "grupo-sunbeams",
+  "nombre": "Grupo Sunbeams",
+  "nombreCompleto": null,
+  "desde": 1968,
+  "hasta": 1968,
+  "anios": [
+   1968
+  ],
+  "decada": 1960,
+  "estilos": [
+   "Rock"
+  ],
+  "formaciones": [
+   {
+    "desde": 1968,
+    "hasta": 1968,
+    "integrantes": [
+     "eduardo-gattari",
+     "luis-gattari",
+     "dito-van-der-veen",
+     "victor-pacheco"
+    ]
+   }
+  ],
+  "descripcion": null,
+  "fotos": [
+   {
+    "archivo": "img/bandas/sunbeams-1969.jpg",
+    "anio": 1969,
+    "pie": "1969.",
+    "ancho": 404,
+    "alto": 625
+   }
+  ],
+  "variantes": [],
+  "fuentes": [
+   {
+    "libro": "libro1",
+    "pagina": 200
+   }
+  ],
+  "preliminarDesde": null,
+  "nota": null
+ },
+ {
+  "id": "los-angeles-salvajes",
+  "nombre": "Los Angeles Salvajes",
+  "nombreCompleto": null,
+  "desde": 1968,
+  "hasta": 1972,
+  "anios": [
+   1968,
+   1969,
+   1970,
+   1971,
+   1972
+  ],
+  "decada": 1960,
+  "estilos": [
+   "Rock"
+  ],
+  "formaciones": [
+   {
+    "desde": 1968,
+    "hasta": 1972,
+    "integrantes": [
+     "eduardo-papi-capmany",
+     "clever-gringo-rosa",
+     "mario-ledesma",
+     "juan-nono-tealdi"
+    ]
+   }
+  ],
+  "descripcion": "Activa entre 1968 y 1972, con la misma formación durante todo ese período.",
+  "fotos": [
+   {
+    "archivo": "img/bandas/los-angeles-salvajes-1969.jpg",
+    "anio": 1969,
+    "pie": "En vivo, 1969.",
+    "ancho": 604,
+    "alto": 376
+   }
+  ],
+  "variantes": [],
+  "fuentes": [
+   {
+    "libro": "libro1",
+    "pagina": 200
+   },
+   {
+    "libro": "libro1",
+    "pagina": 201
+   },
+   {
+    "libro": "libro1",
+    "pagina": 202
+   },
+   {
+    "libro": "libro1",
+    "pagina": 203
+   }
+  ],
+  "preliminarDesde": null,
+  "nota": null
+ },
+ {
+  "id": "decada-50",
+  "nombre": "Década 50",
+  "nombreCompleto": null,
+  "desde": 1969,
+  "hasta": 1970,
+  "anios": [
+   1969,
+   1970
+  ],
+  "decada": 1960,
+  "estilos": [
+   "Rock"
+  ],
+  "formaciones": [
+   {
+    "desde": 1969,
+    "hasta": 1969,
+    "integrantes": [
+     "daniel-tanalo-aguirre",
+     "andres-latuaga",
+     "carlos-flaco-fernandez",
+     "ricardo-fernandez",
+     "willy-reina",
+     "roberto-cistari",
+     "mario-ledesma"
+    ]
+   },
+   {
+    "desde": 1970,
+    "hasta": 1970,
+    "integrantes": [
+     "daniel-tanalo-aguirre",
+     "andres-latuaga",
+     "carlos-flaco-fernandez",
+     "ricardo-fernandez",
+     "willy-reina"
+    ]
+   }
+  ],
+  "descripcion": null,
+  "fotos": [],
+  "variantes": [],
+  "fuentes": [
+   {
+    "libro": "libro1",
+    "pagina": 200
+   },
+   {
+    "libro": "libro1",
+    "pagina": 201
+   }
+  ],
+  "preliminarDesde": null,
+  "nota": null
+ },
+ {
+  "id": "expansion",
+  "nombre": "Expansión",
+  "nombreCompleto": null,
+  "desde": 1969,
+  "hasta": 1970,
+  "anios": [
+   1969,
+   1970
+  ],
+  "decada": 1960,
+  "estilos": [
+   "Rock"
+  ],
+  "formaciones": [
+   {
+    "desde": 1969,
+    "hasta": 1970,
+    "integrantes": [
+     "carlos-portela",
+     "antonio-pichi-perez",
+     "franco-aiello",
+     "daniel-bruhn",
+     "carlos-matella"
+    ]
+   }
+  ],
+  "descripcion": "Continuación de The Demons con Daniel Bruhn en voz, en el año en que, según los testimonios, se multiplicaron los grupos de la ciudad.",
+  "fotos": [
+   {
+    "archivo": "img/bandas/expansion-1969.jpg",
+    "anio": 1969,
+    "pie": "1969–1970.",
+    "ancho": 960,
+    "alto": 633
+   }
+  ],
+  "variantes": [],
+  "fuentes": [
+   {
+    "libro": "libro1",
+    "pagina": 200
+   },
+   {
+    "libro": "libro1",
+    "pagina": 201
+   }
+  ],
+  "preliminarDesde": null,
+  "nota": null
+ },
+ {
+  "id": "the-hangers-la-carlota",
+  "nombre": "The Hangers (La Carlota)",
+  "nombreCompleto": null,
+  "desde": 1969,
+  "hasta": 1969,
+  "anios": [
+   1969
+  ],
+  "decada": 1960,
+  "estilos": [
+   "Rock"
+  ],
+  "formaciones": [
+   {
+    "desde": 1969,
+    "hasta": 1969,
+    "integrantes": [
+     "luis-altamirano",
+     "ricardo-sanchez",
+     "alfredo-contreras",
+     "jorge-dofo",
+     "mario-contreras"
+    ]
+   }
+  ],
+  "descripcion": null,
+  "fotos": [
+   {
+    "archivo": "img/bandas/the-hangers-1969.jpg",
+    "anio": 1969,
+    "pie": "1969.",
+    "ancho": 900,
+    "alto": 604
+   }
+  ],
+  "variantes": [],
+  "fuentes": [
+   {
+    "libro": "libro1",
+    "pagina": 200
+   }
+  ],
+  "preliminarDesde": null,
+  "nota": null
+ },
+ {
+  "id": "vibracion-70",
+  "nombre": "Vibración 70",
+  "nombreCompleto": null,
+  "desde": 1969,
+  "hasta": 1975,
+  "anios": [
+   1969,
+   1970,
+   1971,
+   1972,
+   1973,
+   1974,
+   1975
+  ],
+  "decada": 1960,
+  "estilos": [
+   "Rock"
+  ],
+  "formaciones": [
+   {
+    "desde": 1969,
+    "hasta": 1969,
+    "integrantes": [
+     "turco-panzitta",
+     "corcho-escudero",
+     "jorge-gallegos",
+     "daniel-alderete"
+    ]
+   },
+   {
+    "desde": 1970,
+    "hasta": 1970,
+    "integrantes": [
+     "turco-panzitta",
+     "ricardo-el-chango-casas",
+     "jorge-gallegos",
+     "daniel-alderete"
+    ]
+   },
+   {
+    "desde": 1971,
+    "hasta": 1975,
+    "integrantes": [
+     "turco-panzitta",
+     "corcho-escudero",
+     "jorge-gallegos",
+     "daniel-alderete"
+    ]
+   }
+  ],
+  "descripcion": "Con el Turco Panzitta y Daniel Alderete en guitarras, es una de las bandas de mayor continuidad de su generación: aparece en el archivo de 1969 a 1975.",
+  "fotos": [
+   {
+    "archivo": "img/bandas/vibracion-70-1971.jpg",
+    "anio": 1971,
+    "pie": "1971.",
+    "ancho": 900,
+    "alto": 677
+   }
+  ],
+  "variantes": [],
+  "fuentes": [
+   {
+    "libro": "libro1",
+    "pagina": 201
+   },
+   {
+    "libro": "libro1",
+    "pagina": 202
+   },
+   {
+    "libro": "libro1",
+    "pagina": 203
+   },
+   {
+    "libro": "libro1",
+    "pagina": 204
+   }
+  ],
+  "preliminarDesde": null,
+  "nota": null
+ },
+ {
+  "id": "goma-de-mascar",
+  "nombre": "Goma de Mascar",
+  "nombreCompleto": null,
+  "desde": 1970,
+  "hasta": 1974,
+  "anios": [
+   1970,
+   1971,
+   1972,
+   1973,
+   1974
+  ],
+  "decada": 1970,
+  "estilos": [
+   "Rock"
+  ],
+  "formaciones": [
+   {
+    "desde": 1970,
+    "hasta": 1970,
+    "integrantes": [
+     "guillermo-pedruzzi",
+     "eduardo-pacheco",
+     "gustavo-medina",
+     "omar-palacio",
+     "donda-goma-de-mascar",
+     "corcho-escudero"
+    ]
+   },
+   {
+    "desde": 1971,
+    "hasta": 1974,
+    "integrantes": [
+     "eduardo-pacheco",
+     "gustavo-medina",
+     "daniel-tanalo-aguirre",
+     "omar-palacio"
+    ]
+   }
+  ],
+  "descripcion": "Ensayaba en el garaje de la familia Medina. Hugo Medina, entonces de once años, recuerda a sus integrantes como referentes de estética y actitud: pelo largo, sobretodos, literatura y cine extranjero.",
+  "fotos": [
+   {
+    "archivo": "img/bandas/goma-de-mascar-1971.jpg",
+    "anio": 1971,
+    "pie": "En Salta, 1971.",
+    "ancho": 900,
+    "alto": 635
+   },
+   {
+    "archivo": "img/bandas/goma-de-mascar-1973.jpg",
+    "anio": 1973,
+    "pie": "Parque Sarmiento, 1973.",
+    "ancho": 900,
+    "alto": 589
+   }
+  ],
+  "variantes": [],
+  "fuentes": [
+   {
+    "libro": "libro1",
+    "pagina": 202
+   },
+   {
+    "libro": "libro1",
+    "pagina": 203
+   },
+   {
+    "libro": "libro1",
+    "pagina": 204
+   }
+  ],
+  "preliminarDesde": null,
+  "nota": null
+ },
+ {
+  "id": "los-marmoles",
+  "nombre": "Los Mármoles",
+  "nombreCompleto": null,
+  "desde": 1970,
+  "hasta": 1970,
+  "anios": [
+   1970
+  ],
+  "decada": 1970,
+  "estilos": [
+   "Rock"
+  ],
+  "formaciones": [
+   {
+    "desde": 1970,
+    "hasta": 1970,
+    "integrantes": [
+     "pollo-nievas",
+     "cabrera-los-marmoles"
+    ]
+   }
+  ],
+  "descripcion": null,
+  "fotos": [],
+  "variantes": [],
+  "fuentes": [
+   {
+    "libro": "libro1",
+    "pagina": 202
+   }
+  ],
+  "preliminarDesde": null,
+  "nota": null
+ },
+ {
+  "id": "los-shara-way",
+  "nombre": "Los Shara Way",
+  "nombreCompleto": null,
+  "desde": 1971,
+  "hasta": 1971,
+  "anios": [
+   1971
+  ],
+  "decada": 1970,
+  "estilos": [
+   "Rock"
+  ],
+  "formaciones": [
+   {
+    "desde": 1971,
+    "hasta": 1971,
+    "integrantes": [
+     "daniel-ducant",
+     "hugo-perez",
+     "franco-gagliardetti",
+     "carlos-bonetto",
+     "luis-monteiro"
+    ]
+   }
+  ],
+  "descripcion": null,
+  "fotos": [
+   {
+    "archivo": "img/bandas/shara-way-1971.jpg",
+    "anio": 1971,
+    "pie": "Frente al diario El Pueblo, 1971.",
+    "ancho": 887,
+    "alto": 864
+   }
+  ],
+  "variantes": [],
+  "fuentes": [
+   {
+    "libro": "libro1",
+    "pagina": 202
+   }
+  ],
+  "preliminarDesde": null,
+  "nota": null
+ },
+ {
+  "id": "mandioca",
+  "nombre": "Mandioca",
+  "nombreCompleto": null,
+  "desde": 1971,
+  "hasta": 1974,
+  "anios": [
+   1971,
+   1972,
+   1973,
+   1974
+  ],
+  "decada": 1970,
+  "estilos": [
+   "Rock"
+  ],
+  "formaciones": [
+   {
+    "desde": 1971,
+    "hasta": 1974,
+    "integrantes": [
+     "guillermo-ocejo",
+     "jorge-pecora",
+     "marcelo-medina",
+     "tati-bohorquez",
+     "omar-palacio"
+    ]
+   }
+  ],
+  "descripcion": "Tomaba su nombre del sello que editaba a las nuevas bandas nacionales. Querían sonar como Almendra y Manal; recorrieron bailes de pueblo y llegaron a abrir un show de Sergio Denis.",
+  "fotos": [],
+  "variantes": [],
+  "fuentes": [
+   {
+    "libro": "libro1",
+    "pagina": 202
+   },
+   {
+    "libro": "libro1",
+    "pagina": 203
+   },
+   {
+    "libro": "libro1",
+    "pagina": 204
+   }
+  ],
+  "preliminarDesde": null,
+  "nota": null
+ },
+ {
+  "id": "extasis",
+  "nombre": "Extasis",
+  "nombreCompleto": null,
+  "desde": 1972,
+  "hasta": 1972,
+  "anios": [
+   1972
+  ],
+  "decada": 1970,
+  "estilos": [],
+  "formaciones": [
+   {
+    "desde": 1972,
+    "hasta": 1972,
+    "integrantes": [
+     "mario-pizzolito",
+     "hugo-perez",
+     "luis-panella",
+     "raul-cena"
+    ]
+   }
+  ],
+  "descripcion": null,
+  "fotos": [],
+  "variantes": [],
+  "fuentes": [
+   {
+    "libro": "libro1",
+    "pagina": 203
+   }
+  ],
+  "preliminarDesde": null,
+  "nota": null
+ },
+ {
+  "id": "presion-baja",
+  "nombre": "Presión Baja",
+  "nombreCompleto": null,
+  "desde": 1972,
+  "hasta": 1972,
+  "anios": [
+   1972
+  ],
+  "decada": 1970,
+  "estilos": [
+   "Rock"
+  ],
+  "formaciones": [
+   {
+    "desde": 1972,
+    "hasta": 1972,
+    "integrantes": [
+     "pollo-nievas"
+    ]
+   }
+  ],
+  "descripcion": null,
+  "fotos": [],
+  "variantes": [],
+  "fuentes": [
+   {
+    "libro": "libro1",
+    "pagina": 203
+   }
+  ],
+  "preliminarDesde": null,
+  "nota": null
+ },
+ {
+  "id": "shirley-y-griselda",
+  "nombre": "Shirley y Griselda",
+  "nombreCompleto": null,
+  "desde": 1975,
+  "hasta": 1975,
+  "anios": [
+   1975
+  ],
+  "decada": 1970,
+  "estilos": [
+   "Dúo Folk Rock"
+  ],
+  "formaciones": [
+   {
+    "desde": 1975,
+    "hasta": 1975,
+    "integrantes": [
+     "shirley-cavallo",
+     "griselda-pecora"
+    ]
+   }
+  ],
+  "descripcion": "Dúo folk de Shirley Cavallo y Griselda Pécora, en el clima acústico de mediados de los setenta.",
+  "fotos": [],
+  "variantes": [],
+  "fuentes": [
+   {
+    "libro": "libro1",
+    "pagina": 204
+   }
+  ],
+  "preliminarDesde": null,
+  "nota": null
+ },
+ {
+  "id": "trio-nessus",
+  "nombre": "Trío Nessus",
+  "nombreCompleto": null,
+  "desde": 1975,
+  "hasta": 1977,
+  "anios": [
+   1975,
+   1976,
+   1977
+  ],
+  "decada": 1970,
+  "estilos": [
+   "Rock"
+  ],
+  "formaciones": [
+   {
+    "desde": 1975,
+    "hasta": 1977,
+    "integrantes": [
+     "hugo-arias",
+     "ricardo-betun-bustamante",
+     "guillermo-trio-nessus"
+    ]
+   }
+  ],
+  "descripcion": null,
+  "fotos": [],
+  "variantes": [
+   "Trio Nessus"
+  ],
+  "fuentes": [
+   {
+    "libro": "libro1",
+    "pagina": 204
+   }
+  ],
+  "preliminarDesde": null,
+  "nota": null
+ },
+ {
+  "id": "profecia",
+  "nombre": "Profecía",
+  "nombreCompleto": null,
+  "desde": 1977,
+  "hasta": 1979,
+  "anios": [
+   1977,
+   1978,
+   1979
+  ],
+  "decada": 1970,
+  "estilos": [
+   "Rock"
+  ],
+  "formaciones": [
+   {
+    "desde": 1977,
+    "hasta": 1979,
+    "integrantes": [
+     "hugo-arias",
+     "ricardo-betun-bustamante",
+     "osvaldo-pato-natera",
+     "edgardo-coria",
+     "david-coria"
+    ]
+   }
+  ],
+  "descripcion": null,
+  "fotos": [],
+  "variantes": [],
+  "fuentes": [
+   {
+    "libro": "libro1",
+    "pagina": 204
+   },
+   {
+    "libro": "libro1",
+    "pagina": 205
+   }
+  ],
+  "preliminarDesde": null,
+  "nota": null
+ },
+ {
+  "id": "sol-de-papel",
+  "nombre": "Sol de Papel",
+  "nombreCompleto": null,
+  "desde": 1977,
+  "hasta": 1978,
+  "anios": [
+   1977,
+   1978
+  ],
+  "decada": 1970,
+  "estilos": [
+   "Rock"
+  ],
+  "formaciones": [
+   {
+    "desde": 1977,
+    "hasta": 1978,
+    "integrantes": [
+     "edgardo-vergara",
+     "daniel-tanalo-aguirre",
+     "hugo-medina",
+     "david-puma-davila"
+    ]
+   }
+  ],
+  "descripcion": "Nació como dúo de Hugo Medina y Edgardo Vergara, con canciones propias influidas por el rock progresivo; luego se sumaron David Dávila y Daniel Aguirre.",
+  "fotos": [
+   {
+    "archivo": "img/bandas/sol-de-papel-1977.jpg",
+    "anio": 1977,
+    "pie": "En vivo, 1977.",
+    "ancho": 900,
+    "alto": 635
+   }
+  ],
+  "variantes": [],
+  "fuentes": [
+   {
+    "libro": "libro1",
+    "pagina": 204
+   },
+   {
+    "libro": "libro1",
+    "pagina": 205
+   }
+  ],
+  "preliminarDesde": null,
+  "nota": null
+ },
+ {
+  "id": "grupo-la-leyenda",
+  "nombre": "Grupo La Leyenda",
+  "nombreCompleto": null,
+  "desde": 1978,
+  "hasta": 1978,
+  "anios": [
+   1978
+  ],
+  "decada": 1970,
+  "estilos": [
+   "Rock"
+  ],
+  "formaciones": [
+   {
+    "desde": 1978,
+    "hasta": 1978,
+    "integrantes": [
+     "hugo-medina",
+     "omar-palacio",
+     "luis-sisali",
+     "tato-prado",
+     "daniel-baez"
+    ]
+   }
+  ],
+  "descripcion": null,
+  "fotos": [],
+  "variantes": [],
+  "fuentes": [
+   {
+    "libro": "libro1",
+    "pagina": 205
+   }
+  ],
+  "preliminarDesde": null,
+  "nota": null
+ },
+ {
+  "id": "aguazul",
+  "nombre": "Aguazul",
+  "nombreCompleto": null,
+  "desde": 1979,
+  "hasta": 1979,
+  "anios": [
+   1979
+  ],
+  "decada": 1970,
+  "estilos": [
+   "Dúo Rock"
+  ],
+  "formaciones": [
+   {
+    "desde": 1979,
+    "hasta": 1979,
+    "integrantes": [
+     "griselda-pecora",
+     "sergio-korn"
+    ]
+   }
+  ],
+  "descripcion": "Dúo de Griselda Pécora y Sergio Korn con canciones propias y poemas musicalizados. Participó de los festivales de música contemporánea, incluido el del Cine Roca.",
+  "fotos": [],
+  "variantes": [],
+  "fuentes": [
+   {
+    "libro": "libro1",
+    "pagina": 205
+   }
+  ],
+  "preliminarDesde": null,
+  "nota": null
+ },
+ {
+  "id": "haraganes",
+  "nombre": "Haraganes",
+  "nombreCompleto": null,
+  "desde": 1979,
+  "hasta": 1979,
+  "anios": [
+   1979
+  ],
+  "decada": 1970,
+  "estilos": [
+   "Rock"
+  ],
+  "formaciones": [
+   {
+    "desde": 1979,
+    "hasta": 1979,
+    "integrantes": [
+     "marcelo-genero",
+     "jorge-martinelli",
+     "gustavo-genero",
+     "marcelo-gutierrez"
+    ]
+   }
+  ],
+  "descripcion": null,
+  "fotos": [],
+  "variantes": [],
+  "fuentes": [
+   {
+    "libro": "libro1",
+    "pagina": 205
+   }
+  ],
+  "preliminarDesde": null,
+  "nota": null
+ },
+ {
+  "id": "monoblock-rock",
+  "nombre": "Monoblock Rock",
+  "nombreCompleto": null,
+  "desde": 1979,
+  "hasta": 1980,
+  "anios": [
+   1979,
+   1980
+  ],
+  "decada": 1970,
+  "estilos": [
+   "Rock"
+  ],
+  "formaciones": [
+   {
+    "desde": 1979,
+    "hasta": 1979,
+    "integrantes": [
+     "jose-canepa",
+     "cesar-aguirre",
+     "chino-veliz"
+    ]
+   },
+   {
+    "desde": 1980,
+    "hasta": 1980,
+    "integrantes": [
+     "jose-canepa",
+     "cesar-aguirre",
+     "tato-prado"
+    ]
+   }
+  ],
+  "descripcion": null,
+  "fotos": [],
+  "variantes": [],
+  "fuentes": [
+   {
+    "libro": "libro1",
+    "pagina": 205
+   },
+   {
+    "libro": "libro1",
+    "pagina": 206
+   }
+  ],
+  "preliminarDesde": null,
+  "nota": null
+ },
+ {
+  "id": "postdata",
+  "nombre": "Postdata",
+  "nombreCompleto": null,
+  "desde": 1979,
+  "hasta": 1982,
+  "anios": [
+   1979,
+   1980,
+   1981,
+   1982
+  ],
+  "decada": 1970,
+  "estilos": [
+   "Rock"
+  ],
+  "formaciones": [
+   {
+    "desde": 1979,
+    "hasta": 1980,
+    "integrantes": [
+     "gabriel-radaelli",
+     "luis-righetti",
+     "pablo-vinci",
+     "dario-busso",
+     "miguel-lunardi",
+     "carlos-furche-anselmi",
+     "alcides-canada"
+    ]
+   },
+   {
+    "desde": 1981,
+    "hasta": 1982,
+    "integrantes": [
+     "gabriel-radaelli",
+     "luis-righetti",
+     "pablo-vinci",
+     "alcides-canada"
+    ]
+   }
+  ],
+  "descripcion": "Surgió entre compañeros de secundario y fue la banda que más convocaba a comienzos de los ochenta. Su problema crónico era el baterista: los testimonios recuerdan que cambiaba casi en cada recital.",
+  "fotos": [],
+  "variantes": [],
+  "fuentes": [
+   {
+    "libro": "libro1",
+    "pagina": 205
+   },
+   {
+    "libro": "libro1",
+    "pagina": 206
+   },
+   {
+    "libro": "libro1",
+    "pagina": 207
+   }
+  ],
+  "preliminarDesde": null,
+  "nota": null
+ },
+ {
+  "id": "vox-rock",
+  "nombre": "Vox Rock",
+  "nombreCompleto": null,
+  "desde": 1980,
+  "hasta": 1984,
+  "anios": [
+   1980,
+   1981,
+   1982,
+   1983,
+   1984
+  ],
+  "decada": 1980,
+  "estilos": [
+   "Rock"
+  ],
+  "formaciones": [
+   {
+    "desde": 1980,
+    "hasta": 1984,
+    "integrantes": [
+     "marcelo-genero",
+     "jorge-martinelli",
+     "marcelo-gutierrez"
+    ]
+   }
+  ],
+  "descripcion": null,
+  "fotos": [],
+  "variantes": [],
+  "fuentes": [
+   {
+    "libro": "libro1",
+    "pagina": 206
+   },
+   {
+    "libro": "libro1",
+    "pagina": 207
+   },
+   {
+    "libro": "libro1",
+    "pagina": 208
+   },
+   {
+    "libro": "libro1",
+    "pagina": 209
+   },
+   {
+    "libro": "libro1",
+    "pagina": 210
+   }
+  ],
+  "preliminarDesde": null,
+  "nota": null
+ },
+ {
+  "id": "anaconda",
+  "nombre": "Anaconda",
+  "nombreCompleto": null,
+  "desde": 1981,
+  "hasta": 1981,
+  "anios": [
+   1981
+  ],
+  "decada": 1980,
+  "estilos": [
+   "Jazz-Rock"
+  ],
+  "formaciones": [
+   {
+    "desde": 1981,
+    "hasta": 1981,
+    "integrantes": [
+     "carlos-furche-anselmi"
+    ]
+   }
+  ],
+  "descripcion": null,
+  "fotos": [],
+  "variantes": [],
+  "fuentes": [
+   {
+    "libro": "libro1",
+    "pagina": 206
+   }
+  ],
+  "preliminarDesde": null,
+  "nota": null
+ },
+ {
+  "id": "apologia-1981",
+  "nombre": "Apología (1981)",
+  "nombreCompleto": null,
+  "desde": 1981,
+  "hasta": 1981,
+  "anios": [
+   1981
+  ],
+  "decada": 1980,
+  "estilos": [
+   "Rock"
+  ],
+  "formaciones": [
+   {
+    "desde": 1981,
+    "hasta": 1981,
+    "integrantes": [
+     "sergio-korn",
+     "mario-malano",
+     "daniel-verrocchi"
+    ]
+   }
+  ],
+  "descripcion": null,
+  "fotos": [],
+  "variantes": [
+   "Apología"
+  ],
+  "fuentes": [
+   {
+    "libro": "libro1",
+    "pagina": 206
+   }
+  ],
+  "preliminarDesde": null,
+  "nota": null
+ },
+ {
+  "id": "deficit",
+  "nombre": "Déficit",
+  "nombreCompleto": null,
+  "desde": 1981,
+  "hasta": 1985,
+  "anios": [
+   1981,
+   1982,
+   1983,
+   1984,
+   1985
+  ],
+  "decada": 1980,
+  "estilos": [
+   "Heavy rock"
+  ],
+  "formaciones": [
+   {
+    "desde": 1981,
+    "hasta": 1981,
+    "integrantes": [
+     "gonzalo-sinarle",
+     "beto-lovera",
+     "arnaldo-buffarini",
+     "guillermo-martinelli",
+     "ricardo-vieyra",
+     "marcelo-terzo"
+    ]
+   },
+   {
+    "desde": 1982,
+    "hasta": 1982,
+    "integrantes": [
+     "gonzalo-sinarle",
+     "beto-lovera",
+     "luis-bagatolli",
+     "marcelo-frankel",
+     "marcelo-terzo"
+    ]
+   },
+   {
+    "desde": 1983,
+    "hasta": 1985,
+    "integrantes": [
+     "gonzalo-sinarle",
+     "beto-lovera",
+     "luis-bagatolli",
+     "marcelo-frankel"
+    ]
+   }
+  ],
+  "descripcion": "Heavy rock. Según los autores, la banda con más poder de convocatoria de esa corriente, junto a Dossier y Estrato Volcán.",
+  "fotos": [
+   {
+    "archivo": "img/bandas/deficit-1983.jpg",
+    "anio": 1983,
+    "pie": "En vivo, 1983.",
+    "ancho": 716,
+    "alto": 538
+   }
+  ],
+  "variantes": [],
+  "fuentes": [
+   {
+    "libro": "libro1",
+    "pagina": 206
+   },
+   {
+    "libro": "libro1",
+    "pagina": 207
+   },
+   {
+    "libro": "libro1",
+    "pagina": 209
+   },
+   {
+    "libro": "libro1",
+    "pagina": 210
+   },
+   {
+    "libro": "libro1",
+    "pagina": 211
+   }
+  ],
+  "preliminarDesde": null,
+  "nota": null
+ },
+ {
+  "id": "mandragora",
+  "nombre": "Mandrágora",
+  "nombreCompleto": null,
+  "desde": 1981,
+  "hasta": 1981,
+  "anios": [
+   1981
+  ],
+  "decada": 1980,
+  "estilos": [
+   "Rock"
+  ],
+  "formaciones": [
+   {
+    "desde": 1981,
+    "hasta": 1981,
+    "integrantes": [
+     "sergio-korn",
+     "alejandro-arias",
+     "mario-malano",
+     "ivan-cacho-palacios",
+     "ricardo-betun-bustamante"
+    ]
+   }
+  ],
+  "descripcion": null,
+  "fotos": [],
+  "variantes": [],
+  "fuentes": [
+   {
+    "libro": "libro1",
+    "pagina": 206
+   }
+  ],
+  "preliminarDesde": null,
+  "nota": null
+ },
+ {
+  "id": "omtada",
+  "nombre": "Omtada",
+  "nombreCompleto": null,
+  "desde": 1981,
+  "hasta": 1981,
+  "anios": [
+   1981
+  ],
+  "decada": 1980,
+  "estilos": [
+   "Rock Acústico"
+  ],
+  "formaciones": [
+   {
+    "desde": 1981,
+    "hasta": 1981,
+    "integrantes": [
+     "tato-prado",
+     "omar-palacio",
+     "daniel-diaz",
+     "adrian-santilli",
+     "raul-sosa"
+    ]
+   }
+  ],
+  "descripcion": null,
+  "fotos": [],
+  "variantes": [],
+  "fuentes": [
+   {
+    "libro": "libro1",
+    "pagina": 207
+   }
+  ],
+  "preliminarDesde": null,
+  "nota": null
+ },
+ {
+  "id": "raul-ferreira",
+  "nombre": "Raúl Ferreira",
+  "nombreCompleto": null,
+  "desde": 1981,
+  "hasta": 1981,
+  "anios": [
+   1981
+  ],
+  "decada": 1980,
+  "estilos": [
+   "Solista"
+  ],
+  "formaciones": [
+   {
+    "desde": 1981,
+    "hasta": 1981,
+    "integrantes": [
+     "raul-ferreira"
+    ]
+   }
+  ],
+  "descripcion": null,
+  "fotos": [],
+  "variantes": [],
+  "fuentes": [
+   {
+    "libro": "libro1",
+    "pagina": 206
+   }
+  ],
+  "preliminarDesde": null,
+  "nota": null
+ },
+ {
+  "id": "tiko-balladares",
+  "nombre": "Tiko Balladares",
+  "nombreCompleto": null,
+  "desde": 1981,
+  "hasta": 1981,
+  "anios": [
+   1981
+  ],
+  "decada": 1980,
+  "estilos": [
+   "Solista"
+  ],
+  "formaciones": [
+   {
+    "desde": 1981,
+    "hasta": 1981,
+    "integrantes": [
+     "tiko-balladares"
+    ]
+   }
+  ],
+  "descripcion": null,
+  "fotos": [],
+  "variantes": [],
+  "fuentes": [
+   {
+    "libro": "libro1",
+    "pagina": 207
+   }
+  ],
+  "preliminarDesde": null,
+  "nota": null
+ },
+ {
+  "id": "victor-rapetti-solista",
+  "nombre": "Víctor Rapetti (solista)",
+  "nombreCompleto": null,
+  "desde": 1981,
+  "hasta": 1988,
+  "anios": [
+   1981,
+   1982,
+   1983,
+   1984,
+   1985,
+   1986,
+   1987,
+   1988
+  ],
+  "decada": 1980,
+  "estilos": [
+   "Solista"
+  ],
+  "formaciones": [
+   {
+    "desde": 1981,
+    "hasta": 1981,
+    "integrantes": [
+     "victor-rapetti"
+    ]
+   },
+   {
+    "desde": 1982,
+    "hasta": 1982,
+    "integrantes": [
+     "ivan-cacho-palacios",
+     "ricardo-betun-bustamante",
+     "victor-rapetti"
+    ]
+   },
+   {
+    "desde": 1983,
+    "hasta": 1983,
+    "integrantes": [
+     "ivan-cacho-palacios",
+     "ricardo-betun-bustamante",
+     "victor-rapetti",
+     "hugo-medina"
+    ]
+   },
+   {
+    "desde": 1984,
+    "hasta": 1984,
+    "integrantes": [
+     "ivan-cacho-palacios",
+     "ricardo-betun-bustamante",
+     "victor-rapetti",
+     "miguel-garcia"
+    ]
+   },
+   {
+    "desde": 1985,
+    "hasta": 1986,
+    "integrantes": [
+     "victor-rapetti",
+     "miguel-garcia",
+     "marcelo-frankel",
+     "chiche-chavero"
+    ]
+   },
+   {
+    "desde": 1987,
+    "hasta": 1988,
+    "integrantes": [
+     "victor-rapetti",
+     "miguel-garcia",
+     "chiche-chavero",
+     "jorge-newbury",
+     "gabriel-radaelli",
+     "calolo-tosto-jr",
+     "lulo-gaston",
+     "osvaldo-pato-natera"
+    ]
+   }
+  ],
+  "descripcion": "El proyecto solista de Víctor Rapetti funcionó como punto de encuentro: entre 1981 y 1988 pasaron por su banda músicos de muchas otras formaciones.",
+  "fotos": [],
+  "variantes": [
+   "Victor Rapetti",
+   "Victor Rapetti (Solista)"
+  ],
+  "fuentes": [
+   {
+    "libro": "libro1",
+    "pagina": 206
+   },
+   {
+    "libro": "libro1",
+    "pagina": 207
+   },
+   {
+    "libro": "libro1",
+    "pagina": 208
+   },
+   {
+    "libro": "libro1",
+    "pagina": 209
+   },
+   {
+    "libro": "libro1",
+    "pagina": 211
+   },
+   {
+    "libro": "libro1",
+    "pagina": 212
+   },
+   {
+    "libro": "libro1",
+    "pagina": 213
+   },
+   {
+    "libro": "libro1",
+    "pagina": 214
+   }
+  ],
+  "preliminarDesde": null,
+  "nota": null
+ },
+ {
+  "id": "berp",
+  "nombre": "Berp!",
+  "nombreCompleto": null,
+  "desde": 1982,
+  "hasta": 1984,
+  "anios": [
+   1982,
+   1983,
+   1984
+  ],
+  "decada": 1980,
+  "estilos": [
+   "Punk Rock"
+  ],
+  "formaciones": [
+   {
+    "desde": 1982,
+    "hasta": 1984,
+    "integrantes": [
+     "bana-pereyra",
+     "jose-canepa",
+     "chiche-chavero",
+     "tato-prado",
+     "tana-rabino"
+    ]
+   }
+  ],
+  "descripcion": "La primera banda punk de la ciudad. Tato Prado trajo de Europa la influencia de los Sex Pistols como forma de «patear el tablero». En la formación figura Tana Rabino como «guía espiritual y manager».",
+  "fotos": [],
+  "variantes": [
+   "Grupo Berp!"
+  ],
+  "fuentes": [
+   {
+    "libro": "libro1",
+    "pagina": 208
+   },
+   {
+    "libro": "libro1",
+    "pagina": 209
+   },
+   {
+    "libro": "libro1",
+    "pagina": 210
+   }
+  ],
+  "preliminarDesde": null,
+  "nota": null
+ },
+ {
+  "id": "crisis",
+  "nombre": "Crisis",
+  "nombreCompleto": null,
+  "desde": 1982,
+  "hasta": 1984,
+  "anios": [
+   1982,
+   1983,
+   1984
+  ],
+  "decada": 1980,
+  "estilos": [
+   "Heavy-rock"
+  ],
+  "formaciones": [
+   {
+    "desde": 1982,
+    "hasta": 1982,
+    "integrantes": [
+     "fabio-comelli",
+     "martin-ficco",
+     "luis-bagatolli",
+     "martin-perez"
+    ]
+   },
+   {
+    "desde": 1983,
+    "hasta": 1983,
+    "integrantes": [
+     "fabio-comelli",
+     "martin-ficco",
+     "arnaldo-buffarini",
+     "martin-perez"
+    ]
+   },
+   {
+    "desde": 1984,
+    "hasta": 1984,
+    "integrantes": [
+     "fabio-comelli",
+     "martin-ficco",
+     "martin-perez",
+     "german-ponce",
+     "gabriel-radaelli"
+    ]
+   }
+  ],
+  "descripcion": "Heavy rock de principios de los ochenta. Germán Ponce tocó el bajo aquí en su primera banda.",
+  "fotos": [],
+  "variantes": [],
+  "fuentes": [
+   {
+    "libro": "libro1",
+    "pagina": 207
+   },
+   {
+    "libro": "libro1",
+    "pagina": 208
+   },
+   {
+    "libro": "libro1",
+    "pagina": 209
+   }
+  ],
+  "preliminarDesde": null,
+  "nota": null
+ },
+ {
+  "id": "fragil",
+  "nombre": "Frágil",
+  "nombreCompleto": null,
+  "desde": 1982,
+  "hasta": 1982,
+  "anios": [
+   1982
+  ],
+  "decada": 1980,
+  "estilos": [
+   "Rock"
+  ],
+  "formaciones": [
+   {
+    "desde": 1982,
+    "hasta": 1982,
+    "integrantes": [
+     "arnaldo-buffarini",
+     "santiago-vives",
+     "guillermo-martinelli"
+    ]
+   }
+  ],
+  "descripcion": null,
+  "fotos": [],
+  "variantes": [],
+  "fuentes": [
+   {
+    "libro": "libro1",
+    "pagina": 208
+   }
+  ],
+  "preliminarDesde": null,
+  "nota": null
+ },
+ {
+  "id": "huanaco-rock",
+  "nombre": "Huanaco Rock",
+  "nombreCompleto": null,
+  "desde": 1982,
+  "hasta": 1984,
+  "anios": [
+   1982,
+   1983,
+   1984
+  ],
+  "decada": 1980,
+  "estilos": [
+   "Rock"
+  ],
+  "formaciones": [
+   {
+    "desde": 1982,
+    "hasta": 1984,
+    "integrantes": [
+     "hugo-medina",
+     "david-puma-davila",
+     "daniel-tanalo-aguirre",
+     "claudia-prett"
+    ]
+   }
+  ],
+  "descripcion": "Su origen está en Colombia: Medina, Aguirre y Dávila conocieron allí a la cantante Claudia Prett y formaron primero un grupo de folklore. De esa experiencia sale Huanaco Rock, ubicada por los autores en la corriente hard y progresiva de principios de los ochenta.",
+  "fotos": [],
+  "variantes": [],
+  "fuentes": [
+   {
+    "libro": "libro1",
+    "pagina": 208
+   },
+   {
+    "libro": "libro1",
+    "pagina": 209
+   },
+   {
+    "libro": "libro1",
+    "pagina": 210
+   }
+  ],
+  "preliminarDesde": null,
+  "nota": null
+ },
+ {
+  "id": "dossier",
+  "nombre": "Dossier",
+  "nombreCompleto": null,
+  "desde": 1983,
+  "hasta": 1997,
+  "anios": [
+   1983,
+   1984,
+   1985,
+   1986,
+   1991,
+   1992,
+   1993,
+   1994,
+   1995,
+   1996,
+   1997
+  ],
+  "decada": 1980,
+  "estilos": [
+   "Heavy Metal",
+   "Heavy Rock"
+  ],
+  "formaciones": [
+   {
+    "desde": 1983,
+    "hasta": 1983,
+    "integrantes": [
+     "fernando-cassini",
+     "mario-varrenti",
+     "daniel-lopez"
+    ]
+   },
+   {
+    "desde": 1984,
+    "hasta": 1984,
+    "integrantes": [
+     "gerardo-rodriguez",
+     "mario-varrenti",
+     "daniel-lopez",
+     "dario-alaniz",
+     "daniel-chabon-diaz"
+    ]
+   },
+   {
+    "desde": 1985,
+    "hasta": 1986,
+    "integrantes": [
+     "fernando-cassini",
+     "mario-varrenti",
+     "daniel-lopez",
+     "daniel-chabon-diaz"
+    ]
+   },
+   {
+    "desde": 1991,
+    "hasta": 1997,
+    "integrantes": [
+     "mario-varrenti",
+     "fernando-cassini",
+     "daniel-lopez",
+     "esteban-lopez"
+    ]
+   }
+  ],
+  "descripcion": "Antes se llamaron King Devil y Neurosis; el nombre salió de una revista española de terror, «Dossier Negro». Las canciones las escribía Fernando Cassini. Con presencia en el archivo de 1983 a 1997, es una de las bandas de heavy metal más longevas de la ciudad.",
+  "fotos": [],
+  "variantes": [],
+  "fuentes": [
+   {
+    "libro": "libro1",
+    "pagina": 208
+   },
+   {
+    "libro": "libro1",
+    "pagina": 210
+   },
+   {
+    "libro": "libro1",
+    "pagina": 211
+   },
+   {
+    "libro": "libro1",
+    "pagina": 212
+   },
+   {
+    "libro": "libro2",
+    "pagina": 139
+   },
+   {
+    "libro": "libro2",
+    "pagina": 140
+   },
+   {
+    "libro": "libro2",
+    "pagina": 141
+   },
+   {
+    "libro": "libro2",
+    "pagina": 142
+   },
+   {
+    "libro": "libro2",
+    "pagina": 144
+   },
+   {
+    "libro": "libro2",
+    "pagina": 145
+   },
+   {
+    "libro": "libro2",
+    "pagina": 147
+   }
+  ],
+  "preliminarDesde": null,
+  "nota": null
+ },
+ {
+  "id": "era-metal",
+  "nombre": "Era Metal",
+  "nombreCompleto": null,
+  "desde": 1983,
+  "hasta": 1983,
+  "anios": [
+   1983
+  ],
+  "decada": 1980,
+  "estilos": [
+   "Rock"
+  ],
+  "formaciones": [
+   {
+    "desde": 1983,
+    "hasta": 1983,
+    "integrantes": [
+     "tato-prado",
+     "bana-pereyra",
+     "gabriel-radaelli"
+    ]
+   }
+  ],
+  "descripcion": null,
+  "fotos": [],
+  "variantes": [],
+  "fuentes": [
+   {
+    "libro": "libro1",
+    "pagina": 208
+   }
+  ],
+  "preliminarDesde": null,
+  "nota": null
+ },
+ {
+  "id": "viejos-fantasmas",
+  "nombre": "Viejos Fantasmas",
+  "nombreCompleto": null,
+  "desde": 1983,
+  "hasta": 1983,
+  "anios": [
+   1983
+  ],
+  "decada": 1980,
+  "estilos": [
+   "Rock"
+  ],
+  "formaciones": [
+   {
+    "desde": 1983,
+    "hasta": 1983,
+    "integrantes": [
+     "federico-carreon",
+     "bana-pereyra",
+     "chiche-chavero",
+     "tato-prado"
+    ]
+   }
+  ],
+  "descripcion": null,
+  "fotos": [],
+  "variantes": [],
+  "fuentes": [
+   {
+    "libro": "libro1",
+    "pagina": 208
+   }
+  ],
+  "preliminarDesde": null,
+  "nota": null
+ },
+ {
+  "id": "distorsion",
+  "nombre": "Distorsión",
+  "nombreCompleto": null,
+  "desde": 1984,
+  "hasta": 1984,
+  "anios": [
+   1984
+  ],
+  "decada": 1980,
+  "estilos": [
+   "Heavy-rock"
+  ],
+  "formaciones": [
+   {
+    "desde": 1984,
+    "hasta": 1984,
+    "integrantes": [
+     "mariano-villegas",
+     "e-cerioni",
+     "r-ponte",
+     "quito-noguera",
+     "carlos-peti-radaelli"
+    ]
+   }
+  ],
+  "descripcion": null,
+  "fotos": [],
+  "variantes": [],
+  "fuentes": [
+   {
+    "libro": "libro1",
+    "pagina": 210
+   }
+  ],
+  "preliminarDesde": null,
+  "nota": null
+ },
+ {
+  "id": "engendro",
+  "nombre": "Engendro",
+  "nombreCompleto": null,
+  "desde": 1984,
+  "hasta": 1985,
+  "anios": [
+   1984,
+   1985
+  ],
+  "decada": 1980,
+  "estilos": [
+   "Heavy rock"
+  ],
+  "formaciones": [
+   {
+    "desde": 1984,
+    "hasta": 1985,
+    "integrantes": [
+     "fernando-cassini",
+     "fabian-staffolani",
+     "daniel-perisi",
+     "marcelo-cepeda"
+    ]
+   }
+  ],
+  "descripcion": null,
+  "fotos": [],
+  "variantes": [],
+  "fuentes": [
+   {
+    "libro": "libro1",
+    "pagina": 209
+   },
+   {
+    "libro": "libro1",
+    "pagina": 211
+   }
+  ],
+  "preliminarDesde": null,
+  "nota": null
+ },
+ {
+  "id": "estrato-volcan",
+  "nombre": "Estrato Volcán",
+  "nombreCompleto": null,
+  "desde": 1984,
+  "hasta": 1988,
+  "anios": [
+   1984,
+   1985,
+   1986,
+   1987,
+   1988
+  ],
+  "decada": 1980,
+  "estilos": [
+   "Hard Rock"
+  ],
+  "formaciones": [
+   {
+    "desde": 1984,
+    "hasta": 1984,
+    "integrantes": [
+     "marcelo-genero",
+     "gustavo-genero",
+     "sergio-gennero",
+     "eugenio-zandarin"
+    ]
+   },
+   {
+    "desde": 1985,
+    "hasta": 1985,
+    "integrantes": [
+     "marcelo-genero",
+     "gustavo-genero",
+     "german-ponce",
+     "sergio-gennero",
+     "quito-noguera",
+     "julio-aranguez",
+     "eugenio-zandarin",
+     "fabian-zanini",
+     "gabriel-sola"
+    ]
+   },
+   {
+    "desde": 1986,
+    "hasta": 1986,
+    "integrantes": [
+     "marcelo-genero",
+     "german-ponce",
+     "lucas-marcheggiano",
+     "gustavo-genero",
+     "gustavo-genero",
+     "marcelo-cepeda",
+     "javier-capello"
+    ]
+   },
+   {
+    "desde": 1987,
+    "hasta": 1987,
+    "integrantes": [
+     "marcelo-genero",
+     "german-ponce",
+     "gustavo-genero",
+     "marcelo-cepeda",
+     "javier-capello",
+     "javier-mussano"
+    ]
+   },
+   {
+    "desde": 1988,
+    "hasta": 1988,
+    "integrantes": [
+     "marcelo-genero",
+     "gustavo-genero",
+     "david-puma-davila",
+     "javier-capello",
+     "javier-mussano"
+    ]
+   }
+  ],
+  "descripcion": "Hard rock de los hermanos Género, con muchos cambios de formación entre 1984 y 1988. Una de las bandas pesadas con más convocatoria de la década.",
+  "fotos": [],
+  "variantes": [],
+  "fuentes": [
+   {
+    "libro": "libro1",
+    "pagina": 211
+   },
+   {
+    "libro": "libro1",
+    "pagina": 212
+   },
+   {
+    "libro": "libro1",
+    "pagina": 213
+   },
+   {
+    "libro": "libro1",
+    "pagina": 215
+   }
+  ],
+  "preliminarDesde": null,
+  "nota": null
+ },
+ {
+  "id": "principio",
+  "nombre": "Principio",
+  "nombreCompleto": null,
+  "desde": 1984,
+  "hasta": 1984,
+  "anios": [
+   1984
+  ],
+  "decada": 1980,
+  "estilos": [
+   "Rock"
+  ],
+  "formaciones": [
+   {
+    "desde": 1984,
+    "hasta": 1984,
+    "integrantes": [
+     "gabriel-radaelli",
+     "raul-pereyra",
+     "julio-aranguez",
+     "fabian-zanini"
+    ]
+   }
+  ],
+  "descripcion": null,
+  "fotos": [],
+  "variantes": [],
+  "fuentes": [
+   {
+    "libro": "libro1",
+    "pagina": 211
+   }
+  ],
+  "preliminarDesde": null,
+  "nota": null
+ },
+ {
+  "id": "trama",
+  "nombre": "Trama",
+  "nombreCompleto": null,
+  "desde": 1984,
+  "hasta": 1984,
+  "anios": [
+   1984
+  ],
+  "decada": 1980,
+  "estilos": [
+   "Rock acústico"
+  ],
+  "formaciones": [
+   {
+    "desde": 1984,
+    "hasta": 1984,
+    "integrantes": [
+     "antonio-pichi-perez",
+     "daniel-bruhn",
+     "ives-corneli",
+     "daniel-tanalo-aguirre",
+     "david-puma-davila"
+    ]
+   }
+  ],
+  "descripcion": "Formada con Aguirre y Dávila, que venían de Huanaco Rock, la guitarra de Pichi Pérez y las voces de Ives Corneli y Daniel Bruhn. Orientada hacia la Trova Rosarina, tocó en Córdoba Rock y en La Falda: la primera vez que una banda local llegaba a ese plano.",
+  "fotos": [
+   {
+    "archivo": "img/bandas/trama-1984.jpg",
+    "anio": 1984,
+    "pie": "Córdoba Rock, 1984.",
+    "ancho": 717,
+    "alto": 511
+   }
+  ],
+  "variantes": [],
+  "fuentes": [
+   {
+    "libro": "libro1",
+    "pagina": 210
+   }
+  ],
+  "preliminarDesde": null,
+  "nota": null
+ },
+ {
+  "id": "deimos",
+  "nombre": "Deimos",
+  "nombreCompleto": null,
+  "desde": 1985,
+  "hasta": 1986,
+  "anios": [
+   1985,
+   1986
+  ],
+  "decada": 1980,
+  "estilos": [
+   "Rock progresivo"
+  ],
+  "formaciones": [
+   {
+    "desde": 1985,
+    "hasta": 1986,
+    "integrantes": [
+     "gabriel-radaelli",
+     "luis-bagatolli",
+     "marcelo-frankel"
+    ]
+   }
+  ],
+  "descripcion": "Trío de rock progresivo de Gabriel Radaelli, Luis Bagatolli y Marcelo Frankel. Los testimonios la recuerdan como el antecedente de Analgésico.",
+  "fotos": [
+   {
+    "archivo": "img/bandas/deimos-1984-afiche.jpg",
+    "anio": 1984,
+    "pie": "Afiche de un recital en el Teatro Municipal, 1984.",
+    "alt": "Afiche de Deimos: recital exclusivo en el Teatro Municipal, lo mejor en rock & pop, 27 de febrero a las 21:30.",
+    "ancho": 730,
+    "alto": 1000
+   }
+  ],
+  "variantes": [],
+  "fuentes": [
+   {
+    "libro": "libro1",
+    "pagina": 211
+   },
+   {
+    "libro": "libro1",
+    "pagina": 212
+   }
+  ],
+  "preliminarDesde": null,
+  "nota": null
+ },
+ {
+  "id": "ives-y-daniel",
+  "nombre": "Ives y Daniel",
+  "nombreCompleto": null,
+  "desde": 1985,
+  "hasta": 1986,
+  "anios": [
+   1985,
+   1986
+  ],
+  "decada": 1980,
+  "estilos": [
+   "Folk Rock"
+  ],
+  "formaciones": [
+   {
+    "desde": 1985,
+    "hasta": 1986,
+    "integrantes": [
+     "ives-corneli",
+     "daniel-bruhn"
+    ]
+   }
+  ],
+  "descripcion": null,
+  "fotos": [],
+  "variantes": [],
+  "fuentes": [
+   {
+    "libro": "libro1",
+    "pagina": 212
+   }
+  ],
+  "preliminarDesde": null,
+  "nota": null
+ },
+ {
+  "id": "ruben-huevo-fernandez",
+  "nombre": "Rubén “Huevo” Fernandez",
+  "nombreCompleto": null,
+  "desde": 1985,
+  "hasta": 1985,
+  "anios": [
+   1985
+  ],
+  "decada": 1980,
+  "estilos": [
+   "Solista"
+  ],
+  "formaciones": [
+   {
+    "desde": 1985,
+    "hasta": 1985,
+    "integrantes": [
+     "ruben-huevo-fernandez"
+    ]
+   }
+  ],
+  "descripcion": null,
+  "fotos": [],
+  "variantes": [],
+  "fuentes": [
+   {
+    "libro": "libro1",
+    "pagina": 211
+   }
+  ],
+  "preliminarDesde": null,
+  "nota": null
+ },
+ {
+  "id": "acuarela",
+  "nombre": "Acuarela",
+  "nombreCompleto": null,
+  "desde": 1986,
+  "hasta": 1986,
+  "anios": [
+   1986
+  ],
+  "decada": 1980,
+  "estilos": [
+   "Pop Rock"
+  ],
+  "formaciones": [
+   {
+    "desde": 1986,
+    "hasta": 1986,
+    "integrantes": [
+     "hugo-medina",
+     "david-puma-davila",
+     "jose-canepa",
+     "jorge-dichiara"
+    ]
+   }
+  ],
+  "descripcion": "Pop rock de Hugo Medina y David Dávila. Grabó temas propios en Mendoza aprovechando un viaje de trabajo de sus integrantes.",
+  "fotos": [],
+  "variantes": [],
+  "fuentes": [
+   {
+    "libro": "libro1",
+    "pagina": 212
+   }
+  ],
+  "preliminarDesde": null,
+  "nota": null
+ },
+ {
+  "id": "analgesico",
+  "nombre": "Analgésico",
+  "nombreCompleto": null,
+  "desde": 1987,
+  "hasta": 1988,
+  "anios": [
+   1987,
+   1988
+  ],
+  "decada": 1980,
+  "estilos": [
+   "Pop-Rock"
+  ],
+  "formaciones": [
+   {
+    "desde": 1987,
+    "hasta": 1988,
+    "integrantes": [
+     "gabriel-radaelli",
+     "federico-remedi",
+     "marcelo-frankel",
+     "leonardo-leo-fagiano"
+    ]
+   }
+  ],
+  "descripcion": "Exponente principal de la corriente pop y new wave de fines de los ochenta. Grabó un LP en vinilo con difusión nacional.",
+  "fotos": [
+   {
+    "archivo": "img/bandas/analgesico-1987.jpg",
+    "anio": 1987,
+    "pie": "1987.",
+    "ancho": 900,
+    "alto": 533
+   }
+  ],
+  "variantes": [],
+  "fuentes": [
+   {
+    "libro": "libro1",
+    "pagina": 212
+   },
+   {
+    "libro": "libro1",
+    "pagina": 214
+   }
+  ],
+  "preliminarDesde": null,
+  "nota": null
+ },
+ {
+  "id": "cien-volando",
+  "nombre": "Cien Volando",
+  "nombreCompleto": null,
+  "desde": 1987,
+  "hasta": 1987,
+  "anios": [
+   1987
+  ],
+  "decada": 1980,
+  "estilos": [
+   "Folk Rock"
+  ],
+  "formaciones": [
+   {
+    "desde": 1987,
+    "hasta": 1987,
+    "integrantes": [
+     "mariana-di-salvo",
+     "aldo-corneli",
+     "mario-tenreyro",
+     "sergio-korn"
+    ]
+   }
+  ],
+  "descripcion": null,
+  "fotos": [],
+  "variantes": [],
+  "fuentes": [
+   {
+    "libro": "libro1",
+    "pagina": 213
+   }
+  ],
+  "preliminarDesde": null,
+  "nota": null
+ },
+ {
+  "id": "infrarrojo",
+  "nombre": "Infrarrojo",
+  "nombreCompleto": null,
+  "desde": 1987,
+  "hasta": 1987,
+  "anios": [
+   1987
+  ],
+  "decada": 1980,
+  "estilos": [
+   "Rock"
+  ],
+  "formaciones": [
+   {
+    "desde": 1987,
+    "hasta": 1987,
+    "integrantes": [
+     "mariano-villegas",
+     "mario-cerioni",
+     "pablo-tasaky",
+     "fernando-ponte",
+     "leandro-aostri"
+    ]
+   }
+  ],
+  "descripcion": null,
+  "fotos": [],
+  "variantes": [],
+  "fuentes": [
+   {
+    "libro": "libro1",
+    "pagina": 212
+   }
+  ],
+  "preliminarDesde": null,
+  "nota": null
+ },
+ {
+  "id": "los-mucamos-cama-adentro",
+  "nombre": "Los Mucamos Cama Adentro",
+  "nombreCompleto": null,
+  "desde": 1987,
+  "hasta": 1987,
+  "anios": [
+   1987
+  ],
+  "decada": 1980,
+  "estilos": [
+   "Pop Rock"
+  ],
+  "formaciones": [
+   {
+    "desde": 1987,
+    "hasta": 1987,
+    "integrantes": [
+     "carlos-peti-radaelli",
+     "gabriel-radaelli",
+     "javier-ferniot",
+     "aldo-ferrari",
+     "chevallier-los-mucamos-cama-adentro"
+    ]
+   }
+  ],
+  "descripcion": null,
+  "fotos": [],
+  "variantes": [
+   "Los mucamos cama adentro"
+  ],
+  "fuentes": [
+   {
+    "libro": "libro1",
+    "pagina": 213
+   }
+  ],
+  "preliminarDesde": null,
+  "nota": null
+ },
+ {
+  "id": "prive",
+  "nombre": "Privé",
+  "nombreCompleto": null,
+  "desde": 1987,
+  "hasta": 1987,
+  "anios": [
+   1987
+  ],
+  "decada": 1980,
+  "estilos": [
+   "Rock"
+  ],
+  "formaciones": [
+   {
+    "desde": 1987,
+    "hasta": 1987,
+    "integrantes": [
+     "claudia-prett",
+     "raul-pereyra",
+     "carlos-gonzalez"
+    ]
+   }
+  ],
+  "descripcion": null,
+  "fotos": [
+   {
+    "archivo": "img/bandas/prive-1984.jpg",
+    "anio": 1984,
+    "pie": "Teatro Municipal, 1984.",
+    "ancho": 900,
+    "alto": 654
+   }
+  ],
+  "variantes": [],
+  "fuentes": [
+   {
+    "libro": "libro1",
+    "pagina": 213
+   }
+  ],
+  "preliminarDesde": null,
+  "nota": null
+ },
+ {
+  "id": "triss",
+  "nombre": "Triss",
+  "nombreCompleto": null,
+  "desde": 1987,
+  "hasta": 1988,
+  "anios": [
+   1987,
+   1988
+  ],
+  "decada": 1980,
+  "estilos": [
+   "Folclore Jamaiquino, Ska y Rock Psicodélico"
+  ],
+  "formaciones": [
+   {
+    "desde": 1987,
+    "hasta": 1987,
+    "integrantes": [
+     "eduardo-pinto",
+     "julio-gonzalez",
+     "mariano-villegas",
+     "walter-duarte",
+     "alejandra-gallo"
+    ]
+   },
+   {
+    "desde": 1988,
+    "hasta": 1988,
+    "integrantes": [
+     "eduardo-pinto",
+     "julio-gonzalez",
+     "mariano-villegas",
+     "walter-duarte"
+    ]
+   }
+  ],
+  "descripcion": null,
+  "fotos": [],
+  "variantes": [],
+  "fuentes": [
+   {
+    "libro": "libro1",
+    "pagina": 213
+   },
+   {
+    "libro": "libro1",
+    "pagina": 214
+   }
+  ],
+  "preliminarDesde": null,
+  "nota": null
+ },
+ {
+  "id": "autoadhesivo",
+  "nombre": "Autoadhesivo",
+  "nombreCompleto": null,
+  "desde": 1988,
+  "hasta": 1988,
+  "anios": [
+   1988
+  ],
+  "decada": 1980,
+  "estilos": [
+   "Pop-Rock"
+  ],
+  "formaciones": [
+   {
+    "desde": 1988,
+    "hasta": 1988,
+    "integrantes": [
+     "maria-angelica-angie-canepa",
+     "roberto-lucero",
+     "gustavo-funes",
+     "federico-canelli"
+    ]
+   }
+  ],
+  "descripcion": null,
+  "fotos": [],
+  "variantes": [],
+  "fuentes": [
+   {
+    "libro": "libro1",
+    "pagina": 214
+   }
+  ],
+  "preliminarDesde": null,
+  "nota": null
+ },
+ {
+  "id": "clips",
+  "nombre": "Clips",
+  "nombreCompleto": null,
+  "desde": 1988,
+  "hasta": 1988,
+  "anios": [
+   1988
+  ],
+  "decada": 1980,
+  "estilos": [
+   "Rock Pesado"
+  ],
+  "formaciones": [
+   {
+    "desde": 1988,
+    "hasta": 1988,
+    "integrantes": [
+     "dos-cruciani-clips",
+     "gonzalo-sallent",
+     "alejandro-muller",
+     "bullich-clips"
+    ]
+   }
+  ],
+  "descripcion": null,
+  "fotos": [],
+  "variantes": [],
+  "fuentes": [
+   {
+    "libro": "libro1",
+    "pagina": 215
+   }
+  ],
+  "preliminarDesde": null,
+  "nota": null
+ },
+ {
+  "id": "estrellas-y-gusanos",
+  "nombre": "Estrellas y Gusanos",
+  "nombreCompleto": null,
+  "desde": 1988,
+  "hasta": 1989,
+  "anios": [
+   1988,
+   1989
+  ],
+  "decada": 1980,
+  "estilos": [
+   "Rock"
+  ],
+  "formaciones": [
+   {
+    "desde": 1988,
+    "hasta": 1989,
+    "integrantes": [
+     "marcelo-frankel",
+     "leonardo-leo-fagiano",
+     "mariano-villegas",
+     "gustavo-velez",
+     "walter-duarte"
+    ]
+   }
+  ],
+  "descripcion": "Ganó el Pre-Chateau de 1989 y fue el primer grupo de Río Cuarto en tocar en el Chateau Rock, en Córdoba. Mezclaba estilos sin prejuicios, una línea que continuó El Error.",
+  "fotos": [],
+  "variantes": [],
+  "fuentes": [
+   {
+    "libro": "libro1",
+    "pagina": 214
+   },
+   {
+    "libro": "libro1",
+    "pagina": 215
+   }
+  ],
+  "preliminarDesde": null,
+  "nota": null
+ },
+ {
+  "id": "genetico",
+  "nombre": "Genético",
+  "nombreCompleto": null,
+  "desde": 1988,
+  "hasta": 1988,
+  "anios": [
+   1988
+  ],
+  "decada": 1980,
+  "estilos": [
+   "Pop-Rock",
+   "Pop-rock-pesado"
+  ],
+  "formaciones": [
+   {
+    "desde": 1988,
+    "hasta": 1988,
+    "integrantes": [
+     "marcelo-farina",
+     "tomas-tite-quiroz",
+     "fabian-quiroz",
+     "guillermo-martinelli",
+     "marcelo-salinas",
+     "maria-angelica-angie-canepa"
+    ]
+   }
+  ],
+  "descripcion": null,
+  "fotos": [],
+  "variantes": [],
+  "fuentes": [
+   {
+    "libro": "libro1",
+    "pagina": 214
+   },
+   {
+    "libro": "libro1",
+    "pagina": 215
+   }
+  ],
+  "preliminarDesde": null,
+  "nota": null
+ },
+ {
+  "id": "interfasse",
+  "nombre": "Interfasse",
+  "nombreCompleto": null,
+  "desde": 1988,
+  "hasta": 1988,
+  "anios": [
+   1988
+  ],
+  "decada": 1980,
+  "estilos": [
+   "Pop"
+  ],
+  "formaciones": [
+   {
+    "desde": 1988,
+    "hasta": 1988,
+    "integrantes": [
+     "carlos-boccolini",
+     "marcelo-pagliasso",
+     "anibal-carnicer"
+    ]
+   }
+  ],
+  "descripcion": null,
+  "fotos": [],
+  "variantes": [],
+  "fuentes": [
+   {
+    "libro": "libro1",
+    "pagina": 213
+   },
+   {
+    "libro": "libro1",
+    "pagina": 215
+   }
+  ],
+  "preliminarDesde": null,
+  "nota": null
+ },
+ {
+  "id": "la-guardia-civil",
+  "nombre": "La Guardia Civil",
+  "nombreCompleto": null,
+  "desde": 1988,
+  "hasta": 1988,
+  "anios": [
+   1988
+  ],
+  "decada": 1980,
+  "estilos": [
+   "Rock"
+  ],
+  "formaciones": [
+   {
+    "desde": 1988,
+    "hasta": 1988,
+    "integrantes": [
+     "martin-guezuraga",
+     "gabriel-cabrera",
+     "gabriel-fontanilla",
+     "juan-pablo-zurita"
+    ]
+   }
+  ],
+  "descripcion": null,
+  "fotos": [],
+  "variantes": [],
+  "fuentes": [
+   {
+    "libro": "libro1",
+    "pagina": 214
+   }
+  ],
+  "preliminarDesde": null,
+  "nota": null
+ },
+ {
+  "id": "privado",
+  "nombre": "Privado",
+  "nombreCompleto": null,
+  "desde": 1988,
+  "hasta": 1988,
+  "anios": [
+   1988
+  ],
+  "decada": 1980,
+  "estilos": [
+   "Rock"
+  ],
+  "formaciones": [
+   {
+    "desde": 1988,
+    "hasta": 1988,
+    "integrantes": [
+     "bana-pereyra",
+     "julio-trejo",
+     "carlos-gonzalez"
+    ]
+   }
+  ],
+  "descripcion": null,
+  "fotos": [],
+  "variantes": [],
+  "fuentes": [
+   {
+    "libro": "libro1",
+    "pagina": 213
+   }
+  ],
+  "preliminarDesde": null,
+  "nota": null
+ },
+ {
+  "id": "via-taxi",
+  "nombre": "Vía Taxi",
+  "nombreCompleto": null,
+  "desde": 1988,
+  "hasta": 1988,
+  "anios": [
+   1988
+  ],
+  "decada": 1980,
+  "estilos": [
+   "Rock-Reggae"
+  ],
+  "formaciones": [
+   {
+    "desde": 1988,
+    "hasta": 1988,
+    "integrantes": [
+     "hernan-tenreyro"
+    ]
+   }
+  ],
+  "descripcion": null,
+  "fotos": [],
+  "variantes": [],
+  "fuentes": [
+   {
+    "libro": "libro1",
+    "pagina": 215
+   }
+  ],
+  "preliminarDesde": null,
+  "nota": null
+ },
+ {
+  "id": "cenit",
+  "nombre": "Cenit",
+  "nombreCompleto": null,
+  "desde": 1989,
+  "hasta": 1989,
+  "anios": [
+   1989
+  ],
+  "decada": 1980,
+  "estilos": [
+   "Covers rock nacional + temas propios"
+  ],
+  "formaciones": [
+   {
+    "desde": 1989,
+    "hasta": 1989,
+    "integrantes": [
+     "marcelo-macias",
+     "fabian-estrada",
+     "ariel-fernandez",
+     "daniel-omisolo"
+    ]
+   }
+  ],
+  "descripcion": null,
+  "fotos": [],
+  "variantes": [],
+  "fuentes": [
+   {
+    "libro": "libro1",
+    "pagina": 215
+   }
+  ],
+  "preliminarDesde": null,
+  "nota": null
+ },
+ {
+  "id": "7-regimiento",
+  "nombre": "7° Regimiento",
+  "nombreCompleto": null,
+  "desde": 1991,
+  "hasta": 1993,
+  "anios": [
+   1991,
+   1992,
+   1993
+  ],
+  "decada": 1990,
+  "estilos": [
+   "Hardcore",
+   "Trash Metal"
+  ],
+  "formaciones": [
+   {
+    "desde": 1991,
+    "hasta": 1993,
+    "integrantes": [
+     "david-enano-di-palma",
+     "sandro-lopez",
+     "martin-caverna-angelino",
+     "carlos-izurieta",
+     "walter-negro-coria"
+    ]
+   }
+  ],
+  "descripcion": "Thrash que derivó en hardcore. Debutó en el Viejo Mercado, en lo que el Enano Di Palma recuerda como el primer pogo de la ciudad. Su paso por el Teatro Municipal en un Pre-Chateau quedó en la memoria por las butacas rotas.",
+  "fotos": [],
+  "variantes": [],
+  "fuentes": [
+   {
+    "libro": "libro2",
+    "pagina": 139
+   },
+   {
+    "libro": "libro2",
+    "pagina": 140
+   }
+  ],
+  "preliminarDesde": null,
+  "nota": null
+ },
+ {
+  "id": "ray-grass",
+  "nombre": "Ray Grass",
+  "nombreCompleto": null,
+  "desde": 1991,
+  "hasta": 1991,
+  "anios": [
+   1991
+  ],
+  "decada": 1990,
+  "estilos": [
+   "Pop Rock"
+  ],
+  "formaciones": [
+   {
+    "desde": 1991,
+    "hasta": 1991,
+    "integrantes": [
+     "gustavo-taglialegna",
+     "fernando-quiroga",
+     "dario-aiassa",
+     "javier-coffio"
+    ]
+   }
+  ],
+  "descripcion": null,
+  "fotos": [],
+  "variantes": [],
+  "fuentes": [
+   {
+    "libro": "libro2",
+    "pagina": 139
+   }
+  ],
+  "preliminarDesde": null,
+  "nota": null
+ },
+ {
+  "id": "sabios-y-profetas",
+  "nombre": "Sabios y Profetas",
+  "nombreCompleto": null,
+  "desde": 1991,
+  "hasta": 1993,
+  "anios": [
+   1991,
+   1992,
+   1993
+  ],
+  "decada": 1990,
+  "estilos": [
+   "Rock"
+  ],
+  "formaciones": [
+   {
+    "desde": 1991,
+    "hasta": 1993,
+    "integrantes": [
+     "maria-angelica-angie-canepa",
+     "gabriel-radaelli",
+     "hernan-tenreyro",
+     "javier-ferniot",
+     "carlos-mas"
+    ]
+   }
+  ],
+  "descripcion": "Ganó el Pre-Chateau y tocó en el Chateau Rock de Córdoba.",
+  "fotos": [],
+  "variantes": [],
+  "fuentes": [
+   {
+    "libro": "libro2",
+    "pagina": 139
+   },
+   {
+    "libro": "libro2",
+    "pagina": 140
+   },
+   {
+    "libro": "libro2",
+    "pagina": 141
+   }
+  ],
+  "preliminarDesde": null,
+  "nota": null
+ },
+ {
+  "id": "san-galo",
+  "nombre": "San Galo",
+  "nombreCompleto": null,
+  "desde": 1991,
+  "hasta": 1992,
+  "anios": [
+   1991,
+   1992
+  ],
+  "decada": 1990,
+  "estilos": [
+   "Post Punk Noise"
+  ],
+  "formaciones": [
+   {
+    "desde": 1991,
+    "hasta": 1992,
+    "integrantes": [
+     "jorge-guinazu",
+     "damian-acevedo",
+     "cesar-pancho-garay"
+    ]
+   }
+  ],
+  "descripcion": null,
+  "fotos": [],
+  "variantes": [],
+  "fuentes": [
+   {
+    "libro": "libro2",
+    "pagina": 139
+   }
+  ],
+  "preliminarDesde": null,
+  "nota": null
+ },
+ {
+  "id": "triptome",
+  "nombre": "Triptome",
+  "nombreCompleto": null,
+  "desde": 1991,
+  "hasta": 1994,
+  "anios": [
+   1991,
+   1992,
+   1993,
+   1994
+  ],
+  "decada": 1990,
+  "estilos": [
+   "Rock y Trash metal"
+  ],
+  "formaciones": [
+   {
+    "desde": 1991,
+    "hasta": 1992,
+    "integrantes": [
+     "martin-tamiozzo",
+     "alejandro-tamiozzo",
+     "mariano-villegas",
+     "cristian-llonga"
+    ]
+   },
+   {
+    "desde": 1993,
+    "hasta": 1993,
+    "integrantes": [
+     "pablo-alturria",
+     "martin-tamiozzo",
+     "alejandro-tamiozzo",
+     "cristian-llonga"
+    ]
+   },
+   {
+    "desde": 1994,
+    "hasta": 1994,
+    "integrantes": [
+     "martin-tamiozzo",
+     "alejandro-tamiozzo",
+     "cristian-llonga"
+    ]
+   }
+  ],
+  "descripcion": "La banda de los hermanos Tamiozzo, referente del rock pesado a comienzos de los noventa.",
+  "fotos": [],
+  "variantes": [],
+  "fuentes": [
+   {
+    "libro": "libro2",
+    "pagina": 139
+   },
+   {
+    "libro": "libro2",
+    "pagina": 140
+   },
+   {
+    "libro": "libro2",
+    "pagina": 141
+   }
+  ],
+  "preliminarDesde": null,
+  "nota": null
+ },
+ {
+  "id": "deflagracion",
+  "nombre": "Deflagración",
+  "nombreCompleto": null,
+  "desde": 1992,
+  "hasta": 1994,
+  "anios": [
+   1992,
+   1994
+  ],
+  "decada": 1990,
+  "estilos": [
+   "Hardcore"
+  ],
+  "formaciones": [
+   {
+    "desde": 1992,
+    "hasta": 1992,
+    "integrantes": [
+     "angel-lozano",
+     "fernando-pereyra",
+     "mauro-aguero",
+     "pablo-parejas"
+    ]
+   },
+   {
+    "desde": 1994,
+    "hasta": 1994,
+    "integrantes": [
+     "angel-lozano",
+     "fernando-pereyra",
+     "mauro-aguero"
+    ]
+   }
+  ],
+  "descripcion": null,
+  "fotos": [],
+  "variantes": [],
+  "fuentes": [
+   {
+    "libro": "libro2",
+    "pagina": 140
+   },
+   {
+    "libro": "libro2",
+    "pagina": 141
+   }
+  ],
+  "preliminarDesde": null,
+  "nota": null
+ },
+ {
+  "id": "el-error",
+  "nombre": "El Error",
+  "nombreCompleto": null,
+  "desde": 1993,
+  "hasta": 2003,
+  "anios": [
+   1993,
+   1994,
+   2003
+  ],
+  "decada": 1990,
+  "estilos": [
+   "Psico Rock"
+  ],
+  "formaciones": [
+   {
+    "desde": 1993,
+    "hasta": 1994,
+    "integrantes": [
+     "pablo-alturria",
+     "claudio-lagarto-barbero",
+     "mariano-villegas",
+     "walter-duarte"
+    ]
+   },
+   {
+    "desde": 2003,
+    "hasta": 2003,
+    "integrantes": [
+     "walter-duarte",
+     "mariano-villegas",
+     "sebastian-chatran-mazzoni",
+     "pablo-alturria"
+    ]
+   }
+  ],
+  "descripcion": "Fundada por el guitarrista y el cantante de Estrellas y Gusanos, con composiciones más oscuras y explosivas. Mezclaba rock, funk, metal, hip hop y reggae, con samplers y efectos. Luego pasó a llamarse Laudanos.",
+  "fotos": [],
+  "variantes": [
+   "El Error (Laudanos)"
+  ],
+  "fuentes": [
+   {
+    "libro": "libro2",
+    "pagina": 140
+   },
+   {
+    "libro": "libro2",
+    "pagina": 141
+   },
+   {
+    "libro": "libro2",
+    "pagina": 161
+   }
+  ],
+  "preliminarDesde": null,
+  "nota": null
+ },
+ {
+  "id": "muertos-y-enterrados",
+  "nombre": "Muertos y Enterrados",
+  "nombreCompleto": null,
+  "desde": 1993,
+  "hasta": 1993,
+  "anios": [
+   1993
+  ],
+  "decada": 1990,
+  "estilos": [
+   "Thrash Metal"
+  ],
+  "formaciones": [
+   {
+    "desde": 1993,
+    "hasta": 1993,
+    "integrantes": [
+     "carlos-izurieta",
+     "sandro-lopez",
+     "dario-aiassa",
+     "sebastian-sosa"
+    ]
+   }
+  ],
+  "descripcion": null,
+  "fotos": [],
+  "variantes": [],
+  "fuentes": [
+   {
+    "libro": "libro2",
+    "pagina": 140
+   }
+  ],
+  "preliminarDesde": null,
+  "nota": null
+ },
+ {
+  "id": "cerebros-atomicos",
+  "nombre": "Cerebros Atómicos",
+  "nombreCompleto": null,
+  "desde": 1994,
+  "hasta": 1994,
+  "anios": [
+   1994
+  ],
+  "decada": 1990,
+  "estilos": [
+   "Hardcore"
+  ],
+  "formaciones": [
+   {
+    "desde": 1994,
+    "hasta": 1994,
+    "integrantes": [
+     "dario-aiassa",
+     "walter-negro-coria",
+     "martin-caverna-angelino",
+     "german-el-flaco-concetti"
+    ]
+   }
+  ],
+  "descripcion": "Se armó al disolverse 7° Regimiento, con la intención de hacer hardcore.",
+  "fotos": [
+   {
+    "archivo": "img/bandas/cerebros-atomicos-1996.jpg",
+    "anio": 1996,
+    "pie": "1996.",
+    "ancho": 900,
+    "alto": 504
+   }
+  ],
+  "variantes": [],
+  "fuentes": [
+   {
+    "libro": "libro2",
+    "pagina": 141
+   }
+  ],
+  "preliminarDesde": null,
+  "nota": null
+ },
+ {
+  "id": "cuajo",
+  "nombre": "Cuajo",
+  "nombreCompleto": null,
+  "desde": 1994,
+  "hasta": 1994,
+  "anios": [
+   1994
+  ],
+  "decada": 1990,
+  "estilos": [
+   "Heavy y Trash Metal"
+  ],
+  "formaciones": [
+   {
+    "desde": 1994,
+    "hasta": 1994,
+    "integrantes": [
+     "german-apa-aparicio",
+     "gustavo-chochi-sosa",
+     "bianfa-cuajo",
+     "federico-zordan"
+    ]
+   }
+  ],
+  "descripcion": null,
+  "fotos": [],
+  "variantes": [],
+  "fuentes": [
+   {
+    "libro": "libro2",
+    "pagina": 142
+   }
+  ],
+  "preliminarDesde": null,
+  "nota": null
+ },
+ {
+  "id": "d-g-i",
+  "nombre": "D.G.I.",
+  "nombreCompleto": "Diarrea Gastro Intestinal",
+  "desde": 1994,
+  "hasta": 1997,
+  "anios": [
+   1994,
+   1995,
+   1997
+  ],
+  "decada": 1990,
+  "estilos": [
+   "Hardcore - Trash Metal",
+   "Trash Metal"
+  ],
+  "formaciones": [
+   {
+    "desde": 1994,
+    "hasta": 1995,
+    "integrantes": [
+     "darky-sissali",
+     "david-enano-di-palma",
+     "leandro-palma",
+     "marcos-fernandez"
+    ]
+   },
+   {
+    "desde": 1997,
+    "hasta": 1997,
+    "integrantes": [
+     "matias-mercau",
+     "ambrosio-canale",
+     "federico-diaz-bedoya",
+     "marcos-fernandez",
+     "david-enano-di-palma"
+    ]
+   }
+  ],
+  "descripcion": "Empezó en el hardcore y viró al thrash al estilo de Pantera. Se desarmó hacia 1997.",
+  "fotos": [
+   {
+    "archivo": "img/bandas/dgi-1998.jpg",
+    "anio": 1998,
+    "pie": "1998.",
+    "ancho": 627,
+    "alto": 1000
+   }
+  ],
+  "variantes": [
+   "D.G.I. (Diarrea Gastro Intestinal)"
+  ],
+  "fuentes": [
+   {
+    "libro": "libro2",
+    "pagina": 142
+   },
+   {
+    "libro": "libro2",
+    "pagina": 143
+   },
+   {
+    "libro": "libro2",
+    "pagina": 146
+   }
+  ],
+  "preliminarDesde": null,
+  "nota": null
+ },
+ {
+  "id": "el-ramah",
+  "nombre": "El Ramah",
+  "nombreCompleto": null,
+  "desde": 1994,
+  "hasta": 1994,
+  "anios": [
+   1994
+  ],
+  "decada": 1990,
+  "estilos": [
+   "Rock alternativo"
+  ],
+  "formaciones": [
+   {
+    "desde": 1994,
+    "hasta": 1994,
+    "integrantes": [
+     "walter-negro-coria",
+     "eduardo-pinto",
+     "maxi-lucero"
+    ]
+   }
+  ],
+  "descripcion": null,
+  "fotos": [],
+  "variantes": [],
+  "fuentes": [
+   {
+    "libro": "libro2",
+    "pagina": 141
+   }
+  ],
+  "preliminarDesde": null,
+  "nota": null
+ },
+ {
+  "id": "la-mahara",
+  "nombre": "La Mahara",
+  "nombreCompleto": null,
+  "desde": 1994,
+  "hasta": 1994,
+  "anios": [
+   1994
+  ],
+  "decada": 1990,
+  "estilos": [
+   "Rock"
+  ],
+  "formaciones": [
+   {
+    "desde": 1994,
+    "hasta": 1994,
+    "integrantes": [
+     "eduardo-pinto",
+     "bumbula-lo-pario-la-mahara",
+     "carlos-azocar"
+    ]
+   }
+  ],
+  "descripcion": null,
+  "fotos": [],
+  "variantes": [],
+  "fuentes": [
+   {
+    "libro": "libro2",
+    "pagina": 142
+   }
+  ],
+  "preliminarDesde": null,
+  "nota": null
+ },
+ {
+  "id": "la-sombra",
+  "nombre": "La Sombra",
+  "nombreCompleto": null,
+  "desde": 1994,
+  "hasta": 1994,
+  "anios": [
+   1994
+  ],
+  "decada": 1990,
+  "estilos": [
+   "Covers de rock"
+  ],
+  "formaciones": [
+   {
+    "desde": 1994,
+    "hasta": 1994,
+    "integrantes": [
+     "rodrigo-aime",
+     "lucas-cerioni",
+     "fernando-vallejos",
+     "martin-rossia",
+     "cesar-cismondi",
+     "natalia-rossia",
+     "mariana-palacios"
+    ]
+   }
+  ],
+  "descripcion": null,
+  "fotos": [],
+  "variantes": [],
+  "fuentes": [
+   {
+    "libro": "libro2",
+    "pagina": 141
+   }
+  ],
+  "preliminarDesde": null,
+  "nota": null
+ },
+ {
+  "id": "lo-pario",
+  "nombre": "Lo Parió",
+  "nombreCompleto": null,
+  "desde": 1994,
+  "hasta": 1994,
+  "anios": [
+   1994
+  ],
+  "decada": 1990,
+  "estilos": [
+   "Rock"
+  ],
+  "formaciones": [
+   {
+    "desde": 1994,
+    "hasta": 1994,
+    "integrantes": [
+     "eduardo-pinto",
+     "bumbula-lo-pario-la-mahara",
+     "carlos-azocar"
+    ]
+   }
+  ],
+  "descripcion": null,
+  "fotos": [],
+  "variantes": [],
+  "fuentes": [
+   {
+    "libro": "libro2",
+    "pagina": 141
+   }
+  ],
+  "preliminarDesde": null,
+  "nota": null
+ },
+ {
+  "id": "macijugia",
+  "nombre": "Macijugia",
+  "nombreCompleto": null,
+  "desde": 1994,
+  "hasta": 1994,
+  "anios": [
+   1994
+  ],
+  "decada": 1990,
+  "estilos": [
+   "Punk"
+  ],
+  "formaciones": [
+   {
+    "desde": 1994,
+    "hasta": 1994,
+    "integrantes": [
+     "daniel-negro-ledesma",
+     "adrian-pichon-oviedo",
+     "martin-machin-quiroga",
+     "sebastian-tatan-giacomuzzi"
+    ]
+   }
+  ],
+  "descripcion": null,
+  "fotos": [],
+  "variantes": [],
+  "fuentes": [
+   {
+    "libro": "libro2",
+    "pagina": 142
+   }
+  ],
+  "preliminarDesde": null,
+  "nota": null
+ },
+ {
+  "id": "problema-de-ojo",
+  "nombre": "Problema de Ojo",
+  "nombreCompleto": null,
+  "desde": 1994,
+  "hasta": 1994,
+  "anios": [
+   1994
+  ],
+  "decada": 1990,
+  "estilos": [
+   "Rock - Metal"
+  ],
+  "formaciones": [
+   {
+    "desde": 1994,
+    "hasta": 1994,
+    "integrantes": [
+     "alejandro-tamiozzo",
+     "gabriel-lombriz-paoloni",
+     "carlos-gonzalez",
+     "cristian-llonga",
+     "ariel-llonga"
+    ]
+   }
+  ],
+  "descripcion": null,
+  "fotos": [],
+  "variantes": [],
+  "fuentes": [
+   {
+    "libro": "libro2",
+    "pagina": 142
+   }
+  ],
+  "preliminarDesde": null,
+  "nota": null
+ },
+ {
+  "id": "apologia-1995",
+  "nombre": "Apología (1995)",
+  "nombreCompleto": null,
+  "desde": 1995,
+  "hasta": 1995,
+  "anios": [
+   1995
+  ],
+  "decada": 1990,
+  "estilos": [
+   "Grunge"
+  ],
+  "formaciones": [
+   {
+    "desde": 1995,
+    "hasta": 1995,
+    "integrantes": [
+     "sebastian-miskouski",
+     "mauricio-scorcetti",
+     "diego-garcia",
+     "sebastian-cassini"
+    ]
+   }
+  ],
+  "descripcion": null,
+  "fotos": [],
+  "variantes": [
+   "Apología"
+  ],
+  "fuentes": [
+   {
+    "libro": "libro2",
+    "pagina": 143
+   }
+  ],
+  "preliminarDesde": null,
+  "nota": null
+ },
+ {
+  "id": "cabeza-dura",
+  "nombre": "Cabeza Dura",
+  "nombreCompleto": null,
+  "desde": 1995,
+  "hasta": 2012,
+  "anios": [
+   1995,
+   1996,
+   1997,
+   1998,
+   1999,
+   2000,
+   2001,
+   2002,
+   2003,
+   2004,
+   2005,
+   2006,
+   2007,
+   2012
+  ],
+  "decada": 1990,
+  "estilos": [
+   "Punk Rock",
+   "Punk",
+   "Punk Psycho Rock"
+  ],
+  "formaciones": [
+   {
+    "desde": 1995,
+    "hasta": 2005,
+    "integrantes": [
+     "daniel-negro-ledesma",
+     "adrian-pichon-oviedo",
+     "martin-machin-quiroga",
+     "sebastian-tatan-giacomuzzi"
+    ]
+   },
+   {
+    "desde": 2006,
+    "hasta": 2006,
+    "integrantes": [
+     "omar-merluza",
+     "deny-cabeza-dura",
+     "seba-yakov"
+    ]
+   },
+   {
+    "desde": 2007,
+    "hasta": 2007,
+    "integrantes": [
+     "pablo-cabeza-dura",
+     "omar-cabeza-dura",
+     "seba-giako",
+     "deny-cabeza-dura"
+    ]
+   },
+   {
+    "desde": 2012,
+    "hasta": 2012,
+    "integrantes": []
+   }
+  ],
+  "descripcion": "Heredera de Macijugia, sostuvo la misma formación punk durante once años, de 1995 a 2005.",
+  "fotos": [],
+  "variantes": [],
+  "fuentes": [
+   {
+    "libro": "archivo3",
+    "pagina": null
+   },
+   {
+    "libro": "libro2",
+    "pagina": 143
+   },
+   {
+    "libro": "libro2",
+    "pagina": 145
+   },
+   {
+    "libro": "libro2",
+    "pagina": 147
+   },
+   {
+    "libro": "libro2",
+    "pagina": 149
+   },
+   {
+    "libro": "libro2",
+    "pagina": 152
+   },
+   {
+    "libro": "libro2",
+    "pagina": 154
+   },
+   {
+    "libro": "libro2",
+    "pagina": 157
+   },
+   {
+    "libro": "libro2",
+    "pagina": 160
+   },
+   {
+    "libro": "libro2",
+    "pagina": 162
+   },
+   {
+    "libro": "libro2",
+    "pagina": 165
+   },
+   {
+    "libro": "libro2",
+    "pagina": 169
+   }
+  ],
+  "preliminarDesde": 2006,
+  "nota": null
+ },
+ {
+  "id": "disturbios",
+  "nombre": "Disturbios",
+  "nombreCompleto": null,
+  "desde": 1995,
+  "hasta": 1995,
+  "anios": [
+   1995
+  ],
+  "decada": 1990,
+  "estilos": [
+   "Hardcore y Punk"
+  ],
+  "formaciones": [
+   {
+    "desde": 1995,
+    "hasta": 1995,
+    "integrantes": [
+     "gustavo-carucho-lepori",
+     "pituco-cabrera-disturbios",
+     "fede-carnero",
+     "diego-glami-francia"
+    ]
+   }
+  ],
+  "descripcion": null,
+  "fotos": [],
+  "variantes": [],
+  "fuentes": [
+   {
+    "libro": "libro2",
+    "pagina": 142
+   }
+  ],
+  "preliminarDesde": null,
+  "nota": null
+ },
+ {
+  "id": "el-abismo",
+  "nombre": "El Abismo",
+  "nombreCompleto": null,
+  "desde": 1995,
+  "hasta": 1997,
+  "anios": [
+   1995,
+   1996,
+   1997
+  ],
+  "decada": 1990,
+  "estilos": [
+   "Rock y Blues"
+  ],
+  "formaciones": [
+   {
+    "desde": 1995,
+    "hasta": 1997,
+    "integrantes": [
+     "demian-rittner",
+     "gustavo-arruti",
+     "pablo-rossi",
+     "mariano-maciero",
+     "gaston-castro"
+    ]
+   }
+  ],
+  "descripcion": null,
+  "fotos": [],
+  "variantes": [],
+  "fuentes": [
+   {
+    "libro": "libro2",
+    "pagina": 143
+   },
+   {
+    "libro": "libro2",
+    "pagina": 144
+   },
+   {
+    "libro": "libro2",
+    "pagina": 146
+   }
+  ],
+  "preliminarDesde": null,
+  "nota": null
+ },
+ {
+  "id": "incubos",
+  "nombre": "Incubos",
+  "nombreCompleto": null,
+  "desde": 1995,
+  "hasta": 1995,
+  "anios": [
+   1995
+  ],
+  "decada": 1990,
+  "estilos": [
+   "Heavy Metal"
+  ],
+  "formaciones": [
+   {
+    "desde": 1995,
+    "hasta": 1995,
+    "integrantes": [
+     "gustavo-carucho-lepori",
+     "gustavo-torres",
+     "daniel-capelari",
+     "dario-cuello"
+    ]
+   }
+  ],
+  "descripcion": null,
+  "fotos": [],
+  "variantes": [],
+  "fuentes": [
+   {
+    "libro": "libro2",
+    "pagina": 143
+   }
+  ],
+  "preliminarDesde": null,
+  "nota": null
+ },
+ {
+  "id": "juanita-la-meona",
+  "nombre": "Juanita La Meona",
+  "nombreCompleto": null,
+  "desde": 1995,
+  "hasta": 1995,
+  "anios": [
+   1995
+  ],
+  "decada": 1990,
+  "estilos": [
+   "Rock Alternativo"
+  ],
+  "formaciones": [
+   {
+    "desde": 1995,
+    "hasta": 1995,
+    "integrantes": [
+     "hugo-gula-nievas",
+     "martin-machin-quiroga",
+     "martin-robledo",
+     "mario-robledo"
+    ]
+   }
+  ],
+  "descripcion": null,
+  "fotos": [],
+  "variantes": [],
+  "fuentes": [
+   {
+    "libro": "libro2",
+    "pagina": 142
+   }
+  ],
+  "preliminarDesde": null,
+  "nota": null
+ },
+ {
+  "id": "l-d-h-a",
+  "nombre": "L.D.H.A.",
+  "nombreCompleto": null,
+  "desde": 1995,
+  "hasta": 1995,
+  "anios": [
+   1995
+  ],
+  "decada": 1990,
+  "estilos": [
+   "Grunge"
+  ],
+  "formaciones": [
+   {
+    "desde": 1995,
+    "hasta": 1995,
+    "integrantes": [
+     "nicolas-balverde",
+     "juan-guerrero",
+     "sancho-otero-pizarro",
+     "carlos-schifereli"
+    ]
+   }
+  ],
+  "descripcion": null,
+  "fotos": [],
+  "variantes": [],
+  "fuentes": [
+   {
+    "libro": "libro2",
+    "pagina": 143
+   }
+  ],
+  "preliminarDesde": null,
+  "nota": null
+ },
+ {
+  "id": "mandanga-tour",
+  "nombre": "Mandanga Tour",
+  "nombreCompleto": null,
+  "desde": 1995,
+  "hasta": 1995,
+  "anios": [
+   1995
+  ],
+  "decada": 1990,
+  "estilos": [
+   "Ska-Hardcore"
+  ],
+  "formaciones": [
+   {
+    "desde": 1995,
+    "hasta": 1995,
+    "integrantes": [
+     "martin-caverna-angelino",
+     "walter-negro-coria",
+     "maxi-lucero"
+    ]
+   }
+  ],
+  "descripcion": null,
+  "fotos": [],
+  "variantes": [],
+  "fuentes": [
+   {
+    "libro": "libro2",
+    "pagina": 143
+   }
+  ],
+  "preliminarDesde": null,
+  "nota": null
+ },
+ {
+  "id": "ninos",
+  "nombre": "Niños",
+  "nombreCompleto": null,
+  "desde": 1995,
+  "hasta": 2002,
+  "anios": [
+   1995,
+   1996,
+   1997,
+   1998,
+   1999,
+   2000,
+   2001,
+   2002
+  ],
+  "decada": 1990,
+  "estilos": [
+   "Punk-Alternativo"
+  ],
+  "formaciones": [
+   {
+    "desde": 1995,
+    "hasta": 2002,
+    "integrantes": [
+     "luciano-altamirano",
+     "andres-perez",
+     "pablo-pereda"
+    ]
+   }
+  ],
+  "descripcion": "Punk alternativo con la misma formación entre 1995 y 2002. Su núcleo continuó en Film.",
+  "fotos": [],
+  "variantes": [],
+  "fuentes": [
+   {
+    "libro": "libro2",
+    "pagina": 143
+   },
+   {
+    "libro": "libro2",
+    "pagina": 144
+   },
+   {
+    "libro": "libro2",
+    "pagina": 145
+   },
+   {
+    "libro": "libro2",
+    "pagina": 147
+   },
+   {
+    "libro": "libro2",
+    "pagina": 150
+   },
+   {
+    "libro": "libro2",
+    "pagina": 153
+   },
+   {
+    "libro": "libro2",
+    "pagina": 155
+   },
+   {
+    "libro": "libro2",
+    "pagina": 158
+   }
+  ],
+  "preliminarDesde": null,
+  "nota": null
+ },
+ {
+  "id": "vacio",
+  "nombre": "Vacío",
+  "nombreCompleto": null,
+  "desde": 1995,
+  "hasta": 1995,
+  "anios": [
+   1995
+  ],
+  "decada": 1990,
+  "estilos": [
+   "Punk"
+  ],
+  "formaciones": [
+   {
+    "desde": 1995,
+    "hasta": 1995,
+    "integrantes": [
+     "pablo-demergasso",
+     "marcos-gaumet",
+     "federico-gaumet"
+    ]
+   }
+  ],
+  "descripcion": "Punk de Pablo Demergasso y los hermanos Gaumet. La primera batería fue artesanal: cascos de chapa y platos de bronce fabricados con el padre de los Gaumet.",
+  "fotos": [],
+  "variantes": [],
+  "fuentes": [
+   {
+    "libro": "libro2",
+    "pagina": 143
+   }
+  ],
+  "preliminarDesde": null,
+  "nota": null
+ },
+ {
+  "id": "acropolis",
+  "nombre": "Acrópolis",
+  "nombreCompleto": null,
+  "desde": 1996,
+  "hasta": 1997,
+  "anios": [
+   1996,
+   1997
+  ],
+  "decada": 1990,
+  "estilos": [
+   "Grunge",
+   "Punk"
+  ],
+  "formaciones": [
+   {
+    "desde": 1996,
+    "hasta": 1997,
+    "integrantes": [
+     "marcelo-bringas",
+     "facundo-masi",
+     "walter-montoya",
+     "ezequiel-molina"
+    ]
+   }
+  ],
+  "descripcion": null,
+  "fotos": [],
+  "variantes": [],
+  "fuentes": [
+   {
+    "libro": "libro2",
+    "pagina": 144
+   },
+   {
+    "libro": "libro2",
+    "pagina": 145
+   },
+   {
+    "libro": "libro2",
+    "pagina": 147
+   }
+  ],
+  "preliminarDesde": null,
+  "nota": null
+ },
+ {
+  "id": "doom-retro-down",
+  "nombre": "Doom Retro Down",
+  "nombreCompleto": null,
+  "desde": 1996,
+  "hasta": 1996,
+  "anios": [
+   1996
+  ],
+  "decada": 1990,
+  "estilos": [
+   "Rock Alternativo"
+  ],
+  "formaciones": [
+   {
+    "desde": 1996,
+    "hasta": 1996,
+    "integrantes": [
+     "diego-glami-francia",
+     "martin-diaz",
+     "ariel-dominguez",
+     "fede-carnero",
+     "leandro-palma",
+     "dario-cuello",
+     "ariel-sissali"
+    ]
+   }
+  ],
+  "descripcion": null,
+  "fotos": [],
+  "variantes": [],
+  "fuentes": [
+   {
+    "libro": "libro2",
+    "pagina": 144
+   }
+  ],
+  "preliminarDesde": null,
+  "nota": null
+ },
+ {
+  "id": "la-gargola",
+  "nombre": "La Gárgola",
+  "nombreCompleto": null,
+  "desde": 1996,
+  "hasta": 2007,
+  "anios": [
+   1996,
+   1997,
+   2007
+  ],
+  "decada": 1990,
+  "estilos": [
+   "Heavy Metal",
+   "Heavy clásico"
+  ],
+  "formaciones": [
+   {
+    "desde": 1996,
+    "hasta": 1997,
+    "integrantes": [
+     "lucas-cerioni",
+     "gaston-ortiz",
+     "rodrigo-aime",
+     "dario-diaz",
+     "emanuel-guzman",
+     "luciano-giacomuzzi"
+    ]
+   },
+   {
+    "desde": 2007,
+    "hasta": 2007,
+    "integrantes": [
+     "emilia-delgado"
+    ]
+   }
+  ],
+  "descripcion": null,
+  "fotos": [],
+  "variantes": [],
+  "fuentes": [
+   {
+    "libro": "archivo3",
+    "pagina": null
+   },
+   {
+    "libro": "libro2",
+    "pagina": 144
+   },
+   {
+    "libro": "libro2",
+    "pagina": 146
+   }
+  ],
+  "preliminarDesde": 2006,
+  "nota": null
+ },
+ {
+  "id": "la-mazorca",
+  "nombre": "La Mazorca",
+  "nombreCompleto": null,
+  "desde": 1996,
+  "hasta": 1996,
+  "anios": [
+   1996
+  ],
+  "decada": 1990,
+  "estilos": [
+   "Rock"
+  ],
+  "formaciones": [
+   {
+    "desde": 1996,
+    "hasta": 1996,
+    "integrantes": [
+     "juan-conforte",
+     "pablo-castellarini",
+     "marcos-passeti",
+     "claudio-gregorio",
+     "martin-roccia"
+    ]
+   }
+  ],
+  "descripcion": null,
+  "fotos": [],
+  "variantes": [],
+  "fuentes": [
+   {
+    "libro": "libro2",
+    "pagina": 145
+   }
+  ],
+  "preliminarDesde": null,
+  "nota": null
+ },
+ {
+  "id": "la-patato-s-rock-band",
+  "nombre": "La Patato´s Rock Band",
+  "nombreCompleto": null,
+  "desde": 1996,
+  "hasta": 1996,
+  "anios": [
+   1996
+  ],
+  "decada": 1990,
+  "estilos": [
+   "Rock y Blues"
+  ],
+  "formaciones": [
+   {
+    "desde": 1996,
+    "hasta": 1996,
+    "integrantes": [
+     "hugo-ayuso",
+     "jorge-esmael",
+     "hernan-fredes"
+    ]
+   }
+  ],
+  "descripcion": null,
+  "fotos": [],
+  "variantes": [],
+  "fuentes": [
+   {
+    "libro": "libro2",
+    "pagina": 144
+   }
+  ],
+  "preliminarDesde": null,
+  "nota": null
+ },
+ {
+  "id": "los-pichuquis",
+  "nombre": "Los Pichuquis",
+  "nombreCompleto": null,
+  "desde": 1996,
+  "hasta": 1997,
+  "anios": [
+   1996,
+   1997
+  ],
+  "decada": 1990,
+  "estilos": [
+   "Rock y Blues",
+   "Blues"
+  ],
+  "formaciones": [
+   {
+    "desde": 1996,
+    "hasta": 1996,
+    "integrantes": [
+     "marcelo-rivero",
+     "cristian-diaz",
+     "juan-bracamonte",
+     "ezequiel-molina",
+     "franco-lorio"
+    ]
+   },
+   {
+    "desde": 1997,
+    "hasta": 1997,
+    "integrantes": [
+     "marcelo-rivero",
+     "ezequiel-molina",
+     "juan-bracamonte",
+     "walter-montoya"
+    ]
+   }
+  ],
+  "descripcion": null,
+  "fotos": [],
+  "variantes": [],
+  "fuentes": [
+   {
+    "libro": "libro2",
+    "pagina": 144
+   },
+   {
+    "libro": "libro2",
+    "pagina": 147
+   }
+  ],
+  "preliminarDesde": null,
+  "nota": null
+ },
+ {
+  "id": "birrosis",
+  "nombre": "Birrosis",
+  "nombreCompleto": null,
+  "desde": 1997,
+  "hasta": 1999,
+  "anios": [
+   1997,
+   1998,
+   1999
+  ],
+  "decada": 1990,
+  "estilos": [
+   "Punk Rock"
+  ],
+  "formaciones": [
+   {
+    "desde": 1997,
+    "hasta": 1999,
+    "integrantes": [
+     "bruja-birrosis",
+     "andres-bernaus",
+     "pelado-birrosis",
+     "andres-gonzalez",
+     "juampi-angeli"
+    ]
+   }
+  ],
+  "descripcion": null,
+  "fotos": [],
+  "variantes": [],
+  "fuentes": [
+   {
+    "libro": "libro2",
+    "pagina": 147
+   },
+   {
+    "libro": "libro2",
+    "pagina": 149
+   },
+   {
+    "libro": "libro2",
+    "pagina": 152
+   }
+  ],
+  "preliminarDesde": null,
+  "nota": null
+ },
+ {
+  "id": "causa-de-accion",
+  "nombre": "Causa de Acción",
+  "nombreCompleto": null,
+  "desde": 1997,
+  "hasta": 2005,
+  "anios": [
+   1997,
+   1998,
+   1999,
+   2000,
+   2001,
+   2002,
+   2003,
+   2004,
+   2005
+  ],
+  "decada": 1990,
+  "estilos": [
+   "Hardcore"
+  ],
+  "formaciones": [
+   {
+    "desde": 1997,
+    "hasta": 2005,
+    "integrantes": [
+     "seba-causa-de-accion",
+     "fabricio-causa-de-accion",
+     "willy-causa-de-accion",
+     "diego-causa-de-accion"
+    ]
+   }
+  ],
+  "descripcion": "Hardcore con formación estable de 1997 a 2005. En el archivo sus integrantes figuran sólo por el nombre de pila.",
+  "fotos": [],
+  "variantes": [],
+  "fuentes": [
+   {
+    "libro": "libro2",
+    "pagina": 146
+   },
+   {
+    "libro": "libro2",
+    "pagina": 149
+   },
+   {
+    "libro": "libro2",
+    "pagina": 151
+   },
+   {
+    "libro": "libro2",
+    "pagina": 153
+   },
+   {
+    "libro": "libro2",
+    "pagina": 157
+   },
+   {
+    "libro": "libro2",
+    "pagina": 160
+   },
+   {
+    "libro": "libro2",
+    "pagina": 162
+   },
+   {
+    "libro": "libro2",
+    "pagina": 165
+   },
+   {
+    "libro": "libro2",
+    "pagina": 169
+   }
+  ],
+  "preliminarDesde": null,
+  "nota": null
+ },
+ {
+  "id": "cruxados",
+  "nombre": "Cruxados",
+  "nombreCompleto": null,
+  "desde": 1997,
+  "hasta": 1997,
+  "anios": [
+   1997
+  ],
+  "decada": 1990,
+  "estilos": [
+   "Pop y Rock"
+  ],
+  "formaciones": [
+   {
+    "desde": 1997,
+    "hasta": 1997,
+    "integrantes": [
+     "carlos-reynoso",
+     "martin-morales",
+     "fernando-devalle",
+     "diego-flesia",
+     "federico-gaumet",
+     "fernando-carranza",
+     "juan-manuel-hermida",
+     "ricardo-palacio"
+    ]
+   }
+  ],
+  "descripcion": null,
+  "fotos": [],
+  "variantes": [],
+  "fuentes": [
+   {
+    "libro": "libro2",
+    "pagina": 145
+   }
+  ],
+  "preliminarDesde": null,
+  "nota": null
+ },
+ {
+  "id": "evil",
+  "nombre": "Evil",
+  "nombreCompleto": null,
+  "desde": 1997,
+  "hasta": 1997,
+  "anios": [
+   1997
+  ],
+  "decada": 1990,
+  "estilos": [
+   "Heavy Metal"
+  ],
+  "formaciones": [
+   {
+    "desde": 1997,
+    "hasta": 1997,
+    "integrantes": [
+     "sergio-massaccecci",
+     "hector-sosa",
+     "jorge-sosa",
+     "pablo-gabossi",
+     "dario-silva",
+     "claudio-cessano"
+    ]
+   }
+  ],
+  "descripcion": null,
+  "fotos": [],
+  "variantes": [],
+  "fuentes": [
+   {
+    "libro": "libro2",
+    "pagina": 145
+   }
+  ],
+  "preliminarDesde": null,
+  "nota": null
+ },
+ {
+  "id": "genechen",
+  "nombre": "Genechen",
+  "nombreCompleto": null,
+  "desde": 1997,
+  "hasta": 1997,
+  "anios": [
+   1997
+  ],
+  "decada": 1990,
+  "estilos": [
+   "Heavy Metal"
+  ],
+  "formaciones": [
+   {
+    "desde": 1997,
+    "hasta": 1997,
+    "integrantes": [
+     "sandro-lopez",
+     "carlos-izurieta",
+     "pablo-lujan",
+     "guillermo-yenaropulos",
+     "yani-genero"
+    ]
+   }
+  ],
+  "descripcion": null,
+  "fotos": [],
+  "variantes": [],
+  "fuentes": [
+   {
+    "libro": "libro2",
+    "pagina": 146
+   }
+  ],
+  "preliminarDesde": null,
+  "nota": null
+ },
+ {
+  "id": "horus",
+  "nombre": "Horus",
+  "nombreCompleto": null,
+  "desde": 1997,
+  "hasta": 1998,
+  "anios": [
+   1997,
+   1998
+  ],
+  "decada": 1990,
+  "estilos": [
+   "Heavy Metal"
+  ],
+  "formaciones": [
+   {
+    "desde": 1997,
+    "hasta": 1997,
+    "integrantes": [
+     "facundo-saravia",
+     "leandro-ramallo",
+     "gaston-ramos",
+     "federico-basso",
+     "santiago-valetti"
+    ]
+   },
+   {
+    "desde": 1998,
+    "hasta": 1998,
+    "integrantes": [
+     "leandro-ramallo",
+     "gaston-ramos",
+     "federico-basso",
+     "santiago-valetti"
+    ]
+   }
+  ],
+  "descripcion": null,
+  "fotos": [],
+  "variantes": [],
+  "fuentes": [
+   {
+    "libro": "libro2",
+    "pagina": 145
+   },
+   {
+    "libro": "libro2",
+    "pagina": 148
+   }
+  ],
+  "preliminarDesde": null,
+  "nota": null
+ },
+ {
+  "id": "jaimes",
+  "nombre": "Jaimes",
+  "nombreCompleto": null,
+  "desde": 1997,
+  "hasta": 1997,
+  "anios": [
+   1997
+  ],
+  "decada": 1990,
+  "estilos": [
+   "Rock"
+  ],
+  "formaciones": [
+   {
+    "desde": 1997,
+    "hasta": 1997,
+    "integrantes": [
+     "luciano-olaizola-pouler",
+     "german-forsberg",
+     "hugo-avalos"
+    ]
+   }
+  ],
+  "descripcion": null,
+  "fotos": [],
+  "variantes": [],
+  "fuentes": [
+   {
+    "libro": "libro2",
+    "pagina": 146
+   }
+  ],
+  "preliminarDesde": null,
+  "nota": null
+ },
+ {
+  "id": "kids-feelings",
+  "nombre": "Kids Feelings",
+  "nombreCompleto": null,
+  "desde": 1997,
+  "hasta": 1999,
+  "anios": [
+   1997,
+   1998,
+   1999
+  ],
+  "decada": 1990,
+  "estilos": [
+   "Hardcore"
+  ],
+  "formaciones": [
+   {
+    "desde": 1997,
+    "hasta": 1999,
+    "integrantes": [
+     "pablo-kids-feelings-london",
+     "juanma-kids-feelings-london",
+     "javier-kids-feelings-london",
+     "luis-m",
+     "mily-kids-feelings-london",
+     "cristian-kids-feelings-london"
+    ]
+   }
+  ],
+  "descripcion": null,
+  "fotos": [],
+  "variantes": [],
+  "fuentes": [
+   {
+    "libro": "libro2",
+    "pagina": 147
+   },
+   {
+    "libro": "libro2",
+    "pagina": 149
+   },
+   {
+    "libro": "libro2",
+    "pagina": 152
+   }
+  ],
+  "preliminarDesde": null,
+  "nota": null
+ },
+ {
+  "id": "mente-oculta",
+  "nombre": "Mente Oculta",
+  "nombreCompleto": null,
+  "desde": 1997,
+  "hasta": 1997,
+  "anios": [
+   1997
+  ],
+  "decada": 1990,
+  "estilos": [
+   "Rock"
+  ],
+  "formaciones": [
+   {
+    "desde": 1997,
+    "hasta": 1997,
+    "integrantes": [
+     "fernando-tobares",
+     "maximiliano-maxi-monge",
+     "luciano-chaparro",
+     "alejandro-dahl"
+    ]
+   }
+  ],
+  "descripcion": null,
+  "fotos": [],
+  "variantes": [],
+  "fuentes": [
+   {
+    "libro": "libro2",
+    "pagina": 146
+   }
+  ],
+  "preliminarDesde": null,
+  "nota": null
+ },
+ {
+  "id": "simionimio",
+  "nombre": "SimioNimio",
+  "nombreCompleto": null,
+  "desde": 1997,
+  "hasta": 1997,
+  "anios": [
+   1997
+  ],
+  "decada": 1990,
+  "estilos": [
+   "Rock Alternativo"
+  ],
+  "formaciones": [
+   {
+    "desde": 1997,
+    "hasta": 1997,
+    "integrantes": [
+     "guillermo-yenaropulos",
+     "silvio-bodolich",
+     "martin-robledo",
+     "pablo-demergasso"
+    ]
+   }
+  ],
+  "descripcion": null,
+  "fotos": [],
+  "variantes": [],
+  "fuentes": [
+   {
+    "libro": "libro2",
+    "pagina": 146
+   }
+  ],
+  "preliminarDesde": null,
+  "nota": null
+ },
+ {
+  "id": "sion",
+  "nombre": "Sion",
+  "nombreCompleto": null,
+  "desde": 1997,
+  "hasta": 2001,
+  "anios": [
+   1997,
+   1998,
+   1999,
+   2000,
+   2001
+  ],
+  "decada": 1990,
+  "estilos": [
+   "Instrumental, ecléctico, con influencias del tango y el jazz pero conservando muchos elementos del metal",
+   "Heavy Metal",
+   "Metal"
+  ],
+  "formaciones": [
+   {
+    "desde": 1997,
+    "hasta": 1997,
+    "integrantes": [
+     "fernando-ferreyra",
+     "marcos-fernandez",
+     "ambrosio-canale",
+     "carlos-gonzalez"
+    ]
+   },
+   {
+    "desde": 1998,
+    "hasta": 1999,
+    "integrantes": [
+     "marcos-fernandez",
+     "leandro-ramallo",
+     "ambrosio-canale",
+     "fernando-ferreyra"
+    ]
+   },
+   {
+    "desde": 2000,
+    "hasta": 2001,
+    "integrantes": [
+     "marcos-fernandez",
+     "leandro-ramallo",
+     "martin-fernandez",
+     "fernando-ferreyra"
+    ]
+   }
+  ],
+  "descripcion": null,
+  "fotos": [],
+  "variantes": [],
+  "fuentes": [
+   {
+    "libro": "libro2",
+    "pagina": 147
+   },
+   {
+    "libro": "libro2",
+    "pagina": 148
+   },
+   {
+    "libro": "libro2",
+    "pagina": 151
+   },
+   {
+    "libro": "libro2",
+    "pagina": 155
+   },
+   {
+    "libro": "libro2",
+    "pagina": 156
+   }
+  ],
+  "preliminarDesde": null,
+  "nota": null
+ },
+ {
+  "id": "sol-latino",
+  "nombre": "Sol Latino",
+  "nombreCompleto": null,
+  "desde": 1997,
+  "hasta": 1999,
+  "anios": [
+   1997,
+   1998,
+   1999
+  ],
+  "decada": 1990,
+  "estilos": [
+   "Salsa Rock"
+  ],
+  "formaciones": [
+   {
+    "desde": 1997,
+    "hasta": 1999,
+    "integrantes": [
+     "maxi-lucero",
+     "eduardo-pinto",
+     "cesar-giron",
+     "hugo-gula-nievas",
+     "juanchi-sol-latino"
+    ]
+   }
+  ],
+  "descripcion": null,
+  "fotos": [],
+  "variantes": [],
+  "fuentes": [
+   {
+    "libro": "libro2",
+    "pagina": 146
+   },
+   {
+    "libro": "libro2",
+    "pagina": 149
+   },
+   {
+    "libro": "libro2",
+    "pagina": 151
+   }
+  ],
+  "preliminarDesde": null,
+  "nota": null
+ },
+ {
+  "id": "tormentor",
+  "nombre": "Tormentor",
+  "nombreCompleto": null,
+  "desde": 1997,
+  "hasta": 1997,
+  "anios": [
+   1997
+  ],
+  "decada": 1990,
+  "estilos": [
+   "Rock duro"
+  ],
+  "formaciones": [],
+  "descripcion": null,
+  "fotos": [
+   {
+    "archivo": "img/bandas/tormentor-1997.jpg",
+    "anio": 1997,
+    "pie": "En el Viejo Mercado, 1997.",
+    "alt": "Recorte de diario: Tormentor en vivo en el Viejo Mercado, con el epígrafe «una de las tres bandas de rock duro que se presentó antenoche en el Viejo Mercado».",
+    "ancho": 900,
+    "alto": 673
+   }
+  ],
+  "variantes": [],
+  "fuentes": [],
+  "preliminarDesde": 1997,
+  "nota": "Todavía no figura en el archivo. Se agregó a partir de un recorte de diario de 1997."
+ },
+ {
+  "id": "biopsia",
+  "nombre": "Biopsia",
+  "nombreCompleto": null,
+  "desde": 1998,
+  "hasta": 2010,
+  "anios": [
+   1998,
+   1999,
+   2000,
+   2001,
+   2002,
+   2003,
+   2004,
+   2005,
+   2006,
+   2007,
+   2009,
+   2010
+  ],
+  "decada": 1990,
+  "estilos": [
+   "Hardcore-Alternativo y Rap Metal",
+   "Power trio"
+  ],
+  "formaciones": [
+   {
+    "desde": 1998,
+    "hasta": 1998,
+    "integrantes": [
+     "luciano-olaizola-pouler",
+     "german-forsberg",
+     "felix-olaizola-pouler",
+     "amanda-orona"
+    ]
+   },
+   {
+    "desde": 1999,
+    "hasta": 2003,
+    "integrantes": [
+     "luciano-olaizola-pouler",
+     "german-forsberg",
+     "felix-olaizola-pouler"
+    ]
+   },
+   {
+    "desde": 2004,
+    "hasta": 2004,
+    "integrantes": [
+     "luciano-olaizola-pouler",
+     "german-forsberg",
+     "felix-olaizola-pouler",
+     "pablo-aluen"
+    ]
+   },
+   {
+    "desde": 2005,
+    "hasta": 2007,
+    "integrantes": [
+     "luciano-olaizola-pouler",
+     "german-forsberg",
+     "pablo-aluen"
+    ]
+   },
+   {
+    "desde": 2009,
+    "hasta": 2010,
+    "integrantes": [
+     "luciano-olaizola-pouler",
+     "pablo-aluen",
+     "agustin-romanelli"
+    ]
+   }
+  ],
+  "descripcion": null,
+  "fotos": [],
+  "variantes": [],
+  "fuentes": [
+   {
+    "libro": "archivo3",
+    "pagina": null
+   },
+   {
+    "libro": "libro2",
+    "pagina": 148
+   },
+   {
+    "libro": "libro2",
+    "pagina": 149
+   },
+   {
+    "libro": "libro2",
+    "pagina": 150
+   },
+   {
+    "libro": "libro2",
+    "pagina": 154
+   },
+   {
+    "libro": "libro2",
+    "pagina": 156
+   },
+   {
+    "libro": "libro2",
+    "pagina": 159
+   },
+   {
+    "libro": "libro2",
+    "pagina": 162
+   },
+   {
+    "libro": "libro2",
+    "pagina": 164
+   },
+   {
+    "libro": "libro2",
+    "pagina": 167
+   }
+  ],
+  "preliminarDesde": 2006,
+  "nota": null
+ },
+ {
+  "id": "dogo",
+  "nombre": "Dogo",
+  "nombreCompleto": null,
+  "desde": 1998,
+  "hasta": 1999,
+  "anios": [
+   1998,
+   1999
+  ],
+  "decada": 1990,
+  "estilos": [
+   "Heavy Metal"
+  ],
+  "formaciones": [
+   {
+    "desde": 1998,
+    "hasta": 1999,
+    "integrantes": [
+     "fernando-fernandez",
+     "luis-gonzalez",
+     "juan-chiaramello"
+    ]
+   }
+  ],
+  "descripcion": null,
+  "fotos": [],
+  "variantes": [],
+  "fuentes": [
+   {
+    "libro": "libro2",
+    "pagina": 148
+   },
+   {
+    "libro": "libro2",
+    "pagina": 150
+   }
+  ],
+  "preliminarDesde": null,
+  "nota": null
+ },
+ {
+  "id": "la-cervecera",
+  "nombre": "La Cervecera",
+  "nombreCompleto": null,
+  "desde": 1998,
+  "hasta": 2002,
+  "anios": [
+   1998,
+   1999,
+   2000,
+   2002
+  ],
+  "decada": 1990,
+  "estilos": [
+   "Blues y Rock",
+   "Blues"
+  ],
+  "formaciones": [
+   {
+    "desde": 1998,
+    "hasta": 1999,
+    "integrantes": [
+     "cesar-pancho-garay",
+     "gustavo-gordo-maritano",
+     "dario-vizcacha-perez",
+     "dorcas-flaco-stoll",
+     "mariano-correa",
+     "bruno-tarufeti-ponso",
+     "eduardo-miflin-ferreyra",
+     "andres-diente-gallo",
+     "nestor-doondi-gigena"
+    ]
+   },
+   {
+    "desde": 2000,
+    "hasta": 2000,
+    "integrantes": [
+     "cesar-pancho-garay",
+     "gustavo-gordo-maritano",
+     "dario-vizcacha-perez",
+     "bruno-valetti",
+     "mariano-correa",
+     "bruno-tarufeti-ponso",
+     "eduardo-miflin-ferreyra",
+     "nestor-doondi-gigena"
+    ]
+   },
+   {
+    "desde": 2002,
+    "hasta": 2002,
+    "integrantes": [
+     "cesar-pancho-garay",
+     "din-fernandez",
+     "bruno-valetti",
+     "aaron-atias-basso",
+     "eduardo-miflin-ferreyra",
+     "nestor-doondi-gigena"
+    ]
+   }
+  ],
+  "descripcion": "Big band de blues de hasta nueve integrantes, con vientos, acordeón y armónica.",
+  "fotos": [],
+  "variantes": [
+   "La Cervecera Blues Band"
+  ],
+  "fuentes": [
+   {
+    "libro": "libro2",
+    "pagina": 148
+   },
+   {
+    "libro": "libro2",
+    "pagina": 150
+   },
+   {
+    "libro": "libro2",
+    "pagina": 153
+   },
+   {
+    "libro": "libro2",
+    "pagina": 158
+   }
+  ],
+  "preliminarDesde": null,
+  "nota": null
+ },
+ {
+  "id": "la-sinuosa",
+  "nombre": "La Sinuosa",
+  "nombreCompleto": null,
+  "desde": 1998,
+  "hasta": 1999,
+  "anios": [
+   1998,
+   1999
+  ],
+  "decada": 1990,
+  "estilos": [
+   "Rock"
+  ],
+  "formaciones": [
+   {
+    "desde": 1998,
+    "hasta": 1998,
+    "integrantes": [
+     "demian-rittner",
+     "benigno-canada",
+     "leo-canada"
+    ]
+   },
+   {
+    "desde": 1999,
+    "hasta": 1999,
+    "integrantes": [
+     "demian-rittner",
+     "benigno-canada",
+     "leo-canada",
+     "hugo-ayuso"
+    ]
+   }
+  ],
+  "descripcion": null,
+  "fotos": [],
+  "variantes": [],
+  "fuentes": [
+   {
+    "libro": "libro2",
+    "pagina": 147
+   },
+   {
+    "libro": "libro2",
+    "pagina": 150
+   }
+  ],
+  "preliminarDesde": null,
+  "nota": null
+ },
+ {
+  "id": "night-rockets",
+  "nombre": "Night Rockets",
+  "nombreCompleto": null,
+  "desde": 1998,
+  "hasta": 2008,
+  "anios": [
+   1998,
+   2000,
+   2008
+  ],
+  "decada": 1990,
+  "estilos": [
+   "Rock"
+  ],
+  "formaciones": [
+   {
+    "desde": 1998,
+    "hasta": 1998,
+    "integrantes": [
+     "martin-tamiozzo",
+     "gabriel-lombriz-paoloni",
+     "hugo-gula-nievas"
+    ]
+   },
+   {
+    "desde": 2000,
+    "hasta": 2000,
+    "integrantes": [
+     "alejandro-tamiozzo",
+     "martin-tamiozzo",
+     "gabriel-lombriz-paoloni",
+     "pollo-zanini-night-rockets"
+    ]
+   },
+   {
+    "desde": 2008,
+    "hasta": 2008,
+    "integrantes": []
+   }
+  ],
+  "descripcion": null,
+  "fotos": [
+   {
+    "archivo": "img/bandas/night-rockets-1997.jpg",
+    "anio": 1997,
+    "pie": "1997.",
+    "ancho": 900,
+    "alto": 668
+   }
+  ],
+  "variantes": [
+   "Nights Rockets",
+   "Nights Rocket´s"
+  ],
+  "fuentes": [
+   {
+    "libro": "archivo3",
+    "pagina": null
+   },
+   {
+    "libro": "libro2",
+    "pagina": 148
+   },
+   {
+    "libro": "libro2",
+    "pagina": 152
+   }
+  ],
+  "preliminarDesde": 2006,
+  "nota": null
+ },
+ {
+  "id": "r-a-s-h",
+  "nombre": "R.A.S.H",
+  "nombreCompleto": null,
+  "desde": 1998,
+  "hasta": 2005,
+  "anios": [
+   1998,
+   1999,
+   2000,
+   2001,
+   2002,
+   2003,
+   2004,
+   2005
+  ],
+  "decada": 1990,
+  "estilos": [
+   "Afro Latino - Hard Rock - Funk - Blues"
+  ],
+  "formaciones": [
+   {
+    "desde": 1998,
+    "hasta": 2000,
+    "integrantes": [
+     "david-cuccetti",
+     "sergio-trucosqui",
+     "axis-sergio-abilio",
+     "gabriel-gomez"
+    ]
+   },
+   {
+    "desde": 2001,
+    "hasta": 2005,
+    "integrantes": [
+     "sergio-trucosqui",
+     "axis-sergio-abilio",
+     "gabriel-gomez",
+     "diego-r-a-s-h"
+    ]
+   }
+  ],
+  "descripcion": null,
+  "fotos": [],
+  "variantes": [],
+  "fuentes": [
+   {
+    "libro": "libro2",
+    "pagina": 149
+   },
+   {
+    "libro": "libro2",
+    "pagina": 152
+   },
+   {
+    "libro": "libro2",
+    "pagina": 155
+   },
+   {
+    "libro": "libro2",
+    "pagina": 157
+   },
+   {
+    "libro": "libro2",
+    "pagina": 160
+   },
+   {
+    "libro": "libro2",
+    "pagina": 163
+   },
+   {
+    "libro": "libro2",
+    "pagina": 166
+   },
+   {
+    "libro": "libro2",
+    "pagina": 169
+   }
+  ],
+  "preliminarDesde": null,
+  "nota": null
+ },
+ {
+  "id": "sismo",
+  "nombre": "Sismo",
+  "nombreCompleto": null,
+  "desde": 1998,
+  "hasta": 1998,
+  "anios": [
+   1998
+  ],
+  "decada": 1990,
+  "estilos": [
+   "Covers Rock Nacional"
+  ],
+  "formaciones": [
+   {
+    "desde": 1998,
+    "hasta": 1998,
+    "integrantes": [
+     "franco-castaldi",
+     "angel-espeluzin",
+     "ariel-tortoza",
+     "pablo-salinas",
+     "juan-jaldo"
+    ]
+   }
+  ],
+  "descripcion": null,
+  "fotos": [],
+  "variantes": [],
+  "fuentes": [
+   {
+    "libro": "libro2",
+    "pagina": 149
+   }
+  ],
+  "preliminarDesde": null,
+  "nota": null
+ },
+ {
+  "id": "ultimo-intento-ska",
+  "nombre": "Último Intento Ska",
+  "nombreCompleto": null,
+  "desde": 1998,
+  "hasta": 1998,
+  "anios": [
+   1998
+  ],
+  "decada": 1990,
+  "estilos": [
+   "Ska"
+  ],
+  "formaciones": [
+   {
+    "desde": 1998,
+    "hasta": 1998,
+    "integrantes": [
+     "dario-aiassa",
+     "lautaro-ultimo-intento-ska",
+     "gusano-ultimo-intento-ska",
+     "rulo-ultimo-intento-ska",
+     "ruben-ultimo-intento-ska",
+     "martin-caverna-angelino",
+     "leto-ultimo-intento-ska"
+    ]
+   }
+  ],
+  "descripcion": null,
+  "fotos": [],
+  "variantes": [],
+  "fuentes": [
+   {
+    "libro": "libro2",
+    "pagina": 148
+   }
+  ],
+  "preliminarDesde": null,
+  "nota": null
+ },
+ {
+  "id": "acropos",
+  "nombre": "Acropos",
+  "nombreCompleto": null,
+  "desde": 1999,
+  "hasta": 1999,
+  "anios": [
+   1999
+  ],
+  "decada": 1990,
+  "estilos": [
+   "Metal"
+  ],
+  "formaciones": [
+   {
+    "desde": 1999,
+    "hasta": 1999,
+    "integrantes": [
+     "david-enano-di-palma",
+     "sofia-toro",
+     "lucas-gasse"
+    ]
+   }
+  ],
+  "descripcion": null,
+  "fotos": [],
+  "variantes": [],
+  "fuentes": [
+   {
+    "libro": "libro2",
+    "pagina": 151
+   }
+  ],
+  "preliminarDesde": null,
+  "nota": null
+ },
+ {
+  "id": "antigua-dama",
+  "nombre": "Antigua Dama",
+  "nombreCompleto": null,
+  "desde": 1999,
+  "hasta": 2000,
+  "anios": [
+   1999,
+   2000
+  ],
+  "decada": 1990,
+  "estilos": [
+   "Covers de los años sesenta",
+   "Covers de rock 60´y 70´"
+  ],
+  "formaciones": [
+   {
+    "desde": 1999,
+    "hasta": 2000,
+    "integrantes": [
+     "marcelo-genero",
+     "gustavo-torres",
+     "lino-gonzalez",
+     "juan-sassatelli"
+    ]
+   }
+  ],
+  "descripcion": null,
+  "fotos": [],
+  "variantes": [],
+  "fuentes": [
+   {
+    "libro": "libro2",
+    "pagina": 152
+   },
+   {
+    "libro": "libro2",
+    "pagina": 154
+   }
+  ],
+  "preliminarDesde": null,
+  "nota": null
+ },
+ {
+  "id": "capitan-scarlatta",
+  "nombre": "Capitán Scarlatta",
+  "nombreCompleto": null,
+  "desde": 1999,
+  "hasta": 2006,
+  "anios": [
+   1999,
+   2000,
+   2006
+  ],
+  "decada": 1990,
+  "estilos": [
+   "Covers de Patricio Rey y sus Redonditos de Ricota",
+   "Covers de Redondos y temas propios"
+  ],
+  "formaciones": [
+   {
+    "desde": 1999,
+    "hasta": 1999,
+    "integrantes": [
+     "willy-morales",
+     "juan-manuel-memo-capitan-scarlatta",
+     "martin-benitez",
+     "franco-bonino",
+     "leandro-ponce-de-leon",
+     "bruno-tarufeti-ponso",
+     "dario-vizcacha-perez",
+     "andres-diente-gallo",
+     "victor-rapetti"
+    ]
+   },
+   {
+    "desde": 2000,
+    "hasta": 2000,
+    "integrantes": [
+     "willy-morales",
+     "juan-manuel-memo-capitan-scarlatta",
+     "martin-benitez",
+     "franco-bonino",
+     "leandro-ponce-de-leon"
+    ]
+   },
+   {
+    "desde": 2006,
+    "hasta": 2006,
+    "integrantes": [
+     "juan-manuel-hermida",
+     "martin-benitez",
+     "willy-morales",
+     "jose-bertorello",
+     "emiliano-pramparo"
+    ]
+   }
+  ],
+  "descripcion": null,
+  "fotos": [],
+  "variantes": [],
+  "fuentes": [
+   {
+    "libro": "archivo3",
+    "pagina": null
+   },
+   {
+    "libro": "libro2",
+    "pagina": 150
+   },
+   {
+    "libro": "libro2",
+    "pagina": 153
+   }
+  ],
+  "preliminarDesde": 2006,
+  "nota": null
+ },
+ {
+  "id": "dropstar",
+  "nombre": "Dropstar",
+  "nombreCompleto": null,
+  "desde": 1999,
+  "hasta": 2004,
+  "anios": [
+   1999,
+   2000,
+   2001,
+   2002,
+   2003,
+   2004
+  ],
+  "decada": 1990,
+  "estilos": [
+   "Rock Electrónico"
+  ],
+  "formaciones": [
+   {
+    "desde": 1999,
+    "hasta": 2004,
+    "integrantes": [
+     "darky-sissali",
+     "franco-morales",
+     "nico-curetti",
+     "fede-carnero",
+     "pedro-hildmann",
+     "mariana-barron"
+    ]
+   }
+  ],
+  "descripcion": null,
+  "fotos": [],
+  "variantes": [],
+  "fuentes": [
+   {
+    "libro": "libro2",
+    "pagina": 152
+   },
+   {
+    "libro": "libro2",
+    "pagina": 155
+   },
+   {
+    "libro": "libro2",
+    "pagina": 158
+   },
+   {
+    "libro": "libro2",
+    "pagina": 160
+   },
+   {
+    "libro": "libro2",
+    "pagina": 163
+   },
+   {
+    "libro": "libro2",
+    "pagina": 166
+   }
+  ],
+  "preliminarDesde": null,
+  "nota": null
+ },
+ {
+  "id": "jerry-y-la-corrosiva",
+  "nombre": "Jerry y La Corrosiva",
+  "nombreCompleto": null,
+  "desde": 1999,
+  "hasta": 1999,
+  "anios": [
+   1999
+  ],
+  "decada": 1990,
+  "estilos": [
+   "Covers de rock y blues"
+  ],
+  "formaciones": [
+   {
+    "desde": 1999,
+    "hasta": 1999,
+    "integrantes": [
+     "cesar-pancho-garay",
+     "eduardo-miflin-ferreyra",
+     "dario-vizcacha-perez",
+     "lucio-valetti",
+     "andres-bergello",
+     "susana-montenegro",
+     "marcelo-benavidez",
+     "bruno-valetti",
+     "daniel-chabon-diaz"
+    ]
+   }
+  ],
+  "descripcion": "Primera banda de Lucio Valetti, debutó en el bar KomeKomic en 1999. Compartía integrantes y sala de ensayo con La Cervecera.",
+  "fotos": [],
+  "variantes": [],
+  "fuentes": [
+   {
+    "libro": "libro2",
+    "pagina": 151
+   }
+  ],
+  "preliminarDesde": null,
+  "nota": null
+ },
+ {
+  "id": "la-crocketa",
+  "nombre": "La Crocketa",
+  "nombreCompleto": null,
+  "desde": 1999,
+  "hasta": 1999,
+  "anios": [
+   1999
+  ],
+  "decada": 1990,
+  "estilos": [
+   "Rock y Blues"
+  ],
+  "formaciones": [
+   {
+    "desde": 1999,
+    "hasta": 1999,
+    "integrantes": [
+     "juan-sassatelli",
+     "leandro-ramallo",
+     "santiago-valetti",
+     "pablo-basso",
+     "federico-basso"
+    ]
+   }
+  ],
+  "descripcion": null,
+  "fotos": [],
+  "variantes": [],
+  "fuentes": [
+   {
+    "libro": "libro2",
+    "pagina": 151
+   }
+  ],
+  "preliminarDesde": null,
+  "nota": null
+ },
+ {
+  "id": "lobregos",
+  "nombre": "Lóbregos",
+  "nombreCompleto": null,
+  "desde": 1999,
+  "hasta": 1999,
+  "anios": [
+   1999
+  ],
+  "decada": 1990,
+  "estilos": [
+   "Hardcore-Metal"
+  ],
+  "formaciones": [
+   {
+    "desde": 1999,
+    "hasta": 1999,
+    "integrantes": [
+     "cristian-ramos",
+     "franco-porasso",
+     "fernando-porasso"
+    ]
+   }
+  ],
+  "descripcion": null,
+  "fotos": [],
+  "variantes": [],
+  "fuentes": [
+   {
+    "libro": "libro2",
+    "pagina": 150
+   }
+  ],
+  "preliminarDesde": null,
+  "nota": null
+ },
+ {
+  "id": "maldito-jueves",
+  "nombre": "Maldito Jueves",
+  "nombreCompleto": null,
+  "desde": 1999,
+  "hasta": 2003,
+  "anios": [
+   1999,
+   2000,
+   2001,
+   2002,
+   2003
+  ],
+  "decada": 1990,
+  "estilos": [
+   "Rock"
+  ],
+  "formaciones": [
+   {
+    "desde": 1999,
+    "hasta": 1999,
+    "integrantes": [
+     "pablo-ramirez-cook",
+     "guillermo-yenaropulos",
+     "marcelo-sosa",
+     "sergio-bonansea",
+     "juanjo-alvarez",
+     "luciano-gregotti"
+    ]
+   },
+   {
+    "desde": 2000,
+    "hasta": 2003,
+    "integrantes": [
+     "pablo-ramirez-cook",
+     "juan-manuel-jaime",
+     "marcelo-sosa",
+     "sergio-bonansea",
+     "juanjo-alvarez"
+    ]
+   }
+  ],
+  "descripcion": null,
+  "fotos": [],
+  "variantes": [],
+  "fuentes": [
+   {
+    "libro": "libro2",
+    "pagina": 152
+   },
+   {
+    "libro": "libro2",
+    "pagina": 155
+   },
+   {
+    "libro": "libro2",
+    "pagina": 157
+   },
+   {
+    "libro": "libro2",
+    "pagina": 159
+   },
+   {
+    "libro": "libro2",
+    "pagina": 163
+   }
+  ],
+  "preliminarDesde": null,
+  "nota": null
+ },
+ {
+  "id": "play",
+  "nombre": "Play",
+  "nombreCompleto": null,
+  "desde": 1999,
+  "hasta": 1999,
+  "anios": [
+   1999
+  ],
+  "decada": 1990,
+  "estilos": [
+   "Funk, hardcore y pop-rock en inglés"
+  ],
+  "formaciones": [
+   {
+    "desde": 1999,
+    "hasta": 1999,
+    "integrantes": [
+     "mariano-villegas",
+     "eduardo-pinto",
+     "pablo-demergasso",
+     "jose-pasqualoni"
+    ]
+   }
+  ],
+  "descripcion": null,
+  "fotos": [],
+  "variantes": [],
+  "fuentes": [
+   {
+    "libro": "libro2",
+    "pagina": 151
+   }
+  ],
+  "preliminarDesde": null,
+  "nota": null
+ },
+ {
+  "id": "sorcery",
+  "nombre": "Sorcery",
+  "nombreCompleto": null,
+  "desde": 1999,
+  "hasta": 2000,
+  "anios": [
+   1999,
+   2000
+  ],
+  "decada": 1990,
+  "estilos": [
+   "Rock Espacial"
+  ],
+  "formaciones": [
+   {
+    "desde": 1999,
+    "hasta": 2000,
+    "integrantes": [
+     "mariano-degli",
+     "patricio-robledo",
+     "hugo-pastor"
+    ]
+   }
+  ],
+  "descripcion": null,
+  "fotos": [],
+  "variantes": [],
+  "fuentes": [
+   {
+    "libro": "libro2",
+    "pagina": 151
+   },
+   {
+    "libro": "libro2",
+    "pagina": 153
+   }
+  ],
+  "preliminarDesde": null,
+  "nota": null
+ },
+ {
+  "id": "big-babousa",
+  "nombre": "Big Babousa",
+  "nombreCompleto": null,
+  "desde": 2000,
+  "hasta": 2000,
+  "anios": [
+   2000
+  ],
+  "decada": 2000,
+  "estilos": [
+   "Funk y rock"
+  ],
+  "formaciones": [
+   {
+    "desde": 2000,
+    "hasta": 2000,
+    "integrantes": [
+     "santiago-valetti",
+     "luciano-chaparro",
+     "lucio-valetti"
+    ]
+   }
+  ],
+  "descripcion": "Proyecto más funky que Lucio Valetti armó después de Jerry y La Corrosiva.",
+  "fotos": [],
+  "variantes": [],
+  "fuentes": [
+   {
+    "libro": "libro2",
+    "pagina": 153
+   }
+  ],
+  "preliminarDesde": null,
+  "nota": null
+ },
+ {
+  "id": "cristo",
+  "nombre": "Cristo",
+  "nombreCompleto": null,
+  "desde": 2000,
+  "hasta": 2026,
+  "anios": [
+   2000,
+   2001,
+   2002,
+   2003,
+   2004,
+   2005,
+   2006,
+   2007,
+   2008,
+   2009,
+   2010,
+   2011,
+   2012,
+   2013,
+   2014,
+   2015,
+   2016,
+   2017,
+   2018,
+   2019,
+   2020,
+   2021,
+   2022,
+   2023,
+   2024,
+   2025,
+   2026
+  ],
+  "decada": 2000,
+  "estilos": [
+   "Heavy Metal - Trash",
+   "Heavy Metal",
+   "Metal Extremo"
+  ],
+  "formaciones": [
+   {
+    "desde": 2000,
+    "hasta": 2000,
+    "integrantes": [
+     "david-enano-di-palma",
+     "sofia-toro",
+     "lucas-gasse",
+     "cristian-ramos"
+    ]
+   },
+   {
+    "desde": 2001,
+    "hasta": 2001,
+    "integrantes": [
+     "cristian-ramos",
+     "david-enano-di-palma",
+     "jose-rearte",
+     "sofia-toro"
+    ]
+   },
+   {
+    "desde": 2002,
+    "hasta": 2002,
+    "integrantes": [
+     "david-enano-di-palma",
+     "sofia-toro",
+     "cristian-ramos",
+     "gaston-ramos"
+    ]
+   },
+   {
+    "desde": 2003,
+    "hasta": 2003,
+    "integrantes": [
+     "cristian-ramos",
+     "david-enano-di-palma",
+     "jose-rearte",
+     "sofia-toro"
+    ]
+   },
+   {
+    "desde": 2004,
+    "hasta": 2006,
+    "integrantes": [
+     "david-enano-di-palma",
+     "jose-rearte",
+     "emmanuel-francisca",
+     "cristian-ramos"
+    ]
+   },
+   {
+    "desde": 2007,
+    "hasta": 2026,
+    "integrantes": [
+     "david-enano-di-palma"
+    ]
+   }
+  ],
+  "descripcion": "La banda de metal del Enano Di Palma en los dos mil, heredera de Acropos. Apostaban a invertir en buen sonido, algo que consideraban vital para el metal.",
+  "fotos": [],
+  "variantes": [],
+  "fuentes": [
+   {
+    "libro": "archivo3",
+    "pagina": null
+   },
+   {
+    "libro": "libro2",
+    "pagina": 153
+   },
+   {
+    "libro": "libro2",
+    "pagina": 155
+   },
+   {
+    "libro": "libro2",
+    "pagina": 158
+   },
+   {
+    "libro": "libro2",
+    "pagina": 160
+   },
+   {
+    "libro": "libro2",
+    "pagina": 163
+   },
+   {
+    "libro": "libro2",
+    "pagina": 166
+   }
+  ],
+  "preliminarDesde": 2006,
+  "nota": null
+ },
+ {
+  "id": "domino",
+  "nombre": "Dominó",
+  "nombreCompleto": null,
+  "desde": 2000,
+  "hasta": 2005,
+  "anios": [
+   2000,
+   2001,
+   2002,
+   2003,
+   2004,
+   2005
+  ],
+  "decada": 2000,
+  "estilos": [
+   "Rock",
+   "New Metal - Hip-Hop"
+  ],
+  "formaciones": [
+   {
+    "desde": 2000,
+    "hasta": 2002,
+    "integrantes": [
+     "julian-wagner",
+     "carla-giorgis",
+     "facundo-eugenio-chichon"
+    ]
+   },
+   {
+    "desde": 2003,
+    "hasta": 2005,
+    "integrantes": [
+     "julian-wagner",
+     "carla-giorgis",
+     "hugo-tejera",
+     "ariel-allende",
+     "facundo-eugenio-chichon"
+    ]
+   }
+  ],
+  "descripcion": null,
+  "fotos": [],
+  "variantes": [],
+  "fuentes": [
+   {
+    "libro": "libro2",
+    "pagina": 153
+   },
+   {
+    "libro": "libro2",
+    "pagina": 156
+   },
+   {
+    "libro": "libro2",
+    "pagina": 159
+   },
+   {
+    "libro": "libro2",
+    "pagina": 163
+   },
+   {
+    "libro": "libro2",
+    "pagina": 165
+   },
+   {
+    "libro": "libro2",
+    "pagina": 168
+   }
+  ],
+  "preliminarDesde": null,
+  "nota": null
+ },
+ {
+  "id": "garganta-de-lata",
+  "nombre": "Garganta de Lata",
+  "nombreCompleto": null,
+  "desde": 2000,
+  "hasta": 2005,
+  "anios": [
+   2000,
+   2001,
+   2002,
+   2003,
+   2004,
+   2005
+  ],
+  "decada": 2000,
+  "estilos": [
+   "Punk Rock"
+  ],
+  "formaciones": [
+   {
+    "desde": 2000,
+    "hasta": 2005,
+    "integrantes": [
+     "gera-grau",
+     "pelado-gustavo-garganta-de-lata",
+     "diego-garganta-de-lata",
+     "oktavio-irusta"
+    ]
+   }
+  ],
+  "descripcion": null,
+  "fotos": [],
+  "variantes": [],
+  "fuentes": [
+   {
+    "libro": "libro2",
+    "pagina": 154
+   },
+   {
+    "libro": "libro2",
+    "pagina": 157
+   },
+   {
+    "libro": "libro2",
+    "pagina": 160
+   },
+   {
+    "libro": "libro2",
+    "pagina": 162
+   },
+   {
+    "libro": "libro2",
+    "pagina": 165
+   },
+   {
+    "libro": "libro2",
+    "pagina": 169
+   }
+  ],
+  "preliminarDesde": null,
+  "nota": null
+ },
+ {
+  "id": "la-kavrona",
+  "nombre": "La Kavrona",
+  "nombreCompleto": null,
+  "desde": 2000,
+  "hasta": 2002,
+  "anios": [
+   2000,
+   2001,
+   2002
+  ],
+  "decada": 2000,
+  "estilos": [
+   "Rock genital",
+   "Rock genital-reggae-ska"
+  ],
+  "formaciones": [
+   {
+    "desde": 2000,
+    "hasta": 2001,
+    "integrantes": [
+     "leonardo-leo-riera",
+     "gustavo-omixolo",
+     "sebastian-chatran-mazzoni"
+    ]
+   },
+   {
+    "desde": 2002,
+    "hasta": 2002,
+    "integrantes": [
+     "leonardo-leo-riera",
+     "julian-wagner",
+     "flaco-rufino",
+     "gustavo-omixolo"
+    ]
+   }
+  ],
+  "descripcion": "La primera banda en serio de Chatrán Mazzoni. Sus listas de temas mezclaban punk, ska, reggae y rock and roll sin pudor, de Guns N’ Roses a La Renga.",
+  "fotos": [],
+  "variantes": [],
+  "fuentes": [
+   {
+    "libro": "libro2",
+    "pagina": 154
+   },
+   {
+    "libro": "libro2",
+    "pagina": 156
+   },
+   {
+    "libro": "libro2",
+    "pagina": 158
+   }
+  ],
+  "preliminarDesde": null,
+  "nota": null
+ },
+ {
+  "id": "las-perras-del-demonio-zapada-furiosa",
+  "nombre": "Las Perras del Demonio (Zapada Furiosa)",
+  "nombreCompleto": null,
+  "desde": 2000,
+  "hasta": 2000,
+  "anios": [
+   2000
+  ],
+  "decada": 2000,
+  "estilos": [
+   "Covers rock internacional y nacional"
+  ],
+  "formaciones": [
+   {
+    "desde": 2000,
+    "hasta": 2000,
+    "integrantes": [
+     "facundo-saravia",
+     "cecilia-graglia",
+     "fernando-aguirre",
+     "alejandro-inginioli",
+     "leonardo-leo-riera",
+     "santiago-valetti",
+     "sebastian-chatran-mazzoni",
+     "gustavo-omixolo",
+     "demian-rittner"
+    ]
+   }
+  ],
+  "descripcion": null,
+  "fotos": [],
+  "variantes": [],
+  "fuentes": [
+   {
+    "libro": "libro2",
+    "pagina": 154
+   }
+  ],
+  "preliminarDesde": null,
+  "nota": null
+ },
+ {
+  "id": "london",
+  "nombre": "London",
+  "nombreCompleto": null,
+  "desde": 2000,
+  "hasta": 2003,
+  "anios": [
+   2000,
+   2001,
+   2002,
+   2003
+  ],
+  "decada": 2000,
+  "estilos": [
+   "Rock Alternativo"
+  ],
+  "formaciones": [
+   {
+    "desde": 2000,
+    "hasta": 2003,
+    "integrantes": [
+     "pablo-kids-feelings-london",
+     "juanma-kids-feelings-london",
+     "luis-maria",
+     "mily-kids-feelings-london",
+     "cristian-kids-feelings-london"
+    ]
+   }
+  ],
+  "descripcion": null,
+  "fotos": [],
+  "variantes": [],
+  "fuentes": [
+   {
+    "libro": "libro2",
+    "pagina": 155
+   },
+   {
+    "libro": "libro2",
+    "pagina": 158
+   },
+   {
+    "libro": "libro2",
+    "pagina": 160
+   },
+   {
+    "libro": "libro2",
+    "pagina": 163
+   }
+  ],
+  "preliminarDesde": null,
+  "nota": null
+ },
+ {
+  "id": "los-sones-de-don-juan",
+  "nombre": "Los Sones de Don Juan",
+  "nombreCompleto": null,
+  "desde": 2000,
+  "hasta": 2000,
+  "anios": [
+   2000
+  ],
+  "decada": 2000,
+  "estilos": [
+   "Rock y salsa"
+  ],
+  "formaciones": [
+   {
+    "desde": 2000,
+    "hasta": 2000,
+    "integrantes": [
+     "maxi-lucero",
+     "claudio-lagarto-barbero"
+    ]
+   }
+  ],
+  "descripcion": null,
+  "fotos": [],
+  "variantes": [],
+  "fuentes": [
+   {
+    "libro": "libro2",
+    "pagina": 153
+   }
+  ],
+  "preliminarDesde": null,
+  "nota": null
+ },
+ {
+  "id": "proyecto-babel",
+  "nombre": "Proyecto Babel",
+  "nombreCompleto": null,
+  "desde": 2000,
+  "hasta": 2000,
+  "anios": [
+   2000
+  ],
+  "decada": 2000,
+  "estilos": [
+   "Rock Progresivo"
+  ],
+  "formaciones": [
+   {
+    "desde": 2000,
+    "hasta": 2000,
+    "integrantes": [
+     "marcelo-frankel",
+     "leonardo-leo-fagiano",
+     "tomas-tite-quiroz",
+     "sergio-reinaudo"
+    ]
+   }
+  ],
+  "descripcion": null,
+  "fotos": [],
+  "variantes": [],
+  "fuentes": [
+   {
+    "libro": "libro2",
+    "pagina": 154
+   }
+  ],
+  "preliminarDesde": null,
+  "nota": null
+ },
+ {
+  "id": "soul-familyar",
+  "nombre": "Soul Familyar",
+  "nombreCompleto": null,
+  "desde": 2000,
+  "hasta": 2005,
+  "anios": [
+   2000,
+   2001,
+   2002,
+   2003,
+   2004,
+   2005
+  ],
+  "decada": 2000,
+  "estilos": [
+   "Funk Rock"
+  ],
+  "formaciones": [
+   {
+    "desde": 2000,
+    "hasta": 2003,
+    "integrantes": [
+     "hugo-gula-nievas",
+     "eduardo-pinto",
+     "cesar-giron"
+    ]
+   },
+   {
+    "desde": 2004,
+    "hasta": 2005,
+    "integrantes": [
+     "hugo-gula-nievas",
+     "federico-basso",
+     "bruno-valetti",
+     "omar-fossatti",
+     "cesar-giron"
+    ]
+   }
+  ],
+  "descripcion": null,
+  "fotos": [],
+  "variantes": [
+   "Soul Family",
+   "Soul Family (Familiar)"
+  ],
+  "fuentes": [
+   {
+    "libro": "libro2",
+    "pagina": 155
+   },
+   {
+    "libro": "libro2",
+    "pagina": 157
+   },
+   {
+    "libro": "libro2",
+    "pagina": 159
+   },
+   {
+    "libro": "libro2",
+    "pagina": 162
+   },
+   {
+    "libro": "libro2",
+    "pagina": 165
+   },
+   {
+    "libro": "libro2",
+    "pagina": 167
+   }
+  ],
+  "preliminarDesde": null,
+  "nota": null
+ },
+ {
+  "id": "todo",
+  "nombre": "Todo",
+  "nombreCompleto": null,
+  "desde": 2000,
+  "hasta": 2000,
+  "anios": [
+   2000
+  ],
+  "decada": 2000,
+  "estilos": [
+   "Electro-rock"
+  ],
+  "formaciones": [
+   {
+    "desde": 2000,
+    "hasta": 2000,
+    "integrantes": [
+     "mariano-villegas",
+     "pablo-demergasso",
+     "eduardo-pinto",
+     "gui-jay-todo"
+    ]
+   }
+  ],
+  "descripcion": null,
+  "fotos": [],
+  "variantes": [],
+  "fuentes": [
+   {
+    "libro": "libro2",
+    "pagina": 154
+   }
+  ],
+  "preliminarDesde": null,
+  "nota": null
+ },
+ {
+  "id": "infierno-interior",
+  "nombre": "Infierno Interior",
+  "nombreCompleto": null,
+  "desde": 2001,
+  "hasta": 2002,
+  "anios": [
+   2001,
+   2002
+  ],
+  "decada": 2000,
+  "estilos": [
+   "Heavy Metal"
+  ],
+  "formaciones": [
+   {
+    "desde": 2001,
+    "hasta": 2001,
+    "integrantes": [
+     "nicolas-gomez",
+     "lucio-di-santo",
+     "emmanuel-francisca",
+     "federico-lujan",
+     "tito-ameri"
+    ]
+   },
+   {
+    "desde": 2002,
+    "hasta": 2002,
+    "integrantes": [
+     "nicolas-gomez",
+     "lucio-di-santo",
+     "emmanuel-francisca",
+     "federico-lujan"
+    ]
+   }
+  ],
+  "descripcion": null,
+  "fotos": [],
+  "variantes": [],
+  "fuentes": [
+   {
+    "libro": "libro2",
+    "pagina": 157
+   },
+   {
+    "libro": "libro2",
+    "pagina": 159
+   }
+  ],
+  "preliminarDesde": null,
+  "nota": null
+ },
+ {
+  "id": "mr-blues",
+  "nombre": "Mr. Blues",
+  "nombreCompleto": null,
+  "desde": 2001,
+  "hasta": 2005,
+  "anios": [
+   2001,
+   2002,
+   2003,
+   2004,
+   2005
+  ],
+  "decada": 2000,
+  "estilos": [
+   "Blues, Rock y Funk",
+   "Blues"
+  ],
+  "formaciones": [
+   {
+    "desde": 2001,
+    "hasta": 2003,
+    "integrantes": [
+     "gustavo-tosco",
+     "adrian-bachi-gutierrez",
+     "dorcas-flaco-stoll"
+    ]
+   },
+   {
+    "desde": 2004,
+    "hasta": 2004,
+    "integrantes": [
+     "dorcas-flaco-stoll",
+     "adrian-bachi-gutierrez",
+     "gustavo-tosco",
+     "martin-benitez"
+    ]
+   },
+   {
+    "desde": 2005,
+    "hasta": 2005,
+    "integrantes": [
+     "gustavo-tosco",
+     "adrian-bachi-gutierrez",
+     "dorcas-flaco-stoll"
+    ]
+   }
+  ],
+  "descripcion": null,
+  "fotos": [],
+  "variantes": [],
+  "fuentes": [
+   {
+    "libro": "libro2",
+    "pagina": 157
+   },
+   {
+    "libro": "libro2",
+    "pagina": 160
+   },
+   {
+    "libro": "libro2",
+    "pagina": 163
+   },
+   {
+    "libro": "libro2",
+    "pagina": 164
+   },
+   {
+    "libro": "libro2",
+    "pagina": 166
+   },
+   {
+    "libro": "libro2",
+    "pagina": 169
+   }
+  ],
+  "preliminarDesde": null,
+  "nota": null
+ },
+ {
+  "id": "naturae",
+  "nombre": "Naturae",
+  "nombreCompleto": null,
+  "desde": 2001,
+  "hasta": 2004,
+  "anios": [
+   2001,
+   2004
+  ],
+  "decada": 2000,
+  "estilos": [
+   "Reggae y ska",
+   "Reggae-ska"
+  ],
+  "formaciones": [
+   {
+    "desde": 2001,
+    "hasta": 2001,
+    "integrantes": [
+     "ale-coria",
+     "martin-caverna-angelino",
+     "lucio-valetti",
+     "santiago-valetti",
+     "walter-negro-coria",
+     "diego-martina",
+     "alejandro-tamiozzo",
+     "hernan-tenreyro",
+     "mariano-villegas",
+     "maximiliano-maxi-monge"
+    ]
+   },
+   {
+    "desde": 2004,
+    "hasta": 2004,
+    "integrantes": [
+     "martin-caverna-angelino",
+     "walter-negro-coria",
+     "camerun-naturae",
+     "santiago-valetti",
+     "lucio-valetti"
+    ]
+   }
+  ],
+  "descripcion": "Reggae y ska. Llegó a ser finalista de un concurso nacional entre cientos de bandas.",
+  "fotos": [],
+  "variantes": [],
+  "fuentes": [
+   {
+    "libro": "libro2",
+    "pagina": 156
+   },
+   {
+    "libro": "libro2",
+    "pagina": 164
+   }
+  ],
+  "preliminarDesde": null,
+  "nota": null
+ },
+ {
+  "id": "polera-de-cuero",
+  "nombre": "Polera de Cuero",
+  "nombreCompleto": null,
+  "desde": 2001,
+  "hasta": 2005,
+  "anios": [
+   2001,
+   2002,
+   2003,
+   2004,
+   2005
+  ],
+  "decada": 2000,
+  "estilos": [
+   "Funk Rock"
+  ],
+  "formaciones": [
+   {
+    "desde": 2001,
+    "hasta": 2005,
+    "integrantes": [
+     "guillermo-yenaropulos",
+     "bruno-tarufeti-ponso",
+     "cristian-sanchez",
+     "gustavo-tosco",
+     "martin-benitez"
+    ]
+   }
+  ],
+  "descripcion": null,
+  "fotos": [],
+  "variantes": [],
+  "fuentes": [
+   {
+    "libro": "libro2",
+    "pagina": 157
+   },
+   {
+    "libro": "libro2",
+    "pagina": 160
+   },
+   {
+    "libro": "libro2",
+    "pagina": 162
+   },
+   {
+    "libro": "libro2",
+    "pagina": 165
+   },
+   {
+    "libro": "libro2",
+    "pagina": 167
+   }
+  ],
+  "preliminarDesde": null,
+  "nota": null
+ },
+ {
+  "id": "sr-ingles",
+  "nombre": "Sr Inglés",
+  "nombreCompleto": null,
+  "desde": 2001,
+  "hasta": 2004,
+  "anios": [
+   2001,
+   2002,
+   2003,
+   2004
+  ],
+  "decada": 2000,
+  "estilos": [
+   "Rock-pop – covers rock internacional"
+  ],
+  "formaciones": [
+   {
+    "desde": 2001,
+    "hasta": 2004,
+    "integrantes": [
+     "rodrigo-cerioni",
+     "alejandro-savorgnano",
+     "rafael-lederhos",
+     "patricia-cordoba",
+     "flavio-moriena"
+    ]
+   }
+  ],
+  "descripcion": null,
+  "fotos": [],
+  "variantes": [],
+  "fuentes": [
+   {
+    "libro": "libro2",
+    "pagina": 156
+   },
+   {
+    "libro": "libro2",
+    "pagina": 159
+   },
+   {
+    "libro": "libro2",
+    "pagina": 162
+   },
+   {
+    "libro": "libro2",
+    "pagina": 164
+   }
+  ],
+  "preliminarDesde": null,
+  "nota": null
+ },
+ {
+  "id": "vaderetro",
+  "nombre": "Vaderetro",
+  "nombreCompleto": null,
+  "desde": 2001,
+  "hasta": 2002,
+  "anios": [
+   2001,
+   2002
+  ],
+  "decada": 2000,
+  "estilos": [
+   "Heavy-rockpop"
+  ],
+  "formaciones": [
+   {
+    "desde": 2001,
+    "hasta": 2002,
+    "integrantes": [
+     "demian-rittner",
+     "facundo-saravia",
+     "aaron-atias-basso",
+     "roberto-destribats",
+     "fernando-aguirre",
+     "agustin-ottoneli"
+    ]
+   }
+  ],
+  "descripcion": null,
+  "fotos": [],
+  "variantes": [],
+  "fuentes": [
+   {
+    "libro": "libro2",
+    "pagina": 156
+   },
+   {
+    "libro": "libro2",
+    "pagina": 159
+   }
+  ],
+  "preliminarDesde": null,
+  "nota": null
+ },
+ {
+  "id": "la-phoenix",
+  "nombre": "La Phoenix",
+  "nombreCompleto": null,
+  "desde": 2002,
+  "hasta": 2005,
+  "anios": [
+   2002,
+   2003,
+   2005
+  ],
+  "decada": 2000,
+  "estilos": [
+   "Covers Riff Pappo",
+   "Rock and Roll",
+   "Covers Riff y Pappo"
+  ],
+  "formaciones": [
+   {
+    "desde": 2002,
+    "hasta": 2002,
+    "integrantes": [
+     "daniel-chabon-diaz",
+     "cesar-pancho-garay",
+     "bruno-valetti"
+    ]
+   },
+   {
+    "desde": 2003,
+    "hasta": 2003,
+    "integrantes": [
+     "daniel-chabon-diaz",
+     "sebastian-chatran-mazzoni",
+     "lucio-valetti",
+     "ferreyra-la-phoenix",
+     "bruno-valetti",
+     "aaron-atias-basso"
+    ]
+   },
+   {
+    "desde": 2005,
+    "hasta": 2005,
+    "integrantes": [
+     "daniel-chabon-diaz",
+     "aaron-atias-basso",
+     "bruno-valetti"
+    ]
+   }
+  ],
+  "descripcion": "Rock and roll de covers de Riff y Pappo.",
+  "fotos": [],
+  "variantes": [],
+  "fuentes": [
+   {
+    "libro": "libro2",
+    "pagina": 158
+   },
+   {
+    "libro": "libro2",
+    "pagina": 161
+   },
+   {
+    "libro": "libro2",
+    "pagina": 166
+   }
+  ],
+  "preliminarDesde": null,
+  "nota": null
+ },
+ {
+  "id": "pandemonium",
+  "nombre": "Pandemonium",
+  "nombreCompleto": null,
+  "desde": 2002,
+  "hasta": 2002,
+  "anios": [
+   2002
+  ],
+  "decada": 2000,
+  "estilos": [],
+  "formaciones": [
+   {
+    "desde": 2002,
+    "hasta": 2002,
+    "integrantes": [
+     "franco-aguilera",
+     "quique-pandemonium",
+     "cuchi-pandemonium"
+    ]
+   }
+  ],
+  "descripcion": null,
+  "fotos": [],
+  "variantes": [],
+  "fuentes": [
+   {
+    "libro": "libro2",
+    "pagina": 159
+   }
+  ],
+  "preliminarDesde": null,
+  "nota": null
+ },
+ {
+  "id": "tabu",
+  "nombre": "Tabú",
+  "nombreCompleto": null,
+  "desde": 2002,
+  "hasta": 2005,
+  "anios": [
+   2002,
+   2003,
+   2004,
+   2005
+  ],
+  "decada": 2000,
+  "estilos": [
+   "Rock-pop",
+   "Rock- pop"
+  ],
+  "formaciones": [
+   {
+    "desde": 2002,
+    "hasta": 2005,
+    "integrantes": [
+     "cristian-lucero",
+     "marcelo-lucero",
+     "joaquin-chilano",
+     "emanuel-retamozo"
+    ]
+   }
+  ],
+  "descripcion": null,
+  "fotos": [],
+  "variantes": [],
+  "fuentes": [
+   {
+    "libro": "libro2",
+    "pagina": 159
+   },
+   {
+    "libro": "libro2",
+    "pagina": 162
+   },
+   {
+    "libro": "libro2",
+    "pagina": 164
+   },
+   {
+    "libro": "libro2",
+    "pagina": 167
+   }
+  ],
+  "preliminarDesde": null,
+  "nota": null
+ },
+ {
+  "id": "uhle",
+  "nombre": "UHLE",
+  "nombreCompleto": "Unidos Hasta la Eternidad",
+  "desde": 2002,
+  "hasta": 2006,
+  "anios": [
+   2002,
+   2003,
+   2004,
+   2005,
+   2006
+  ],
+  "decada": 2000,
+  "estilos": [
+   "Rock-pop",
+   "Pop-rock"
+  ],
+  "formaciones": [
+   {
+    "desde": 2002,
+    "hasta": 2006,
+    "integrantes": [
+     "cesar-nesutta",
+     "gaston-rosso",
+     "nicolas-pinchione",
+     "gaston-ferrero",
+     "mauricio-silva",
+     "mario-perez"
+    ]
+   }
+  ],
+  "descripcion": null,
+  "fotos": [],
+  "variantes": [
+   "UHLE (Unidos Hasta La Eternidad)",
+   "UHLE - Unidos Hasta la Eternidad"
+  ],
+  "fuentes": [
+   {
+    "libro": "archivo3",
+    "pagina": null
+   },
+   {
+    "libro": "libro2",
+    "pagina": 158
+   },
+   {
+    "libro": "libro2",
+    "pagina": 161
+   },
+   {
+    "libro": "libro2",
+    "pagina": 164
+   },
+   {
+    "libro": "libro2",
+    "pagina": 168
+   }
+  ],
+  "preliminarDesde": 2006,
+  "nota": null
+ },
+ {
+  "id": "barrio-latino",
+  "nombre": "Barrio Latino",
+  "nombreCompleto": null,
+  "desde": 2003,
+  "hasta": 2005,
+  "anios": [
+   2003,
+   2005
+  ],
+  "decada": 2000,
+  "estilos": [
+   "Afro Rock - Rock Latino",
+   "Salsa Rock"
+  ],
+  "formaciones": [
+   {
+    "desde": 2003,
+    "hasta": 2003,
+    "integrantes": [
+     "eduardo-miflin-ferreyra",
+     "sebastian-chatran-mazzoni",
+     "daniel-chabon-diaz",
+     "franco-aguilera"
+    ]
+   },
+   {
+    "desde": 2005,
+    "hasta": 2005,
+    "integrantes": [
+     "eduardo-miflin-ferreyra",
+     "daniel-chabon-diaz"
+    ]
+   }
+  ],
+  "descripcion": "Rock latino de Miflín Ferreyra; uno de sus integrantes la definió, en broma, como «rock colombiano».",
+  "fotos": [],
+  "variantes": [],
+  "fuentes": [
+   {
+    "libro": "libro2",
+    "pagina": 161
+   },
+   {
+    "libro": "libro2",
+    "pagina": 167
+   }
+  ],
+  "preliminarDesde": null,
+  "nota": null
+ },
+ {
+  "id": "clemente-bizarro",
+  "nombre": "Clemente Bizarro",
+  "nombreCompleto": null,
+  "desde": 2003,
+  "hasta": 2005,
+  "anios": [
+   2003,
+   2004,
+   2005
+  ],
+  "decada": 2000,
+  "estilos": [
+   "Funk, hip hop, rock",
+   "Funky, el metal y el hip hop"
+  ],
+  "formaciones": [
+   {
+    "desde": 2003,
+    "hasta": 2005,
+    "integrantes": [
+     "pablo-pila-silva",
+     "ambrosio-canale",
+     "lucio-valetti",
+     "santiago-valetti"
+    ]
+   }
+  ],
+  "descripcion": "Funk, hip hop y rock. Ganó un Pre-Cosquín en la Vecinal Fénix y difundía su música con fanzine propio.",
+  "fotos": [],
+  "variantes": [],
+  "fuentes": [
+   {
+    "libro": "libro2",
+    "pagina": 161
+   },
+   {
+    "libro": "libro2",
+    "pagina": 165
+   },
+   {
+    "libro": "libro2",
+    "pagina": 168
+   }
+  ],
+  "preliminarDesde": null,
+  "nota": null
+ },
+ {
+  "id": "debut",
+  "nombre": "Debut",
+  "nombreCompleto": null,
+  "desde": 2003,
+  "hasta": 2003,
+  "anios": [
+   2003
+  ],
+  "decada": 2000,
+  "estilos": [
+   "Rock"
+  ],
+  "formaciones": [
+   {
+    "desde": 2003,
+    "hasta": 2003,
+    "integrantes": [
+     "freddy-gigena",
+     "pablo-gil",
+     "claudio-masiero",
+     "pablo-tobarez"
+    ]
+   }
+  ],
+  "descripcion": null,
+  "fotos": [],
+  "variantes": [],
+  "fuentes": [
+   {
+    "libro": "libro2",
+    "pagina": 162
+   }
+  ],
+  "preliminarDesde": null,
+  "nota": null
+ },
+ {
+  "id": "krystallos",
+  "nombre": "Krystallos",
+  "nombreCompleto": null,
+  "desde": 2003,
+  "hasta": 2005,
+  "anios": [
+   2003,
+   2004,
+   2005
+  ],
+  "decada": 2000,
+  "estilos": [
+   "Heavy Metal"
+  ],
+  "formaciones": [
+   {
+    "desde": 2003,
+    "hasta": 2003,
+    "integrantes": [
+     "carla-giorgis",
+     "marisa-coyos",
+     "elisabeth-arguello",
+     "sofia-toro",
+     "ariadna-pomini"
+    ]
+   },
+   {
+    "desde": 2004,
+    "hasta": 2005,
+    "integrantes": [
+     "marisa-coyos",
+     "elisabeth-arguello",
+     "sofia-toro",
+     "ariadna-pomini"
+    ]
+   }
+  ],
+  "descripcion": null,
+  "fotos": [],
+  "variantes": [],
+  "fuentes": [
+   {
+    "libro": "libro2",
+    "pagina": 160
+   },
+   {
+    "libro": "libro2",
+    "pagina": 163
+   },
+   {
+    "libro": "libro2",
+    "pagina": 167
+   }
+  ],
+  "preliminarDesde": null,
+  "nota": null
+ },
+ {
+  "id": "palangana",
+  "nombre": "Palangana",
+  "nombreCompleto": null,
+  "desde": 2003,
+  "hasta": 2004,
+  "anios": [
+   2003,
+   2004
+  ],
+  "decada": 2000,
+  "estilos": [
+   "Ska"
+  ],
+  "formaciones": [
+   {
+    "desde": 2003,
+    "hasta": 2004,
+    "integrantes": [
+     "jose-ivy-ivulich",
+     "julian-muzzolon",
+     "federico-muzzolon",
+     "agustin-carranza",
+     "pablo-schiffani"
+    ]
+   }
+  ],
+  "descripcion": null,
+  "fotos": [],
+  "variantes": [],
+  "fuentes": [
+   {
+    "libro": "libro2",
+    "pagina": 161
+   },
+   {
+    "libro": "libro2",
+    "pagina": 166
+   }
+  ],
+  "preliminarDesde": null,
+  "nota": null
+ },
+ {
+  "id": "quepachamama",
+  "nombre": "Quepachamama",
+  "nombreCompleto": null,
+  "desde": 2003,
+  "hasta": 2007,
+  "anios": [
+   2003,
+   2004,
+   2005,
+   2006,
+   2007
+  ],
+  "decada": 2000,
+  "estilos": [
+   "Ska-reggae-punk",
+   "Reggae, ska, punk",
+   "Reggae-ska-rock"
+  ],
+  "formaciones": [
+   {
+    "desde": 2003,
+    "hasta": 2003,
+    "integrantes": [
+     "leonardo-leo-riera",
+     "fernando-aguirre",
+     "matias-ameri",
+     "nahuel-munoz",
+     "natalia-lunardi"
+    ]
+   },
+   {
+    "desde": 2004,
+    "hasta": 2004,
+    "integrantes": [
+     "leonardo-leo-riera",
+     "fernando-aguirre",
+     "matias-ameri",
+     "nahuel-munoz",
+     "natalia-lunardi",
+     "federico-gamba",
+     "daniel-negro-mazzoni"
+    ]
+   },
+   {
+    "desde": 2005,
+    "hasta": 2006,
+    "integrantes": [
+     "leonardo-leo-riera",
+     "fernando-aguirre",
+     "nahuel-munoz",
+     "matias-serra",
+     "ale-serra",
+     "federico-gamba",
+     "jose-ivy-ivulich",
+     "sancho-otero-pizarro"
+    ]
+   },
+   {
+    "desde": 2007,
+    "hasta": 2007,
+    "integrantes": [
+     "juan-cruz-chispiro-canepa",
+     "fernando-aguirre",
+     "leonardo-leo-riera",
+     "romer-romero",
+     "nico-castro",
+     "nico-echenique"
+    ]
+   }
+  ],
+  "descripcion": "Ska, reggae y punk, con Natalia Lunardi en batería. Junto a Clemente Bizarro fue de las pocas bandas de los dos mil que se difundían con fanzine.",
+  "fotos": [],
+  "variantes": [],
+  "fuentes": [
+   {
+    "libro": "archivo3",
+    "pagina": null
+   },
+   {
+    "libro": "libro2",
+    "pagina": 161
+   },
+   {
+    "libro": "libro2",
+    "pagina": 165
+   },
+   {
+    "libro": "libro2",
+    "pagina": 168
+   }
+  ],
+  "preliminarDesde": 2006,
+  "nota": null
+ },
+ {
+  "id": "avida-dollars",
+  "nombre": "Avida Dollars",
+  "nombreCompleto": null,
+  "desde": 2004,
+  "hasta": 2005,
+  "anios": [
+   2004,
+   2005
+  ],
+  "decada": 2000,
+  "estilos": [
+   "Rock Electrónico"
+  ],
+  "formaciones": [
+   {
+    "desde": 2004,
+    "hasta": 2005,
+    "integrantes": [
+     "fede-carnero",
+     "damian-acevedo",
+     "mariana-barron"
+    ]
+   }
+  ],
+  "descripcion": null,
+  "fotos": [],
+  "variantes": [],
+  "fuentes": [
+   {
+    "libro": "libro2",
+    "pagina": 166
+   },
+   {
+    "libro": "libro2",
+    "pagina": 167
+   }
+  ],
+  "preliminarDesde": null,
+  "nota": null
+ },
+ {
+  "id": "exiliados-de-la-sociedad",
+  "nombre": "Exiliados de la Sociedad",
+  "nombreCompleto": null,
+  "desde": 2004,
+  "hasta": 2004,
+  "anios": [
+   2004
+  ],
+  "decada": 2000,
+  "estilos": [
+   "Punk"
+  ],
+  "formaciones": [
+   {
+    "desde": 2004,
+    "hasta": 2004,
+    "integrantes": [
+     "pablo-las-heras",
+     "juan-rossi",
+     "el-tanque-exiliados-de-la-sociedad",
+     "el-abuelo-exiliados-de-la-sociedad",
+     "mariano-donadio"
+    ]
+   }
+  ],
+  "descripcion": null,
+  "fotos": [],
+  "variantes": [],
+  "fuentes": [
+   {
+    "libro": "libro2",
+    "pagina": 164
+   }
+  ],
+  "preliminarDesde": null,
+  "nota": null
+ },
+ {
+  "id": "film",
+  "nombre": "Film",
+  "nombreCompleto": null,
+  "desde": 2004,
+  "hasta": 2007,
+  "anios": [
+   2004,
+   2005,
+   2007
+  ],
+  "decada": 2000,
+  "estilos": [
+   "Alternativo",
+   "Rock Alternativo"
+  ],
+  "formaciones": [
+   {
+    "desde": 2004,
+    "hasta": 2004,
+    "integrantes": [
+     "luciano-altamirano",
+     "andres-perez",
+     "agustin-ottoneli",
+     "juanma-landa"
+    ]
+   },
+   {
+    "desde": 2005,
+    "hasta": 2005,
+    "integrantes": [
+     "luciano-altamirano",
+     "andres-perez",
+     "agustin-ottoneli",
+     "juanma-landa",
+     "paulo-duelli",
+     "marcos-gaumet"
+    ]
+   },
+   {
+    "desde": 2007,
+    "hasta": 2007,
+    "integrantes": [
+     "luciano-altamirano",
+     "andres-perez",
+     "agustin-ottoneli",
+     "juan-jaime",
+     "paulo-duelli",
+     "marcos-gaumet"
+    ]
+   }
+  ],
+  "descripcion": null,
+  "fotos": [],
+  "variantes": [],
+  "fuentes": [
+   {
+    "libro": "archivo3",
+    "pagina": null
+   },
+   {
+    "libro": "libro2",
+    "pagina": 163
+   },
+   {
+    "libro": "libro2",
+    "pagina": 166
+   }
+  ],
+  "preliminarDesde": 2006,
+  "nota": null
+ },
+ {
+  "id": "laudanos",
+  "nombre": "Laudanos",
+  "nombreCompleto": null,
+  "desde": 2004,
+  "hasta": 2005,
+  "anios": [
+   2004,
+   2005
+  ],
+  "decada": 2000,
+  "estilos": [
+   "Psico Rock",
+   "Funk-Psico- Rock"
+  ],
+  "formaciones": [
+   {
+    "desde": 2004,
+    "hasta": 2005,
+    "integrantes": [
+     "walter-duarte",
+     "mariano-villegas",
+     "sebastian-chatran-mazzoni",
+     "pablo-alturria"
+    ]
+   }
+  ],
+  "descripcion": "Continuación de El Error con Chatrán Mazzoni en batería.",
+  "fotos": [],
+  "variantes": [],
+  "fuentes": [
+   {
+    "libro": "libro2",
+    "pagina": 164
+   },
+   {
+    "libro": "libro2",
+    "pagina": 167
+   }
+  ],
+  "preliminarDesde": null,
+  "nota": null
+ },
+ {
+  "id": "sobako",
+  "nombre": "Sobako",
+  "nombreCompleto": null,
+  "desde": 2004,
+  "hasta": 2005,
+  "anios": [
+   2004,
+   2005
+  ],
+  "decada": 2000,
+  "estilos": [
+   "Rock Fusión"
+  ],
+  "formaciones": [
+   {
+    "desde": 2004,
+    "hasta": 2004,
+    "integrantes": [
+     "mauro-zucatzky",
+     "ali-molina",
+     "gustavo-omixolo",
+     "julio-prados"
+    ]
+   },
+   {
+    "desde": 2005,
+    "hasta": 2005,
+    "integrantes": [
+     "mauro-zucatzky",
+     "ali-molina",
+     "adan-zabala",
+     "geronimo-arena",
+     "gerardo-zabala"
+    ]
+   }
+  ],
+  "descripcion": null,
+  "fotos": [],
+  "variantes": [],
+  "fuentes": [
+   {
+    "libro": "libro2",
+    "pagina": 165
+   },
+   {
+    "libro": "libro2",
+    "pagina": 167
+   }
+  ],
+  "preliminarDesde": null,
+  "nota": null
+ },
+ {
+  "id": "borachos",
+  "nombre": "Borachos",
+  "nombreCompleto": null,
+  "desde": 2005,
+  "hasta": 2005,
+  "anios": [
+   2005
+  ],
+  "decada": 2000,
+  "estilos": [
+   "Rock - Funk Rock"
+  ],
+  "formaciones": [
+   {
+    "desde": 2005,
+    "hasta": 2005,
+    "integrantes": [
+     "mario-perez",
+     "santiago-valetti",
+     "bruno-valetti",
+     "julian-muzzolon"
+    ]
+   }
+  ],
+  "descripcion": null,
+  "fotos": [],
+  "variantes": [],
+  "fuentes": [
+   {
+    "libro": "libro2",
+    "pagina": 168
+   }
+  ],
+  "preliminarDesde": null,
+  "nota": null
+ },
+ {
+  "id": "el-karma",
+  "nombre": "El Karma",
+  "nombreCompleto": null,
+  "desde": 2005,
+  "hasta": 2006,
+  "anios": [
+   2005,
+   2006
+  ],
+  "decada": 2000,
+  "estilos": [
+   "Rock"
+  ],
+  "formaciones": [
+   {
+    "desde": 2005,
+    "hasta": 2006,
+    "integrantes": [
+     "marcelo-lucero",
+     "coco-puebla",
+     "benjamin-chilano",
+     "jeremias-gutierrez"
+    ]
+   }
+  ],
+  "descripcion": null,
+  "fotos": [],
+  "variantes": [],
+  "fuentes": [
+   {
+    "libro": "archivo3",
+    "pagina": null
+   },
+   {
+    "libro": "libro2",
+    "pagina": 167
+   }
+  ],
+  "preliminarDesde": 2006,
+  "nota": null
+ },
+ {
+  "id": "kingston-jam",
+  "nombre": "Kingston Jam",
+  "nombreCompleto": null,
+  "desde": 2005,
+  "hasta": 2026,
+  "anios": [
+   2005,
+   2006,
+   2011,
+   2012,
+   2013,
+   2014,
+   2015,
+   2016,
+   2017,
+   2018,
+   2019,
+   2020,
+   2021,
+   2022,
+   2023,
+   2024,
+   2025,
+   2026
+  ],
+  "decada": 2000,
+  "estilos": [
+   "Ska-reggae-rock latino",
+   "Ska-reggae"
+  ],
+  "formaciones": [
+   {
+    "desde": 2005,
+    "hasta": 2005,
+    "integrantes": [
+     "julian-wagner",
+     "nene-magnani",
+     "orgia-esmael",
+     "carla-giorgis",
+     "gringo-kingston-jam",
+     "rastaman-kingston-jam",
+     "facundo-eugenio-chichon"
+    ]
+   },
+   {
+    "desde": 2006,
+    "hasta": 2006,
+    "integrantes": [
+     "nene-magnani",
+     "orgia-esmael",
+     "gringo-kingston-jam",
+     "rasta-kingston-jam",
+     "britty-dominguez",
+     "carla-giorgis",
+     "julian-wagner",
+     "vanina-palardi",
+     "chico-mendez-kingston-jam",
+     "maria-eugenia-savini",
+     "pecho-kingston-jam",
+     "pop-korn-kingston-jam",
+     "chelo-sosa-kingston-jam",
+     "sebastian-chatran-mazzoni",
+     "manuel-rodriguez"
+    ]
+   },
+   {
+    "desde": 2011,
+    "hasta": 2012,
+    "integrantes": [
+     "julian-wagner",
+     "orgia-esmael",
+     "nahuel-munoz",
+     "pipa-kingston-jam",
+     "daniel-romero",
+     "daniel-vergara",
+     "juan-cruz-chispiro-canepa",
+     "matias-serra"
+    ]
+   },
+   {
+    "desde": 2013,
+    "hasta": 2026,
+    "integrantes": [
+     "julian-wagner",
+     "orgia-esmael",
+     "nahuel-munoz"
+    ]
+   }
+  ],
+  "descripcion": "Más un colectivo de zapadas que una banda: punk, reggae y ska con integrantes de Dominó.",
+  "fotos": [],
+  "variantes": [],
+  "fuentes": [
+   {
+    "libro": "archivo3",
+    "pagina": null
+   },
+   {
+    "libro": "libro2",
+    "pagina": 168
+   }
+  ],
+  "preliminarDesde": 2006,
+  "nota": null
+ },
+ {
+  "id": "los-hijos-de-la-offelia",
+  "nombre": "Los Hijos de la Offelia",
+  "nombreCompleto": null,
+  "desde": 2005,
+  "hasta": 2005,
+  "anios": [
+   2005
+  ],
+  "decada": 2000,
+  "estilos": [
+   "Punk Rock"
+  ],
+  "formaciones": [
+   {
+    "desde": 2005,
+    "hasta": 2005,
+    "integrantes": [
+     "marcelo-los-hijos-de-la-offelia",
+     "jorge-munoz",
+     "daro-los-hijos-de-la-offelia"
+    ]
+   }
+  ],
+  "descripcion": null,
+  "fotos": [],
+  "variantes": [],
+  "fuentes": [
+   {
+    "libro": "libro2",
+    "pagina": 168
+   }
+  ],
+  "preliminarDesde": null,
+  "nota": null
+ },
+ {
+  "id": "reactivos",
+  "nombre": "Reactivos",
+  "nombreCompleto": null,
+  "desde": 2005,
+  "hasta": 2005,
+  "anios": [
+   2005
+  ],
+  "decada": 2000,
+  "estilos": [
+   "Hip-Hop"
+  ],
+  "formaciones": [
+   {
+    "desde": 2005,
+    "hasta": 2005,
+    "integrantes": [
+     "walter-negro-coria",
+     "gonzalo-echevarria"
+    ]
+   }
+  ],
+  "descripcion": null,
+  "fotos": [],
+  "variantes": [],
+  "fuentes": [
+   {
+    "libro": "libro2",
+    "pagina": 168
+   }
+  ],
+  "preliminarDesde": null,
+  "nota": null
+ },
+ {
+  "id": "rey-garufa-bondi-filipino",
+  "nombre": "Rey Garufa (Bondi Filipino)",
+  "nombreCompleto": null,
+  "desde": 2005,
+  "hasta": 2005,
+  "anios": [
+   2005
+  ],
+  "decada": 2000,
+  "estilos": [
+   "Rock Fusión"
+  ],
+  "formaciones": [
+   {
+    "desde": 2005,
+    "hasta": 2005,
+    "integrantes": [
+     "gabriel-ashworth",
+     "carlos-chiotta",
+     "leandro-pereyra",
+     "matias-giuliani"
+    ]
+   }
+  ],
+  "descripcion": null,
+  "fotos": [],
+  "variantes": [],
+  "fuentes": [
+   {
+    "libro": "libro2",
+    "pagina": 166
+   }
+  ],
+  "preliminarDesde": null,
+  "nota": null
+ },
+ {
+  "id": "rolando-liyos",
+  "nombre": "Rolando Liyos",
+  "nombreCompleto": null,
+  "desde": 2005,
+  "hasta": 2012,
+  "anios": [
+   2005,
+   2006,
+   2007,
+   2008,
+   2009,
+   2010,
+   2011,
+   2012
+  ],
+  "decada": 2000,
+  "estilos": [
+   "Rock progresivo"
+  ],
+  "formaciones": [
+   {
+    "desde": 2005,
+    "hasta": 2012,
+    "integrantes": [
+     "nahuel-munoz",
+     "matias-serra",
+     "ale-serra"
+    ]
+   }
+  ],
+  "descripcion": null,
+  "fotos": [],
+  "variantes": [],
+  "fuentes": [
+   {
+    "libro": "archivo3",
+    "pagina": null
+   },
+   {
+    "libro": "libro2",
+    "pagina": 168
+   }
+  ],
+  "preliminarDesde": 2006,
+  "nota": null
+ },
+ {
+  "id": "70-balcones",
+  "nombre": "70 Balcones",
+  "nombreCompleto": null,
+  "desde": 2006,
+  "hasta": 2012,
+  "anios": [
+   2006,
+   2007,
+   2008,
+   2009,
+   2010,
+   2011,
+   2012
+  ],
+  "decada": 2000,
+  "estilos": [
+   "Rock",
+   "Solista"
+  ],
+  "formaciones": [
+   {
+    "desde": 2006,
+    "hasta": 2006,
+    "integrantes": [
+     "santiago-valetti",
+     "bruno-valetti"
+    ]
+   },
+   {
+    "desde": 2007,
+    "hasta": 2012,
+    "integrantes": [
+     "matias-serra",
+     "bruno-valetti",
+     "santiago-valetti"
+    ]
+   }
+  ],
+  "descripcion": null,
+  "fotos": [],
+  "variantes": [
+   "70 Balcones (Solista)"
+  ],
+  "fuentes": [
+   {
+    "libro": "archivo3",
+    "pagina": null
+   }
+  ],
+  "preliminarDesde": 2006,
+  "nota": null
+ },
+ {
+  "id": "brussell",
+  "nombre": "Brussell",
+  "nombreCompleto": null,
+  "desde": 2006,
+  "hasta": 2006,
+  "anios": [
+   2006
+  ],
+  "decada": 2000,
+  "estilos": [
+   "Covers rock internacional (hard rock)"
+  ],
+  "formaciones": [
+   {
+    "desde": 2006,
+    "hasta": 2006,
+    "integrantes": [
+     "axel-moriena",
+     "bruno-aguirre-volonte",
+     "gaspar-carezzana",
+     "mauro-belotti"
+    ]
+   }
+  ],
+  "descripcion": null,
+  "fotos": [],
+  "variantes": [
+   "\"Brussell\""
+  ],
+  "fuentes": [
+   {
+    "libro": "archivo3",
+    "pagina": null
+   }
+  ],
+  "preliminarDesde": 2006,
+  "nota": null
+ },
+ {
+  "id": "dc",
+  "nombre": "DC",
+  "nombreCompleto": null,
+  "desde": 2006,
+  "hasta": 2006,
+  "anios": [
+   2006
+  ],
+  "decada": 2000,
+  "estilos": [
+   "Solista"
+  ],
+  "formaciones": [
+   {
+    "desde": 2006,
+    "hasta": 2006,
+    "integrantes": [
+     "dario-cuello"
+    ]
+   }
+  ],
+  "descripcion": null,
+  "fotos": [],
+  "variantes": [],
+  "fuentes": [
+   {
+    "libro": "archivo3",
+    "pagina": null
+   }
+  ],
+  "preliminarDesde": 2006,
+  "nota": null
+ },
+ {
+  "id": "los-ex",
+  "nombre": "Los Ex",
+  "nombreCompleto": null,
+  "desde": 2006,
+  "hasta": 2007,
+  "anios": [
+   2006,
+   2007
+  ],
+  "decada": 2000,
+  "estilos": [
+   "Rock y Pop"
+  ],
+  "formaciones": [
+   {
+    "desde": 2006,
+    "hasta": 2007,
+    "integrantes": [
+     "maxi-lucero",
+     "jose-pasqualoni",
+     "eduardo-pinto",
+     "pablo-demergasso",
+     "arandela-los-ex"
+    ]
+   }
+  ],
+  "descripcion": null,
+  "fotos": [],
+  "variantes": [],
+  "fuentes": [
+   {
+    "libro": "archivo3",
+    "pagina": null
+   }
+  ],
+  "preliminarDesde": 2006,
+  "nota": null
+ },
+ {
+  "id": "metanomia",
+  "nombre": "Metanomia",
+  "nombreCompleto": null,
+  "desde": 2006,
+  "hasta": 2007,
+  "anios": [
+   2006,
+   2007
+  ],
+  "decada": 2000,
+  "estilos": [
+   "Jazz, funk, metal"
+  ],
+  "formaciones": [
+   {
+    "desde": 2006,
+    "hasta": 2007,
+    "integrantes": [
+     "jose-hernandez",
+     "santiago-oga",
+     "esteban-favaro",
+     "agustin-romanelli"
+    ]
+   }
+  ],
+  "descripcion": null,
+  "fotos": [],
+  "variantes": [],
+  "fuentes": [
+   {
+    "libro": "archivo3",
+    "pagina": null
+   }
+  ],
+  "preliminarDesde": 2006,
+  "nota": null
+ },
+ {
+  "id": "tiembla-delirio-orquesta",
+  "nombre": "Tiembla Delirio Orquesta",
+  "nombreCompleto": null,
+  "desde": 2006,
+  "hasta": 2011,
+  "anios": [
+   2006,
+   2007,
+   2009,
+   2010,
+   2011
+  ],
+  "decada": 2000,
+  "estilos": [
+   "Ska, ska jamaiquino",
+   "Ska-ska jamaiquino"
+  ],
+  "formaciones": [
+   {
+    "desde": 2006,
+    "hasta": 2006,
+    "integrantes": [
+     "matias-serra",
+     "ale-serra",
+     "nahuel-munoz",
+     "sancho-otero-pizarro",
+     "jose-ivy-ivulich",
+     "santi-ivulich",
+     "matias-gomez",
+     "gaston-tiembla-delirio-orquesta",
+     "ali-tiembla-delirio-orquesta",
+     "iris-tiembla-delirio-orquesta"
+    ]
+   },
+   {
+    "desde": 2007,
+    "hasta": 2007,
+    "integrantes": [
+     "sancho-otero-pizarro",
+     "jose-ivy-ivulich",
+     "santi-ivulich",
+     "sebastian-chatran-mazzoni",
+     "matias-serra",
+     "ale-serra",
+     "nahuel-munoz",
+     "matias-gomez",
+     "gaston-tiembla-delirio-orquesta",
+     "ali-tiembla-delirio-orquesta",
+     "iris-tiembla-delirio-orquesta"
+    ]
+   },
+   {
+    "desde": 2009,
+    "hasta": 2011,
+    "integrantes": [
+     "sancho-otero-pizarro",
+     "jose-ivy-ivulich",
+     "santi-ivulich",
+     "sebastian-chatran-mazzoni"
+    ]
+   }
+  ],
+  "descripcion": null,
+  "fotos": [],
+  "variantes": [],
+  "fuentes": [
+   {
+    "libro": "archivo3",
+    "pagina": null
+   }
+  ],
+  "preliminarDesde": 2006,
+  "nota": null
+ },
+ {
+  "id": "destino-final",
+  "nombre": "Destino Final",
+  "nombreCompleto": null,
+  "desde": 2007,
+  "hasta": 2007,
+  "anios": [
+   2007
+  ],
+  "decada": 2000,
+  "estilos": [],
+  "formaciones": [
+   {
+    "desde": 2007,
+    "hasta": 2007,
+    "integrantes": []
+   }
+  ],
+  "descripcion": null,
+  "fotos": [],
+  "variantes": [],
+  "fuentes": [
+   {
+    "libro": "archivo3",
+    "pagina": null
+   }
+  ],
+  "preliminarDesde": 2006,
+  "nota": null
+ },
+ {
+  "id": "esfinge",
+  "nombre": "Esfinge",
+  "nombreCompleto": null,
+  "desde": 2007,
+  "hasta": 2007,
+  "anios": [
+   2007
+  ],
+  "decada": 2000,
+  "estilos": [],
+  "formaciones": [
+   {
+    "desde": 2007,
+    "hasta": 2007,
+    "integrantes": []
+   }
+  ],
+  "descripcion": null,
+  "fotos": [],
+  "variantes": [],
+  "fuentes": [
+   {
+    "libro": "archivo3",
+    "pagina": null
+   }
+  ],
+  "preliminarDesde": 2006,
+  "nota": null
+ },
+ {
+  "id": "komvulsiones",
+  "nombre": "Komvulsiones",
+  "nombreCompleto": null,
+  "desde": 2007,
+  "hasta": 2007,
+  "anios": [
+   2007
+  ],
+  "decada": 2000,
+  "estilos": [
+   "Punk"
+  ],
+  "formaciones": [
+   {
+    "desde": 2007,
+    "hasta": 2007,
+    "integrantes": []
+   }
+  ],
+  "descripcion": null,
+  "fotos": [],
+  "variantes": [],
+  "fuentes": [
+   {
+    "libro": "archivo3",
+    "pagina": null
+   }
+  ],
+  "preliminarDesde": 2006,
+  "nota": null
+ },
+ {
+  "id": "krash",
+  "nombre": "Krash",
+  "nombreCompleto": null,
+  "desde": 2007,
+  "hasta": 2007,
+  "anios": [
+   2007
+  ],
+  "decada": 2000,
+  "estilos": [
+   "Punk melódico"
+  ],
+  "formaciones": [
+   {
+    "desde": 2007,
+    "hasta": 2007,
+    "integrantes": []
+   }
+  ],
+  "descripcion": null,
+  "fotos": [],
+  "variantes": [],
+  "fuentes": [
+   {
+    "libro": "archivo3",
+    "pagina": null
+   }
+  ],
+  "preliminarDesde": 2006,
+  "nota": null
+ },
+ {
+  "id": "la-perra",
+  "nombre": "La Perra",
+  "nombreCompleto": null,
+  "desde": 2007,
+  "hasta": 2007,
+  "anios": [
+   2007
+  ],
+  "decada": 2000,
+  "estilos": [],
+  "formaciones": [
+   {
+    "desde": 2007,
+    "hasta": 2007,
+    "integrantes": [
+     "daniel-maglu-rosa",
+     "german-gringo-lescano",
+     "claudio-koki-rosa"
+    ]
+   }
+  ],
+  "descripcion": null,
+  "fotos": [],
+  "variantes": [],
+  "fuentes": [
+   {
+    "libro": "archivo3",
+    "pagina": null
+   }
+  ],
+  "preliminarDesde": 2006,
+  "nota": null
+ },
+ {
+  "id": "lalo-landa",
+  "nombre": "Lalo Landa",
+  "nombreCompleto": null,
+  "desde": 2007,
+  "hasta": 2010,
+  "anios": [
+   2007,
+   2008,
+   2009,
+   2010
+  ],
+  "decada": 2000,
+  "estilos": [
+   "Rock alternativo"
+  ],
+  "formaciones": [
+   {
+    "desde": 2007,
+    "hasta": 2007,
+    "integrantes": [
+     "marcos-salazar",
+     "emanuel-fanzini",
+     "juan-cruz-puglisi",
+     "damian-acevedo",
+     "mariano-morero",
+     "juanma-landa"
+    ]
+   },
+   {
+    "desde": 2008,
+    "hasta": 2008,
+    "integrantes": [
+     "marcos-salazar",
+     "emanuel-fanzini",
+     "juan-cruz-puglisi",
+     "mariano-morero",
+     "juanma-landa"
+    ]
+   },
+   {
+    "desde": 2009,
+    "hasta": 2009,
+    "integrantes": [
+     "marcos-salazar",
+     "emanuel-fanzini",
+     "juan-cruz-puglisi",
+     "damian-acevedo",
+     "mariano-morero",
+     "juanma-landa"
+    ]
+   },
+   {
+    "desde": 2010,
+    "hasta": 2010,
+    "integrantes": [
+     "emanuel-fanzini",
+     "juan-cruz-puglisi",
+     "juanma-landa",
+     "marcos-salazar",
+     "damian-acevedo"
+    ]
+   }
+  ],
+  "descripcion": null,
+  "fotos": [],
+  "variantes": [],
+  "fuentes": [
+   {
+    "libro": "archivo3",
+    "pagina": null
+   }
+  ],
+  "preliminarDesde": 2006,
+  "nota": null
+ },
+ {
+  "id": "lux-aeterna",
+  "nombre": "Lux Æterna",
+  "nombreCompleto": null,
+  "desde": 2007,
+  "hasta": 2007,
+  "anios": [
+   2007
+  ],
+  "decada": 2000,
+  "estilos": [
+   "Metal europeo, metal clásico y hard rock"
+  ],
+  "formaciones": [
+   {
+    "desde": 2007,
+    "hasta": 2007,
+    "integrantes": [
+     "demian-rittner",
+     "ariel-riccetti",
+     "franco-medici",
+     "nicolas-sabbatini",
+     "carlos-pattelani"
+    ]
+   }
+  ],
+  "descripcion": null,
+  "fotos": [],
+  "variantes": [],
+  "fuentes": [
+   {
+    "libro": "archivo3",
+    "pagina": null
+   }
+  ],
+  "preliminarDesde": 2006,
+  "nota": null
+ },
+ {
+  "id": "metropolis",
+  "nombre": "Metrópolis",
+  "nombreCompleto": null,
+  "desde": 2007,
+  "hasta": 2007,
+  "anios": [
+   2007
+  ],
+  "decada": 2000,
+  "estilos": [
+   "Blues rock"
+  ],
+  "formaciones": [
+   {
+    "desde": 2007,
+    "hasta": 2007,
+    "integrantes": []
+   }
+  ],
+  "descripcion": null,
+  "fotos": [],
+  "variantes": [],
+  "fuentes": [
+   {
+    "libro": "archivo3",
+    "pagina": null
+   }
+  ],
+  "preliminarDesde": 2006,
+  "nota": null
+ },
+ {
+  "id": "ojos-prestados",
+  "nombre": "Ojos Prestados",
+  "nombreCompleto": null,
+  "desde": 2007,
+  "hasta": 2007,
+  "anios": [
+   2007
+  ],
+  "decada": 2000,
+  "estilos": [],
+  "formaciones": [
+   {
+    "desde": 2007,
+    "hasta": 2007,
+    "integrantes": [
+     "marcelo-frankel",
+     "dorcas-flaco-stoll",
+     "martin-benitez",
+     "guillermo-yenaropulos"
+    ]
+   }
+  ],
+  "descripcion": null,
+  "fotos": [],
+  "variantes": [],
+  "fuentes": [
+   {
+    "libro": "archivo3",
+    "pagina": null
+   }
+  ],
+  "preliminarDesde": 2006,
+  "nota": null
+ },
+ {
+  "id": "babel",
+  "nombre": "Babel",
+  "nombreCompleto": null,
+  "desde": 2008,
+  "hasta": 2010,
+  "anios": [
+   2008,
+   2010
+  ],
+  "decada": 2000,
+  "estilos": [
+   "Pop- Rock"
+  ],
+  "formaciones": [
+   {
+    "desde": 2008,
+    "hasta": 2008,
+    "integrantes": [
+     "pablo-olmedo",
+     "leonardo-sanchez",
+     "nicolas-ricchi",
+     "marcelo-bonyuan",
+     "juanchi-giacobone"
+    ]
+   },
+   {
+    "desde": 2010,
+    "hasta": 2010,
+    "integrantes": [
+     "pablo-olmedo",
+     "leonardo-sanchez",
+     "nicolas-ricchi",
+     "marcelo-bonyuan",
+     "juanchi-giacobone"
+    ]
+   }
+  ],
+  "descripcion": null,
+  "fotos": [],
+  "variantes": [],
+  "fuentes": [
+   {
+    "libro": "archivo3",
+    "pagina": null
+   }
+  ],
+  "preliminarDesde": 2006,
+  "nota": null
+ },
+ {
+  "id": "hitokiri",
+  "nombre": "Hitokiri",
+  "nombreCompleto": null,
+  "desde": 2008,
+  "hasta": 2026,
+  "anios": [
+   2008,
+   2011,
+   2012,
+   2013,
+   2014,
+   2015,
+   2016,
+   2017,
+   2018,
+   2019,
+   2020,
+   2021,
+   2022,
+   2023,
+   2024,
+   2025,
+   2026
+  ],
+  "decada": 2000,
+  "estilos": [
+   "Rock Alternativo"
+  ],
+  "formaciones": [
+   {
+    "desde": 2008,
+    "hasta": 2008,
+    "integrantes": [
+     "juan-martin-sosa",
+     "jere-maza",
+     "ricky-molayoli",
+     "jonathan-oyola"
+    ]
+   },
+   {
+    "desde": 2011,
+    "hasta": 2011,
+    "integrantes": [
+     "juan-martin-sosa",
+     "facu-chichon-peluquero",
+     "lucas-irenne",
+     "jonathan-oyola",
+     "facu-gabosi"
+    ]
+   },
+   {
+    "desde": 2012,
+    "hasta": 2012,
+    "integrantes": [
+     "juan-martin-sosa",
+     "lucas-irenne",
+     "jonathan-oyola",
+     "facu-gabosi"
+    ]
+   },
+   {
+    "desde": 2013,
+    "hasta": 2026,
+    "integrantes": [
+     "juan-martin-sosa"
+    ]
+   }
+  ],
+  "descripcion": null,
+  "fotos": [],
+  "variantes": [],
+  "fuentes": [
+   {
+    "libro": "archivo3",
+    "pagina": null
+   }
+  ],
+  "preliminarDesde": 2006,
+  "nota": null
+ },
+ {
+  "id": "moreno",
+  "nombre": "Moreno",
+  "nombreCompleto": null,
+  "desde": 2008,
+  "hasta": 2026,
+  "anios": [
+   2008,
+   2009,
+   2010,
+   2011,
+   2012,
+   2013,
+   2014,
+   2015,
+   2016,
+   2017,
+   2018,
+   2019,
+   2020,
+   2021,
+   2022,
+   2023,
+   2024,
+   2025,
+   2026
+  ],
+  "decada": 2000,
+  "estilos": [
+   "Rock Stoner",
+   "Rock-Heavy-Blues",
+   "Rock-Blues-Metal"
+  ],
+  "formaciones": [
+   {
+    "desde": 2008,
+    "hasta": 2012,
+    "integrantes": [
+     "juan-martin-sosa",
+     "mariano-morero",
+     "emanuel-fanzini"
+    ]
+   },
+   {
+    "desde": 2013,
+    "hasta": 2026,
+    "integrantes": [
+     "juan-martin-sosa",
+     "mariano-morero"
+    ]
+   }
+  ],
+  "descripcion": null,
+  "fotos": [],
+  "variantes": [],
+  "fuentes": [
+   {
+    "libro": "archivo3",
+    "pagina": null
+   }
+  ],
+  "preliminarDesde": 2006,
+  "nota": null
+ },
+ {
+  "id": "beverly-marsh",
+  "nombre": "Beverly Marsh",
+  "nombreCompleto": null,
+  "desde": 2009,
+  "hasta": 2009,
+  "anios": [
+   2009
+  ],
+  "decada": 2000,
+  "estilos": [],
+  "formaciones": [],
+  "descripcion": null,
+  "fotos": [
+   {
+    "archivo": "img/bandas/beverly-marsh-2009.jpg",
+    "anio": 2009,
+    "pie": "2009.",
+    "ancho": 900,
+    "alto": 697
+   }
+  ],
+  "variantes": [],
+  "fuentes": [],
+  "preliminarDesde": 2009,
+  "nota": "Todavía no figura en el archivo. Se agregó a partir de una foto de 2009."
+ },
+ {
+  "id": "la-doble-problema",
+  "nombre": "La Doble Problema",
+  "nombreCompleto": null,
+  "desde": 2009,
+  "hasta": 2026,
+  "anios": [
+   2009,
+   2011,
+   2012,
+   2013,
+   2014,
+   2015,
+   2016,
+   2017,
+   2018,
+   2019,
+   2020,
+   2021,
+   2022,
+   2023,
+   2024,
+   2025,
+   2026
+  ],
+  "decada": 2000,
+  "estilos": [
+   "Blues"
+  ],
+  "formaciones": [
+   {
+    "desde": 2009,
+    "hasta": 2009,
+    "integrantes": [
+     "nahuel-munoz",
+     "orgia-esmael",
+     "nico-echenique",
+     "ezequiel-coco",
+     "diego-gringo-garcia"
+    ]
+   },
+   {
+    "desde": 2011,
+    "hasta": 2012,
+    "integrantes": [
+     "nahuel-munoz",
+     "orgia-esmael",
+     "ezequiel-coco",
+     "diego-gringo-garcia"
+    ]
+   },
+   {
+    "desde": 2013,
+    "hasta": 2026,
+    "integrantes": [
+     "nahuel-munoz",
+     "orgia-esmael"
+    ]
+   }
+  ],
+  "descripcion": null,
+  "fotos": [],
+  "variantes": [],
+  "fuentes": [
+   {
+    "libro": "archivo3",
+    "pagina": null
+   }
+  ],
+  "preliminarDesde": 2006,
+  "nota": null
+ },
+ {
+  "id": "la-sucia-perra",
+  "nombre": "La Sucia Perra",
+  "nombreCompleto": null,
+  "desde": 2009,
+  "hasta": 2009,
+  "anios": [
+   2009
+  ],
+  "decada": 2000,
+  "estilos": [
+   "Rock"
+  ],
+  "formaciones": [
+   {
+    "desde": 2009,
+    "hasta": 2009,
+    "integrantes": []
+   }
+  ],
+  "descripcion": null,
+  "fotos": [],
+  "variantes": [],
+  "fuentes": [
+   {
+    "libro": "archivo3",
+    "pagina": null
+   }
+  ],
+  "preliminarDesde": 2006,
+  "nota": null
+ },
+ {
+  "id": "lps",
+  "nombre": "LPS",
+  "nombreCompleto": null,
+  "desde": 2010,
+  "hasta": 2012,
+  "anios": [
+   2010,
+   2011,
+   2012
+  ],
+  "decada": 2010,
+  "estilos": [
+   "Pop Noise"
+  ],
+  "formaciones": [
+   {
+    "desde": 2010,
+    "hasta": 2010,
+    "integrantes": [
+     "andres-perez",
+     "pablo-alturria",
+     "fede-carnero",
+     "pedro-hildmann",
+     "luciano-altamirano"
+    ]
+   },
+   {
+    "desde": 2011,
+    "hasta": 2012,
+    "integrantes": [
+     "andres-perez",
+     "fede-carnero",
+     "pedro-hildmann",
+     "luciano-altamirano"
+    ]
+   }
+  ],
+  "descripcion": null,
+  "fotos": [],
+  "variantes": [],
+  "fuentes": [
+   {
+    "libro": "archivo3",
+    "pagina": null
+   }
+  ],
+  "preliminarDesde": 2006,
+  "nota": null
+ },
+ {
+  "id": "metropolis-blues-band",
+  "nombre": "Metrópolis Blues Band",
+  "nombreCompleto": null,
+  "desde": 2010,
+  "hasta": 2026,
+  "anios": [
+   2010,
+   2011,
+   2012,
+   2013,
+   2014,
+   2015,
+   2016,
+   2017,
+   2018,
+   2019,
+   2020,
+   2021,
+   2022,
+   2023,
+   2024,
+   2025,
+   2026
+  ],
+  "decada": 2010,
+  "estilos": [
+   "Blues"
+  ],
+  "formaciones": [
+   {
+    "desde": 2010,
+    "hasta": 2026,
+    "integrantes": []
+   }
+  ],
+  "descripcion": null,
+  "fotos": [],
+  "variantes": [],
+  "fuentes": [
+   {
+    "libro": "archivo3",
+    "pagina": null
+   }
+  ],
+  "preliminarDesde": 2006,
+  "nota": null
+ },
+ {
+  "id": "nimbus",
+  "nombre": "Nimbus",
+  "nombreCompleto": null,
+  "desde": 2010,
+  "hasta": 2010,
+  "anios": [
+   2010
+  ],
+  "decada": 2010,
+  "estilos": [],
+  "formaciones": [
+   {
+    "desde": 2010,
+    "hasta": 2010,
+    "integrantes": []
+   }
+  ],
+  "descripcion": null,
+  "fotos": [],
+  "variantes": [],
+  "fuentes": [
+   {
+    "libro": "archivo3",
+    "pagina": null
+   }
+  ],
+  "preliminarDesde": 2006,
+  "nota": null
+ },
+ {
+  "id": "vehemencia",
+  "nombre": "Vehemencia",
+  "nombreCompleto": null,
+  "desde": 2010,
+  "hasta": 2010,
+  "anios": [
+   2010
+  ],
+  "decada": 2010,
+  "estilos": [],
+  "formaciones": [
+   {
+    "desde": 2010,
+    "hasta": 2010,
+    "integrantes": []
+   }
+  ],
+  "descripcion": null,
+  "fotos": [],
+  "variantes": [],
+  "fuentes": [
+   {
+    "libro": "archivo3",
+    "pagina": null
+   }
+  ],
+  "preliminarDesde": 2006,
+  "nota": null
+ },
+ {
+  "id": "aguilas",
+  "nombre": "Águilas",
+  "nombreCompleto": null,
+  "desde": 2010,
+  "hasta": 2012,
+  "anios": [
+   2010,
+   2011,
+   2012
+  ],
+  "decada": 2010,
+  "estilos": [
+   "Rock beach"
+  ],
+  "formaciones": [
+   {
+    "desde": 2010,
+    "hasta": 2012,
+    "integrantes": [
+     "luciano-olaizola-pouler",
+     "pablo-aluen",
+     "agustin-romanelli"
+    ]
+   }
+  ],
+  "descripcion": null,
+  "fotos": [],
+  "variantes": [],
+  "fuentes": [
+   {
+    "libro": "archivo3",
+    "pagina": null
+   }
+  ],
+  "preliminarDesde": 2006,
+  "nota": null
+ },
+ {
+  "id": "lotus-jem",
+  "nombre": "Lotus Jem",
+  "nombreCompleto": null,
+  "desde": 2011,
+  "hasta": 2026,
+  "anios": [
+   2011,
+   2012,
+   2013,
+   2014,
+   2015,
+   2016,
+   2017,
+   2018,
+   2019,
+   2020,
+   2021,
+   2022,
+   2023,
+   2024,
+   2025,
+   2026
+  ],
+  "decada": 2010,
+  "estilos": [
+   "Funk"
+  ],
+  "formaciones": [
+   {
+    "desde": 2011,
+    "hasta": 2026,
+    "integrantes": []
+   }
+  ],
+  "descripcion": null,
+  "fotos": [],
+  "variantes": [],
+  "fuentes": [
+   {
+    "libro": "archivo3",
+    "pagina": null
+   }
+  ],
+  "preliminarDesde": 2006,
+  "nota": null
+ },
+ {
+  "id": "nicaragua-en-llamas",
+  "nombre": "Nicaragua en Llamas",
+  "nombreCompleto": null,
+  "desde": 2011,
+  "hasta": 2011,
+  "anios": [
+   2011
+  ],
+  "decada": 2010,
+  "estilos": [],
+  "formaciones": [
+   {
+    "desde": 2011,
+    "hasta": 2011,
+    "integrantes": []
+   }
+  ],
+  "descripcion": null,
+  "fotos": [],
+  "variantes": [],
+  "fuentes": [
+   {
+    "libro": "archivo3",
+    "pagina": null
+   }
+  ],
+  "preliminarDesde": 2006,
+  "nota": null
+ },
+ {
+  "id": "punto-aparte",
+  "nombre": "Punto Aparte",
+  "nombreCompleto": null,
+  "desde": 2011,
+  "hasta": 2011,
+  "anios": [
+   2011
+  ],
+  "decada": 2010,
+  "estilos": [
+   "Rock fusión"
+  ],
+  "formaciones": [
+   {
+    "desde": 2011,
+    "hasta": 2011,
+    "integrantes": [
+     "federico-quiroga",
+     "andres-cabarero",
+     "francisco-mansilla",
+     "giuliano-capellini",
+     "juan-pablo-reviglio",
+     "icaro-della-mea",
+     "francisco-liboa"
+    ]
+   }
+  ],
+  "descripcion": null,
+  "fotos": [],
+  "variantes": [],
+  "fuentes": [
+   {
+    "libro": "archivo3",
+    "pagina": null
+   }
+  ],
+  "preliminarDesde": 2006,
+  "nota": null
+ },
+ {
+  "id": "todo-picado",
+  "nombre": "Todo Picado",
+  "nombreCompleto": null,
+  "desde": 2011,
+  "hasta": 2011,
+  "anios": [
+   2011
+  ],
+  "decada": 2010,
+  "estilos": [],
+  "formaciones": [
+   {
+    "desde": 2011,
+    "hasta": 2011,
+    "integrantes": [
+     "juan-rayson",
+     "franco-ricciardi",
+     "matias-ponce-de-leon",
+     "juan-ribolsi",
+     "luciano-gentile"
+    ]
+   }
+  ],
+  "descripcion": null,
+  "fotos": [],
+  "variantes": [],
+  "fuentes": [
+   {
+    "libro": "archivo3",
+    "pagina": null
+   }
+  ],
+  "preliminarDesde": 2006,
+  "nota": null
+ },
+ {
+  "id": "amerindias",
+  "nombre": "Amerindias",
+  "nombreCompleto": null,
+  "desde": 2012,
+  "hasta": 2018,
+  "anios": [
+   2012,
+   2013,
+   2014,
+   2015,
+   2016,
+   2017,
+   2018
+  ],
+  "decada": 2010,
+  "estilos": [
+   "Reggae-dub-ska-rock"
+  ],
+  "formaciones": [
+   {
+    "desde": 2012,
+    "hasta": 2018,
+    "integrantes": [
+     "bruno-volonte",
+     "matias-ponce-de-leon",
+     "fernando-aguirre"
+    ]
+   }
+  ],
+  "descripcion": null,
+  "fotos": [],
+  "variantes": [],
+  "fuentes": [
+   {
+    "libro": "archivo3",
+    "pagina": null
+   }
+  ],
+  "preliminarDesde": 2006,
+  "nota": null
+ },
+ {
+  "id": "antenas",
+  "nombre": "Antenas",
+  "nombreCompleto": null,
+  "desde": 2012,
+  "hasta": 2012,
+  "anios": [
+   2012
+  ],
+  "decada": 2010,
+  "estilos": [],
+  "formaciones": [],
+  "descripcion": null,
+  "fotos": [
+   {
+    "archivo": "img/bandas/antenas-2012.jpg",
+    "anio": 2012,
+    "pie": "2012.",
+    "ancho": 900,
+    "alto": 610
+   }
+  ],
+  "variantes": [],
+  "fuentes": [],
+  "preliminarDesde": 2012,
+  "nota": "Todavía no figura en el archivo. Se agregó a partir de una foto de 2012."
+ },
+ {
+  "id": "astaroth",
+  "nombre": "Astaroth",
+  "nombreCompleto": null,
+  "desde": 2012,
+  "hasta": 2012,
+  "anios": [
+   2012
+  ],
+  "decada": 2010,
+  "estilos": [],
+  "formaciones": [
+   {
+    "desde": 2012,
+    "hasta": 2012,
+    "integrantes": []
+   }
+  ],
+  "descripcion": null,
+  "fotos": [],
+  "variantes": [],
+  "fuentes": [
+   {
+    "libro": "archivo3",
+    "pagina": null
+   }
+  ],
+  "preliminarDesde": 2006,
+  "nota": null
+ },
+ {
+  "id": "eduardo-eduardos",
+  "nombre": "Eduardo Eduardos",
+  "nombreCompleto": null,
+  "desde": 2012,
+  "hasta": 2012,
+  "anios": [
+   2012
+  ],
+  "decada": 2010,
+  "estilos": [
+   "Solista"
+  ],
+  "formaciones": [
+   {
+    "desde": 2012,
+    "hasta": 2012,
+    "integrantes": [
+     "eduardo-pinto"
+    ]
+   }
+  ],
+  "descripcion": null,
+  "fotos": [],
+  "variantes": [],
+  "fuentes": [
+   {
+    "libro": "archivo3",
+    "pagina": null
+   }
+  ],
+  "preliminarDesde": 2006,
+  "nota": null
+ },
+ {
+  "id": "grima",
+  "nombre": "Grima",
+  "nombreCompleto": null,
+  "desde": 2012,
+  "hasta": 2012,
+  "anios": [
+   2012
+  ],
+  "decada": 2010,
+  "estilos": [],
+  "formaciones": [
+   {
+    "desde": 2012,
+    "hasta": 2012,
+    "integrantes": []
+   }
+  ],
+  "descripcion": null,
+  "fotos": [],
+  "variantes": [],
+  "fuentes": [
+   {
+    "libro": "archivo3",
+    "pagina": null
+   }
+  ],
+  "preliminarDesde": 2006,
+  "nota": null
+ },
+ {
+  "id": "kawsay",
+  "nombre": "Kawsay",
+  "nombreCompleto": null,
+  "desde": 2012,
+  "hasta": 2012,
+  "anios": [
+   2012
+  ],
+  "decada": 2010,
+  "estilos": [],
+  "formaciones": [
+   {
+    "desde": 2012,
+    "hasta": 2012,
+    "integrantes": []
+   }
+  ],
+  "descripcion": null,
+  "fotos": [],
+  "variantes": [],
+  "fuentes": [
+   {
+    "libro": "archivo3",
+    "pagina": null
+   }
+  ],
+  "preliminarDesde": 2006,
+  "nota": null
+ },
+ {
+  "id": "ticket",
+  "nombre": "Ticket",
+  "nombreCompleto": null,
+  "desde": 2012,
+  "hasta": 2012,
+  "anios": [
+   2012
+  ],
+  "decada": 2010,
+  "estilos": [],
+  "formaciones": [
+   {
+    "desde": 2012,
+    "hasta": 2012,
+    "integrantes": [
+     "demian-rittner"
+    ]
+   }
+  ],
+  "descripcion": null,
+  "fotos": [],
+  "variantes": [],
+  "fuentes": [
+   {
+    "libro": "archivo3",
+    "pagina": null
+   }
+  ],
+  "preliminarDesde": 2006,
+  "nota": null
+ },
+ {
+  "id": "hiedra",
+  "nombre": "Hiedra",
+  "nombreCompleto": null,
+  "desde": 2017,
+  "hasta": 2019,
+  "anios": [
+   2017,
+   2018,
+   2019
+  ],
+  "decada": 2010,
+  "estilos": [
+   "Rock"
+  ],
+  "formaciones": [
+   {
+    "desde": 2017,
+    "hasta": 2019,
+    "integrantes": [
+     "diego-oyola",
+     "mariano-oyola",
+     "juan-cruz-palma-dutto"
+    ]
+   }
+  ],
+  "descripcion": null,
+  "fotos": [],
+  "variantes": [],
+  "fuentes": [
+   {
+    "libro": "archivo3",
+    "pagina": null
+   }
+  ],
+  "preliminarDesde": 2006,
+  "nota": null
+ },
+ {
+  "id": "moro-y-los-primos",
+  "nombre": "Moro y Los Primos",
+  "nombreCompleto": null,
+  "desde": 2020,
+  "hasta": 2026,
+  "anios": [
+   2020,
+   2021,
+   2022,
+   2023,
+   2024,
+   2025,
+   2026
+  ],
+  "decada": 2020,
+  "estilos": [
+   "Rock"
+  ],
+  "formaciones": [
+   {
+    "desde": 2020,
+    "hasta": 2026,
+    "integrantes": [
+     "mariano-morero",
+     "mariano-oyola",
+     "diego-oyola",
+     "juan-cruz-palma-dutto"
+    ]
+   }
+  ],
+  "descripcion": null,
+  "fotos": [],
+  "variantes": [],
+  "fuentes": [
+   {
+    "libro": "archivo3",
+    "pagina": null
+   }
+  ],
+  "preliminarDesde": 2006,
+  "nota": null
+ },
+ {
+  "id": "salas-velatorias",
+  "nombre": "Salas Velatorias",
+  "nombreCompleto": null,
+  "desde": 2020,
+  "hasta": 2026,
+  "anios": [
+   2020,
+   2021,
+   2022,
+   2023,
+   2024,
+   2025,
+   2026
+  ],
+  "decada": 2020,
+  "estilos": [
+   "Post Punk"
+  ],
+  "formaciones": [
+   {
+    "desde": 2020,
+    "hasta": 2026,
+    "integrantes": [
+     "federico-palacio",
+     "juan-venancio-marchio",
+     "inaki-arsaute",
+     "ramiro-montenegro",
+     "ernesto-santiago-bojanich-zahnd"
+    ]
+   }
+  ],
+  "descripcion": null,
+  "fotos": [],
+  "variantes": [],
+  "fuentes": [
+   {
+    "libro": "archivo3",
+    "pagina": null
+   }
+  ],
+  "preliminarDesde": 2006,
+  "nota": null
+ },
+ {
+  "id": "colera",
+  "nombre": "Cólera",
+  "nombreCompleto": null,
+  "desde": 2023,
+  "hasta": 2025,
+  "anios": [
+   2023,
+   2024,
+   2025
+  ],
+  "decada": 2020,
+  "estilos": [
+   "Rock Alternativo"
+  ],
+  "formaciones": [
+   {
+    "desde": 2023,
+    "hasta": 2025,
+    "integrantes": [
+     "baltazar-gomez",
+     "gabriel-tissera",
+     "juanse-cejas"
+    ]
+   }
+  ],
+  "descripcion": null,
+  "fotos": [],
+  "variantes": [],
+  "fuentes": [
+   {
+    "libro": "archivo3",
+    "pagina": null
+   }
+  ],
+  "preliminarDesde": 2006,
+  "nota": null
+ }
+]

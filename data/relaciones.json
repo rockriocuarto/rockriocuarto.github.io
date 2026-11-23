@@ -1,0 +1,104 @@
+[
+ {
+  "de": "the-demons",
+  "a": "expansion",
+  "tipo": "continuidad",
+  "nota": "Portela, Pérez y Aiello siguen juntos en Expansión."
+ },
+ {
+  "de": "trio-nessus",
+  "a": "profecia",
+  "tipo": "continuidad",
+  "nota": "Hugo Arias y Bustamante amplían el trío."
+ },
+ {
+  "de": "sol-de-papel",
+  "a": "huanaco-rock",
+  "tipo": "continuidad",
+  "nota": "Medina, Aguirre y Dávila viajan a Colombia, donde conocen a Claudia Prett."
+ },
+ {
+  "de": "huanaco-rock",
+  "a": "trama",
+  "tipo": "derivacion",
+  "nota": "Aguirre y Dávila se suman a Trama."
+ },
+ {
+  "de": "trama",
+  "a": "ives-y-daniel",
+  "tipo": "derivacion",
+  "nota": "Ives Corneli y Daniel Bruhn siguen como dúo."
+ },
+ {
+  "de": "deimos",
+  "a": "analgesico",
+  "tipo": "renombre",
+  "nota": "Según los testimonios, Deimos se transforma en Analgésico."
+ },
+ {
+  "de": "analgesico",
+  "a": "estrellas-y-gusanos",
+  "tipo": "continuidad",
+  "nota": "Frankel y Fagiano continúan en Estrellas y Gusanos."
+ },
+ {
+  "de": "prive",
+  "a": "privado",
+  "tipo": "renombre",
+  "nota": "Privé pasa a llamarse Privado."
+ },
+ {
+  "de": "estrellas-y-gusanos",
+  "a": "el-error",
+  "tipo": "derivacion",
+  "nota": "Guitarrista y cantante de Estrellas y Gusanos fundan El Error."
+ },
+ {
+  "de": "el-error",
+  "a": "laudanos",
+  "tipo": "renombre",
+  "nota": "El Error pasa a llamarse Laudanos."
+ },
+ {
+  "de": "7-regimiento",
+  "a": "cerebros-atomicos",
+  "tipo": "continuidad",
+  "nota": "Al desarmarse 7° Regimiento se arma Cerebros Atómicos, más volcada al hardcore."
+ },
+ {
+  "de": "cerebros-atomicos",
+  "a": "d-g-i",
+  "tipo": "derivacion",
+  "nota": "El Enano Di Palma deja Cerebros Atómicos y arma D.G.I."
+ },
+ {
+  "de": "acropos",
+  "a": "cristo",
+  "tipo": "renombre",
+  "nota": "La formación de Acropos, con Cristian Ramos, sigue como Cristo."
+ },
+ {
+  "de": "macijugia",
+  "a": "cabeza-dura",
+  "tipo": "renombre",
+  "nota": "Misma formación, nuevo nombre."
+ },
+ {
+  "de": "lo-pario",
+  "a": "la-mahara",
+  "tipo": "renombre",
+  "nota": "En 1994 la misma formación figura con ambos nombres."
+ },
+ {
+  "de": "kids-feelings",
+  "a": "london",
+  "tipo": "renombre",
+  "nota": "Misma formación, nuevo nombre."
+ },
+ {
+  "de": "jerry-y-la-corrosiva",
+  "a": "big-babousa",
+  "tipo": "derivacion",
+  "nota": "Lucio Valetti y Pancho Garay arman Big Babousa, más funk."
+ }
+]

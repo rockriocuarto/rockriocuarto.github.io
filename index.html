@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Rock de Río Cuarto (1965–2026)</title>
+  <meta name="description" content="Mapa interactivo de las bandas de rock de Río Cuarto desde 1965 hasta hoy: quién tocó con quién, cuándo y cómo se conectan.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@500;700;900&family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+  <a class="saltar" href="#contenido">Saltar al contenido</a>
+
+  <header class="cabecera">
+    <a class="marca" href="#inicio" aria-label="Rock de Río Cuarto, inicio">
+      <span class="marca-linea">Rock de</span>
+      <span class="marca-linea">Río Cuarto</span>
+      <span class="marca-anios">1965–2026</span>
+    </a>
+    <nav class="nav" aria-label="Vistas">
+      <a href="#inicio" data-vista="inicio">Inicio</a>
+      <a href="#bandas" data-vista="bandas">Bandas</a>
+      <a href="#musicos" data-vista="musicos">Músicos</a>
+      <a href="#trayectorias" data-vista="trayectorias">Trayectorias</a>
+      <a href="#caminos" data-vista="caminos">Caminos</a>
+      <a href="#epocas" data-vista="epocas">Épocas</a>
+      <a href="#acerca" data-vista="acerca">Acerca</a>
+    </nav>
+    <div class="buscador">
+      <label for="buscar" class="sr">Buscar banda o músico</label>
+      <input id="buscar" type="search" placeholder="Buscar banda o músico" autocomplete="off" list="lista-busqueda">
+      <datalist id="lista-busqueda"></datalist>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <!-- Vista: portada -->
+    <section class="vista vista-texto vista-inicio" id="vista-inicio" hidden>
+      <div class="portada">
+        <figure class="portada-libro">
+          <img src="img/portada/asi-eramos.jpg" width="912" height="1200"
+               alt="Tapa del libro «Así éramos, así somos… así seremos»: un collage de recortes de diarios y fotos de bandas de Río Cuarto.">
+          <figcaption><cite>Así éramos, así somos… así seremos. Testimonios y memorias del rock de Río Cuarto (1964-1989)</cite>, de Fernando Aguirre y Darío Bartoccioni. <a href="#acerca">Conocé a los autores</a>.</figcaption>
+        </figure>
+        <div class="portada-texto">
+          <p class="portada-volanta">Seis décadas de bandas, músicos y conexiones</p>
+          <h1>Rock de Río&nbsp;Cuarto</h1>
+          <p class="portada-bajada">Un mapa de la escena construido a partir del archivo y los testimonios que reunieron Fernando Aguirre y Darío Bartoccioni. Cada banda, cada músico y cada cambio de formación, conectados entre sí.</p>
+          <dl class="portada-cifras" id="portada-cifras"></dl>
+          <nav class="portada-entradas" aria-label="Por dónde empezar">
+            <a class="entrada" href="#bandas"><span class="entrada-titulo">Bandas</span><span class="entrada-texto">El grafo de quién tocó con quién, para recorrerlo año por año.</span></a>
+            <a class="entrada" href="#caminos"><span class="entrada-titulo">Caminos</span><span class="entrada-texto">Cuántas bandas separan a dos músicos de épocas distintas.</span></a>
+            <a class="entrada" href="#trayectorias"><span class="entrada-titulo">Trayectorias</span><span class="entrada-texto">El recorrido de cada músico de banda en banda.</span></a>
+            <a class="entrada" href="#epocas"><span class="entrada-titulo">Épocas</span><span class="entrada-texto">Del beat de los sesenta a la fusión de los dos mil.</span></a>
+          </nav>
+        </div>
+      </div>
+      <section class="portada-fotos" aria-labelledby="titulo-fotos">
+        <h2 id="titulo-fotos">Fotos del archivo</h2>
+        <p class="fotos-bajada" id="fotos-bajada"></p>
+        <div class="fotos-grilla" id="portada-fotos"></div>
+        <p class="portada-colaborar">¿Encontraste algún dato impreciso o un problema en el sitio? Escribinos a <a href="mailto:rockrioiv@dc.exa.unrc.edu.ar">rockrioiv@dc.exa.unrc.edu.ar</a>.</p>
+      </section>
+    </section>
+
+    <!-- Vista: grafo de bandas -->
+    <section class="vista vista-grafo" id="vista-bandas" hidden>
+      <div class="lienzo" id="cy-bandas" role="img" aria-label="Grafo de bandas conectadas por músicos en común"></div>
+      <div class="leyenda" id="leyenda-bandas"></div>
+      <p class="ayuda">Cada círculo es una banda. Dos bandas se unen cuando comparten al menos un músico; la línea es más gruesa cuantos más comparten. Tocá una banda para ver su ficha.</p>
+    </section>
+
+    <!-- Vista: grafo músicos–bandas -->
+    <section class="vista vista-grafo" id="vista-musicos" hidden>
+      <div class="lienzo" id="cy-musicos" role="img" aria-label="Grafo de músicos y bandas"></div>
+      <div class="leyenda" id="leyenda-musicos"></div>
+      <div class="controles-grafo">
+        <label class="interruptor"><input type="checkbox" id="todos-musicos"> Mostrar también músicos de una sola banda</label>
+      </div>
+      <p class="ayuda">Los cuadrados son bandas y los puntos, músicos. Sólo se muestran, de entrada, los músicos que pasaron por dos o más bandas: son los que tejen la red.</p>
+    </section>
+
+    <!-- Vista: trayectorias (línea de tiempo) -->
+    <section class="vista vista-texto" id="vista-trayectorias" hidden>
+      <div class="encabezado-vista">
+        <h1>Trayectorias</h1>
+        <div class="selector" role="radiogroup" aria-label="Qué mostrar">
+          <label><input type="radio" name="modo-tray" value="musicos" checked> Músicos con tres o más bandas</label>
+          <label><input type="radio" name="modo-tray" value="bandas"> Todas las bandas</label>
+        </div>
+      </div>
+      <div class="tray-contenedor" id="trayectorias"></div>
+    </section>
+
+    <!-- Vista: caminos -->
+    <section class="vista vista-texto" id="vista-caminos" hidden>
+      <div class="encabezado-vista">
+        <h1>Caminos</h1>
+        <p class="bajada">¿Cuántas bandas separan a dos músicos? Elegí dos personas y el sitio busca el camino más corto entre ellas usando búsqueda en anchura (BFS).</p>
+      </div>
+      <form class="form-caminos" id="form-caminos">
+        <div class="campo">
+          <label for="camino-a">Desde</label>
+          <input id="camino-a" list="lista-musicos" autocomplete="off" required>
+        </div>
+        <div class="campo">
+          <label for="camino-b">Hasta</label>
+          <input id="camino-b" list="lista-musicos" autocomplete="off" required>
+        </div>
+        <datalist id="lista-musicos"></datalist>
+        <div class="acciones">
+          <button type="submit" class="boton">Buscar camino</button>
+          <button type="button" class="boton secundario" id="camino-azar">Probar con dos al azar</button>
+        </div>
+      </form>
+      <div id="resultado-camino" aria-live="polite"></div>
+      <div class="caminos-stats" id="caminos-stats"></div>
+    </section>
+
+    <!-- Vista: épocas -->
+    <section class="vista vista-texto" id="vista-epocas" hidden>
+      <div id="epocas"></div>
+    </section>
+
+    <!-- Vista: acerca -->
+    <section class="vista vista-texto" id="vista-acerca" hidden>
+      <div id="acerca"></div>
+    </section>
+
+    <!-- Barra de tiempo (sólo vistas de grafo) -->
+    <div class="tiempo" id="tiempo" hidden>
+      <button type="button" class="tiempo-play" id="tiempo-play" aria-label="Reproducir la evolución año por año">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5v14l12-7z"/></svg>
+      </button>
+      <output class="tiempo-anio" id="tiempo-anio" for="tiempo-rango">Todo</output>
+      <label for="tiempo-rango" class="sr">Año</label>
+      <input type="range" id="tiempo-rango" min="1965" max="2027" step="1" value="2027">
+      <span class="tiempo-info" id="tiempo-info"></span>
+    </div>
+  </main>
+
+  <!-- Ficha lateral de banda o músico -->
+  <aside class="ficha" id="ficha" hidden aria-labelledby="ficha-titulo">
+    <button type="button" class="ficha-cerrar" id="ficha-cerrar" aria-label="Cerrar ficha">×</button>
+    <div class="ficha-cuerpo" id="ficha-cuerpo"></div>
+  </aside>
+
+  <div class="tooltip" id="tooltip" role="tooltip" hidden></div>
+
+  <!-- Librerías (versiones fijas) -->
+  <script src="https://cdn.jsdelivr.net/npm/cytoscape@3.30.2/dist/cytoscape.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/layout-base@2.0.1/layout-base.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/cose-base@2.2.0/cose-base.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/cytoscape-fcose@2.2.0/cytoscape-fcose.js"></script>
+
+  <!-- Código del sitio: scripts clásicos que comparten el objeto global RR -->
+  <script src="js/util.js"></script>
+  <script src="js/datos.js"></script>
+  <script src="js/grafos.js"></script>
+  <script src="js/grafo-base.js"></script>
+  <script src="js/ficha.js"></script>
+  <script src="js/vista-bandas.js"></script>
+  <script src="js/vista-musicos.js"></script>
+  <script src="js/vista-trayectorias.js"></script>
+  <script src="js/vista-caminos.js"></script>
+  <script src="js/vista-epocas.js"></script>
+  <script src="js/vista-inicio.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

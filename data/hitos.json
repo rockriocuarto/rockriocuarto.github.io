@@ -1,0 +1,99 @@
+[
+ {
+  "anio": 1963,
+  "titulo": "Andy Maciá graba para Disc Jockey",
+  "texto": "Nacido en Barcelona y radicado en Río Cuarto desde chico, Maciá graba temas de la nueva ola; su «Rock del recluta» se popularizó luego en la versión de Palito Ortega.",
+  "bandas": []
+ },
+ {
+  "anio": 1965,
+  "titulo": "Llega el beat",
+  "texto": "Los Blackers, y un año después The Demons, tocan covers de los Beatles y los Rolling Stones en bares y boliches, frente a un público mayormente reacio.",
+  "bandas": [
+   "los-blackers",
+   "the-demons"
+  ]
+ },
+ {
+  "anio": 1969,
+  "titulo": "El año mágico",
+  "texto": "Los testimonios recuerdan que ese año se formaron ocho grupos. Aparecen las primeras composiciones propias y el rock en castellano.",
+  "bandas": [
+   "expansion",
+   "vibracion-70",
+   "decada-50"
+  ]
+ },
+ {
+  "anio": 1975,
+  "titulo": "Primer Festival de Música Contemporánea",
+  "texto": "Organizado por Federico Carrion, muestra por primera vez a muchos adolescentes de la ciudad; el formato acústico y el folk ganan lugar.",
+  "bandas": [
+   "trio-nessus",
+   "shirley-y-griselda"
+  ]
+ },
+ {
+  "anio": 1981,
+  "titulo": "Festival del Cine Roca",
+  "texto": "Con la dictadura agonizante, los festivales de música contemporánea reconstruyen una escena diezmada. El del Cine Roca lo cierra Almendra.",
+  "bandas": [
+   "aguazul",
+   "postdata"
+  ]
+ },
+ {
+  "anio": 1982,
+  "titulo": "Berp!, el primer punk",
+  "texto": "Junto al heavy de Déficit y Crisis aparece la primera banda punk de la ciudad.",
+  "bandas": [
+   "berp",
+   "deficit",
+   "crisis"
+  ]
+ },
+ {
+  "anio": 1984,
+  "titulo": "Trama en Córdoba Rock y La Falda",
+  "texto": "Por primera vez una banda de Río Cuarto se presenta en los grandes festivales de la provincia.",
+  "bandas": [
+   "trama"
+  ]
+ },
+ {
+  "anio": 1988,
+  "titulo": "Analgésico en vinilo",
+  "texto": "La banda graba un LP con difusión nacional y se vuelve el exponente de la corriente pop y new wave local.",
+  "bandas": [
+   "analgesico"
+  ]
+ },
+ {
+  "anio": 1989,
+  "titulo": "Estrellas y Gusanos en el Chateau Rock",
+  "texto": "Gana el Pre-Chateau y es el primer grupo de la ciudad en tocar en ese festival de Córdoba.",
+  "bandas": [
+   "estrellas-y-gusanos"
+  ]
+ },
+ {
+  "anio": 1991,
+  "titulo": "El primer pogo",
+  "texto": "7° Regimiento debuta en el Viejo Mercado junto a Triptome y Deflagración; el Enano Di Palma lo recuerda como el primer pogo de Río Cuarto.",
+  "bandas": [
+   "7-regimiento",
+   "triptome",
+   "deflagracion"
+  ]
+ },
+ {
+  "anio": 2005,
+  "titulo": "Después de Cromañón",
+  "texto": "Tras la tragedia de diciembre de 2004, los testimonios describen el cierre de lugares y ciclos y una escena que vuelve a achicarse.",
+  "bandas": [
+   "clemente-bizarro",
+   "quepachamama",
+   "domino"
+  ]
+ }
+]
