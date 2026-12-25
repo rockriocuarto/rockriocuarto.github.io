@@ -1,5 +1,7 @@
 # Rock de Río Cuarto (1965–2026)
 
+**Sitio:** https://rockriocuarto.github.io/rockriocuarto/
+
 Mapa interactivo de las bandas de rock de Río Cuarto: quién tocó con quién, cuándo, y cómo se conecta toda la escena a lo largo de seis décadas.
 
 El sitio se construye en el marco de un proyecto de extensión del Departamento de Computación (FCEFQyN, Universidad Nacional de Río Cuarto). Contacto: rockrioiv@dc.exa.unrc.edu.ar.
