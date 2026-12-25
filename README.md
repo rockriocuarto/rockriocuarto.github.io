@@ -1,6 +1,6 @@
 # Rock de Río Cuarto (1965–2026)
 
-**Sitio:** https://rockriocuarto.github.io/rockriocuarto/
+**Sitio:** https://rockriocuarto.github.io/
 
 Mapa interactivo de las bandas de rock de Río Cuarto: quién tocó con quién, cuándo, y cómo se conecta toda la escena a lo largo de seis décadas.
 
@@ -25,7 +25,8 @@ Es el **proyecto de referencia** para el trabajo práctico de la materia: muestr
 El sitio lee archivos JSON, y los navegadores no lo permiten si se abre `index.html` con doble clic. Hay que levantar un servidor local:
 
 ```bash
-cd rock-rio-cuarto
+git clone https://github.com/rockriocuarto/rockriocuarto.github.io.git
+cd rockriocuarto.github.io
 python3 -m http.server
 # abrir http://localhost:8000
 ```
@@ -34,7 +35,7 @@ python3 -m http.server
 
 1. Crear un repositorio y subir el contenido de esta carpeta.
 2. En **Settings → Pages**, elegir la rama `main` y la carpeta `/ (root)`.
-3. En un par de minutos queda en `https://<usuario>.github.io/<repositorio>/`.
+3. En un par de minutos queda en `https://<usuario>.github.io/<repositorio>/`. Si el repositorio se llama `<usuario>.github.io`, como este, queda directamente en `https://<usuario>.github.io/`.
 
 El archivo vacío `.nojekyll` le indica a GitHub que sirva los archivos tal cual.
 
